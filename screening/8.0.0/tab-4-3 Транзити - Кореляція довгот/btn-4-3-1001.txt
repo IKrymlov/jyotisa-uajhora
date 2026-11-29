@@ -1,0 +1,421 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,307	1
+245,348	Mo
+303,348	Ma
+274,326	Me
+274,348	Sa
+245,370	SL
+303,370	A5
+294,291	2
+347,282	Ke
+347,304	Ur
+347,260	PP
+347,238	Md
+318,282	Gk
+207,203	3
+289,260	A2
+260,260	A6
+294,115	4
+347,150	A7
+272,104	5
+289,84	A9
+184,192	6
+201,106	As
+186,62	GL
+201,172	A3
+96,104	7
+113,84	A4
+84,84	A11
+105,106	UL
+82,115	8
+26,106	(Ju)
+26,128	Ra
+26,84	AL
+169,203	9
+82,291	10
+26,282	Pl
+26,326	A8
+96,307	11
+69,348	Ve
+127,348	BB
+127,370	A10
+184,219	12
+201,282	Su
+186,238	Ne
+157,260	HL
+24,10	Natal Chart
+24,10	Rasi
+272,494	1
+274,452	Ma
+245,430	Gk
+184,582	2
+201,496	As
+201,562	A3
+96,494	3
+98,452	Mo
+69,430	Me
+127,430	Pl
+113,474	A4
+82,505	4
+26,496	(Ju)
+26,518	Ur
+26,474	Md
+169,593	5
+113,584	Ke
+98,540	PP
+82,681	6
+96,697	7
+69,738	BB
+127,760	A10
+184,609	8
+201,672	Ve
+186,628	HL
+201,738	A9
+172,738	A11
+272,697	9
+245,738	Sa
+303,738	Ne
+274,716	SL
+303,760	A5
+325,760	A6
+294,681	10
+347,672	Su
+347,716	UL
+207,593	11
+289,584	Ra
+274,540	GL
+245,562	AL
+289,650	A7
+260,650	A8
+294,505	12
+347,540	A2
+24,400	Natal Chart
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Basic Transit Results
+153,775	Transit Calendar
+270,775	Special Search
+377,775	Longitude Correlation
+## SysListView32 id=59664 426,326 1285x557
+5,19	Jupiter
+120,19	26 Ge 53' 22.20"
+240,19	1.9847
+340,19	Lagna in D-10 (Trd)
+490,19	82.38
+570,19	21 Sg 36' 12.42"
+340,37	Sun in D-9
+490,37	95.55
+570,37	 2 Cp 14' 00.19"
+340,55	Sun in D-7 (Trd)
+490,55	83.84
+570,55	 1 Sc 44' 13.48"
+340,73	Sun in D-10 (Trd)
+490,73	95.34
+570,73	 2 Cp 28' 53.55"
+340,91	Sun in D-11
+490,91	85.40
+570,91	 2 Pi 43' 46.90"
+340,109	Moon in D-24 (Trd)
+490,109	92.39
+570,109	17 Aq 45' 30.78"
+340,127	Moon in D-30
+490,127	83.59
+570,127	 7 Aq 11' 53.47"
+340,145	Mars in D-24 (Trd)
+490,145	88.29
+570,145	12 Li 50' 23.32"
+340,163	Mercury in D-9
+490,163	89.34
+570,163	 9 Cp 40' 47.32"
+340,181	Mercury in D-10 (Trd)
+490,181	88.45
+570,181	10 Cp 45' 19.25"
+340,199	Mercury in D-20 (Trd)
+490,199	82.07
+570,199	21 Sg 30' 38.49"
+340,217	Jupiter in D-1
+490,217	80.88
+570,217	 2 Sc 37' 28.43"
+340,235	Jupiter in D-10 (Trd)
+490,235	94.99
+570,235	28 Aq 53' 41.97"
+340,253	Jupiter in D-16 (Trd)
+490,253	86.12
+570,253	10 Aq 13' 55.16"
+340,271	Jupiter in D-30
+490,271	99.83
+570,271	26 Li 41' 05.92"
+340,289	Venus in D-1
+490,289	81.59
+570,289	 4 Aq 47' 40.67"
+340,307	Venus in D-9
+490,307	87.19
+570,307	11 Li 31' 06.33"
+340,325	Venus in D-11
+490,325	89.32
+570,325	14 Aq 04' 41.07"
+340,343	Saturn in D-7 (Trd)
+490,343	94.81
+570,343	25 Sg 19' 59.70"
+340,361	Saturn in D-11
+490,361	85.51
+570,361	 1 Sc 14' 16.68"
+340,379	Rahu in D-9
+490,379	87.05
+570,379	12 Cp 25' 29.31"
+340,397	Rahu in D-11
+490,397	81.91
+570,397	 5 Li 11' 09.16"
+340,415	Rahu in D-60 (Trd)
+490,415	86.48
+570,415	22 Sg 49' 55.41"
+340,433	Ketu in D-7 (Trd)
+490,433	93.98
+570,433	19 Li 39' 49.46"
+340,451	Bhava Lagna in D-16 (Trd)
+490,451	97.08
+570,451	23 Li 22' 46.99"
+340,469	Bhava Lagna in D-30
+490,469	82.87
+570,469	 6 Aq 20' 13.10"
+340,487	Hora Lagna in D-9
+490,487	80.81
+570,487	 3 Li 51' 57.11"
+340,505	Hora Lagna in D-10 (Trd)
+490,505	89.50
+570,505	14 Li 17' 43.45"
+340,523	Hora Lagna in D-11
+490,523	92.78
+570,523	24 Sg 43' 29.80"
+340,541	Hora Lagna in D-16 (Trd)
+490,541	83.35
+570,541	16 Cp 52' 21.52"
+# CONTROLS
+0,0	Afx:400000:b:10003:6:3080327	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+423,117	Static	Basic Transit Results
+423,117	Static	Transit Calendar
+423,117	Static	Special Search
+426,326	LV	Transit Planet | Transit Longitude | Speed | Natal Point | Aspect % | Natal Longitude
+426,326	LV	Jupiter | 26 Ge 53' 22.20" | 1.9847 | Lagna in D-10 (Trd) | 82.38 | 21 Sg 36' 12.42"
+426,326	LV	 |  |  | Sun in D-9 | 95.55 | 2 Cp 14' 00.19"
+426,326	LV	 |  |  | Sun in D-7 (Trd) | 83.84 | 1 Sc 44' 13.48"
+426,326	LV	 |  |  | Sun in D-10 (Trd) | 95.34 | 2 Cp 28' 53.55"
+426,326	LV	 |  |  | Sun in D-11 | 85.40 | 2 Pi 43' 46.90"
+426,326	LV	 |  |  | Moon in D-24 (Trd) | 92.39 | 17 Aq 45' 30.78"
+426,326	LV	 |  |  | Moon in D-30 | 83.59 | 7 Aq 11' 53.47"
+426,326	LV	 |  |  | Mars in D-24 (Trd) | 88.29 | 12 Li 50' 23.32"
+426,326	LV	 |  |  | Mercury in D-9 | 89.34 | 9 Cp 40' 47.32"
+426,326	LV	 |  |  | Mercury in D-10 (Trd) | 88.45 | 10 Cp 45' 19.25"
+426,326	LV	 |  |  | Mercury in D-20 (Trd) | 82.07 | 21 Sg 30' 38.49"
+426,326	LV	 |  |  | Jupiter in D-1 | 80.88 | 2 Sc 37' 28.43"
+426,326	LV	 |  |  | Jupiter in D-10 (Trd) | 94.99 | 28 Aq 53' 41.97"
+426,326	LV	 |  |  | Jupiter in D-16 (Trd) | 86.12 | 10 Aq 13' 55.16"
+426,326	LV	 |  |  | Jupiter in D-30 | 99.83 | 26 Li 41' 05.92"
+426,326	LV	 |  |  | Venus in D-1 | 81.59 | 4 Aq 47' 40.67"
+426,326	LV	 |  |  | Venus in D-9 | 87.19 | 11 Li 31' 06.33"
+426,326	LV	 |  |  | Venus in D-11 | 89.32 | 14 Aq 04' 41.07"
+426,326	LV	 |  |  | Saturn in D-7 (Trd) | 94.81 | 25 Sg 19' 59.70"
+426,326	LV	 |  |  | Saturn in D-11 | 85.51 | 1 Sc 14' 16.68"
+426,326	LV	 |  |  | Rahu in D-9 | 87.05 | 12 Cp 25' 29.31"
+426,326	LV	 |  |  | Rahu in D-11 | 81.91 | 5 Li 11' 09.16"
+426,326	LV	 |  |  | Rahu in D-60 (Trd) | 86.48 | 22 Sg 49' 55.41"
+426,326	LV	 |  |  | Ketu in D-7 (Trd) | 93.98 | 19 Li 39' 49.46"
+426,326	LV	 |  |  | Bhava Lagna in D-16 (Trd) | 97.08 | 23 Li 22' 46.99"
+426,326	LV	 |  |  | Bhava Lagna in D-30 | 82.87 | 6 Aq 20' 13.10"
+426,326	LV	 |  |  | Hora Lagna in D-9 | 80.81 | 3 Li 51' 57.11"
+426,326	LV	 |  |  | Hora Lagna in D-10 (Trd) | 89.50 | 14 Li 17' 43.45"
+426,326	LV	 |  |  | Hora Lagna in D-11 | 92.78 | 24 Sg 43' 29.80"
+426,326	LV	 |  |  | Hora Lagna in D-16 (Trd) | 83.35 | 16 Cp 52' 21.52"
+426,326	LV	Saturn | 16 Pi 28' 34.24" | 3.0497 | Lagna in D-1 | 93.76 | 14 Vi 36' 18.78"
+426,326	LV	 |  |  | Lagna in D-10 (Trd) | 82.91 | 21 Sg 36' 12.42"
+426,326	LV	 |  |  | Lagna in D-24 (Trd) | 80.52 | 9 Ge 50' 53.80"
+426,326	LV	 |  |  | Sun in D-20 (Trd) | 80.81 | 4 Sg 57' 47.09"
+426,326	LV	 |  |  | Sun in D-60 (Trd) | 94.71 | 14 Ta 53' 21.28"
+426,326	LV	 |  |  | Moon in D-7 (Trd) | 90.66 | 27 Ta 40' 46.48"
+426,326	LV	 |  |  | Moon in D-20 (Trd) | 94.41 | 14 Vi 47' 55.65"
+426,326	LV	 |  |  | Mars in D-16 (Trd) | 98.26 | 18 Ta 33' 35.54"
+426,326	LV	 |  |  | Mars in D-20 (Trd) | 88.15 | 0 Ge 41' 59.43"
+426,326	LV	 |  |  | Mars in D-60 (Trd) | 86.98 | 2 Li 05' 58.29"
+426,326	LV	 |  |  | Mercury in D-12 (Trd) | 88.10 | 12 Ta 54' 23.10"
+426,326	LV	 |  |  | Mercury in D-20 (Trd) | 83.22 | 21 Sg 30' 38.49"
+426,326	LV	 |  |  | Jupiter in D-9 | 87.06 | 2 Ge 00' 19.78"
+426,326	LV	 |  |  | Jupiter in D-7 (Trd) | 86.25 | 8 Sg 13' 35.38"
+426,326	LV	 |  |  | Jupiter in D-24 (Trd) | 96.24 | 15 Ta 20' 52.73"
+426,326	LV	 |  |  | Venus in D-7 (Trd) | 81.26 | 8 Ge 57' 31.59"
+426,326	LV	 |  |  | Venus in D-16 (Trd) | 86.66 | 20 Sg 28' 37.93"
+426,326	LV	 |  |  | Saturn in D-12 (Trd) | 98.97 | 17 Vi 42' 50.92"
+426,326	LV	 |  |  | Rahu in D-10 (Trd) | 93.89 | 23 Ta 48' 19.24"
+426,326	LV	 |  |  | Rahu in D-11 | 84.41 | 5 Li 11' 09.16"
+426,326	LV	 |  |  | Rahu in D-30 | 91.57 | 11 Sg 24' 57.71"
+426,326	LV	 |  |  | Ketu in D-1 | 93.76 | 23 Ta 57' 56.06"
+426,326	LV	 |  |  | Ketu in D-12 (Trd) | 99.70 | 16 Sg 33' 59.08"
+426,326	LV	 |  |  | Ketu in D-30 | 91.57 | 11 Sg 24' 57.71"
+426,326	LV	 |  |  | Bhava Lagna in D-1 | 99.40 | 17 Vi 11' 37.38"
+426,326	LV	 |  |  | Bhava Lagna in D-9 | 99.65 | 16 Ta 54' 03.93"
+426,326	LV	 |  |  | Bhava Lagna in D-10 (Trd) | 95.30 | 22 Vi 06' 44.37"
+426,326	LV	 |  |  | Bhava Lagna in D-12 (Trd) | 86.62 | 2 Li 32' 05.24"
+426,326	LV	 |  |  | Bhava Lagna in D-24 (Trd) | 80.99 | 5 Sg 04' 10.48"
+426,326	LV	 |  |  | Hora Lagna in D-9 | 85.51 | 3 Li 51' 57.11"
+426,326	LV	 |  |  | Hora Lagna in D-30 | 88.03 | 12 Vi 53' 10.35"
+426,326	LV	 |  |  | Ghati Lagna in D-11 | 99.62 | 16 Vi 55' 44.77"
+426,326	LV	 |  |  | Ghati Lagna in D-16 (Trd) | 90.94 | 27 Vi 21' 05.12"
+426,326	LV	 |  |  | Ghati Lagna in D-20 (Trd) | 84.04 | 11 Ta 41' 21.40"
+426,326	LV	 |  |  | Ghati Lagna in D-30 | 86.62 | 2 Li 32' 02.10"
+426,326	LV	 |  |  | Ghati Lagna in D-60 (Trd) | 80.99 | 5 Sg 04' 04.21"
+426,326	LV	Rahu | 11 Aq 22' 49.92" | -2.6249 | Moon in D-16 (Trd) | 99.62 | 11 Le 50' 20.52"
+426,326	LV	 |  |  | Moon in D-60 (Trd) | 97.49 | 14 Le 23' 46.94"
+426,326	LV	 |  |  | Mercury in D-16 (Trd) | 95.14 | 17 Le 12' 30.79"
+426,326	LV	 |  |  | Venus in D-20 (Trd) | 88.15 | 25 Le 35' 47.41"
+426,326	LV	 |  |  | Venus in D-24 (Trd) | 83.89 | 0 Vi 42' 56.89"
+426,326	LV	 |  |  | Venus in D-60 (Trd) | 95.49 | 16 Le 47' 22.22"
+426,326	LV	 |  |  | Saturn in D-16 (Trd) | 89.80 | 23 Le 37' 07.90"
+426,326	LV	 |  |  | Saturn in D-24 (Trd) | 80.16 | 5 Le 25' 41.84"
+426,326	LV	Ketu | 11 Le 22' 49.92" | -2.6249 | Sun in D-11 | 82.21 | 2 Pi 43' 46.90"
+426,326	LV	 |  |  | Moon in D-24 (Trd) | 94.68 | 17 Aq 45' 30.78"
+426,326	LV	 |  |  | Moon in D-30 | 86.06 | 7 Aq 11' 53.47"
+426,326	LV	 |  |  | Jupiter in D-10 (Trd) | 85.40 | 28 Aq 53' 41.97"
+426,326	LV	 |  |  | Jupiter in D-16 (Trd) | 96.17 | 10 Aq 13' 55.16"
+426,326	LV	 |  |  | Venus in D-11 | 97.75 | 14 Aq 04' 41.07"
+426,326	LV	 |  |  | Bhava Lagna in D-30 | 83.19 | 6 Aq 20' 13.10"
+426,326	LV	 |  |  | Hora Lagna in D-12 (Trd) | 80.19 | 5 Pi 09' 16.14"
+426,326	LV	Mars | 3 Ar 02' 05.97" | 1.5116 | Lagna in D-20 (Trd) | 83.05 | 13 Sc 12' 24.83"
+426,326	LV	 |  |  | Lagna in D-30 | 97.04 | 4 Sc 48' 37.25"
+426,326	LV	 |  |  | Sun in D-7 (Trd) | 100.00 | 1 Sc 44' 13.48"
+426,326	LV	 |  |  | Sun in D-24 (Trd) | 95.13 | 5 Cn 57' 20.51"
+426,326	LV	 |  |  | Moon in D-11 | 94.01 | 0 Cn 38' 21.61"
+426,326	LV	 |  |  | Moon in D-12 (Trd) | 90.26 | 8 Cn 52' 45.39"
+426,326	LV	 |  |  | Mars in D-24 (Trd) | 100.00 | 12 Li 50' 23.32"
+426,326	LV	 |  |  | Mars in D-60 (Trd) | 96.88 | 2 Li 05' 58.29"
+426,326	LV	 |  |  | Mercury in D-7 (Trd) | 92.51 | 7 Sc 31' 43.47"
+426,326	LV	 |  |  | Mercury in D-60 (Trd) | 97.50 | 4 Cn 31' 55.48"
+426,326	LV	 |  |  | Jupiter in D-1 | 100.00 | 2 Sc 37' 28.43"
+426,326	LV	 |  |  | Jupiter in D-30 | 100.00 | 26 Li 41' 05.92"
+426,326	LV	 |  |  | Venus in D-9 | 100.00 | 11 Li 31' 06.33"
+426,326	LV	 |  |  | Saturn in D-11 | 100.00 | 1 Sc 14' 16.68"
+426,326	LV	 |  |  | Saturn in D-20 (Trd) | 91.22 | 29 Ge 31' 24.87"
+426,326	LV	 |  |  | Rahu in D-11 | 100.00 | 5 Li 11' 09.16"
+426,326	LV	 |  |  | Ketu in D-9 | 84.35 | 12 Cn 25' 29.31"
+426,326	LV	 |  |  | Ketu in D-7 (Trd) | 100.00 | 19 Li 39' 49.46"
+426,326	LV	 |  |  | Bhava Lagna in D-12 (Trd) | 98.33 | 2 Li 32' 05.24"
+426,326	LV	 |  |  | Bhava Lagna in D-16 (Trd) | 100.00 | 23 Li 22' 46.99"
+426,326	LV	 |  |  | Hora Lagna in D-9 | 100.00 | 3 Li 51' 57.11"
+426,326	LV	 |  |  | Hora Lagna in D-7 (Trd) | 83.38 | 13 Cn 00' 24.42"
+426,326	LV	 |  |  | Hora Lagna in D-10 (Trd) | 100.00 | 14 Li 17' 43.45"
+426,326	LV	 |  |  | Hora Lagna in D-20 (Trd) | 88.89 | 28 Ge 35' 26.90"
+426,326	LV	 |  |  | Ghati Lagna in D-16 (Trd) | 81.05 | 27 Vi 21' 05.12"
+426,326	LV	 |  |  | Ghati Lagna in D-30 | 98.33 | 2 Li 32' 02.10"
+426,326	LV	Sun | 0 Ta 14' 53.35" | 0.9649 | Lagna in D-11 | 82.90 | 20 Sc 45' 49.66"
+426,326	LV	 |  |  | Lagna in D-20 (Trd) | 89.20 | 13 Sc 12' 24.83"
+426,326	LV	 |  |  | Lagna in D-30 | 96.20 | 4 Sc 48' 37.25"
+426,326	LV	 |  |  | Sun in D-7 (Trd) | 98.76 | 1 Sc 44' 13.48"
+426,326	LV	 |  |  | Mercury in D-7 (Trd) | 93.93 | 7 Sc 31' 43.47"
+426,326	LV	 |  |  | Jupiter in D-1 | 98.02 | 2 Sc 37' 28.43"
+426,326	LV	 |  |  | Jupiter in D-30 | 88.12 | 26 Li 41' 05.92"
+426,326	LV	 |  |  | Jupiter in D-60 (Trd) | 80.73 | 23 Sc 22' 11.83"
+426,326	LV	 |  |  | Saturn in D-11 | 99.18 | 1 Sc 14' 16.68"
+426,326	LV	 |  |  | Rahu in D-1 | 80.24 | 23 Sc 57' 56.06"
+426,326	LV	 |  |  | Ketu in D-10 (Trd) | 80.37 | 23 Sc 48' 19.24"
+426,326	LV	Venus | 1 Ge 16' 47.37" | 1.1987 | Lagna in D-10 (Trd) | 83.06 | 21 Sg 36' 12.42"
+426,326	LV	 |  |  | Sun in D-20 (Trd) | 96.93 | 4 Sg 57' 47.09"
+426,326	LV	 |  |  | Mercury in D-20 (Trd) | 83.14 | 21 Sg 30' 38.49"
+426,326	LV	 |  |  | Jupiter in D-7 (Trd) | 94.21 | 8 Sg 13' 35.38"
+426,326	LV	 |  |  | Jupiter in D-11 | 81.68 | 25 Sc 47' 04.17"
+426,326	LV	 |  |  | Venus in D-16 (Trd) | 84.00 | 20 Sg 28' 37.93"
+426,326	LV	 |  |  | Saturn in D-9 | 90.02 | 28 Sc 17' 08.19"
+426,326	LV	 |  |  | Saturn in D-60 (Trd) | 90.97 | 28 Sc 34' 14.61"
+426,326	LV	 |  |  | Rahu in D-30 | 91.55 | 11 Sg 24' 57.71"
+426,326	LV	 |  |  | Rahu in D-60 (Trd) | 82.04 | 22 Sg 49' 55.41"
+426,326	LV	 |  |  | Ketu in D-12 (Trd) | 87.26 | 16 Sg 33' 59.08"
+426,326	LV	 |  |  | Ketu in D-30 | 91.55 | 11 Sg 24' 57.71"
+426,326	LV	 |  |  | Bhava Lagna in D-24 (Trd) | 96.84 | 5 Sg 04' 10.48"
+426,326	LV	 |  |  | Hora Lagna in D-11 | 80.46 | 24 Sg 43' 29.80"
+426,326	LV	 |  |  | Ghati Lagna in D-60 (Trd) | 96.84 | 5 Sg 04' 04.21"
+426,326	LV	Mercury | 1 Ta 04' 31.92" | 2.1842 | Lagna in D-11 | 83.59 | 20 Sc 45' 49.66"
+426,326	LV	 |  |  | Lagna in D-20 (Trd) | 89.89 | 13 Sc 12' 24.83"
+426,326	LV	 |  |  | Lagna in D-30 | 96.89 | 4 Sc 48' 37.25"
+426,326	LV	 |  |  | Sun in D-7 (Trd) | 99.45 | 1 Sc 44' 13.48"
+426,326	LV	 |  |  | Mercury in D-7 (Trd) | 94.62 | 7 Sc 31' 43.47"
+426,326	LV	 |  |  | Jupiter in D-1 | 98.71 | 2 Sc 37' 28.43"
+426,326	LV	 |  |  | Jupiter in D-30 | 85.36 | 26 Li 41' 05.92"
+426,326	LV	 |  |  | Jupiter in D-60 (Trd) | 81.42 | 23 Sc 22' 11.83"
+426,326	LV	 |  |  | Saturn in D-11 | 99.86 | 1 Sc 14' 16.68"
+426,326	LV	 |  |  | Rahu in D-1 | 80.92 | 23 Sc 57' 56.06"
+426,326	LV	 |  |  | Ketu in D-10 (Trd) | 81.06 | 23 Sc 48' 19.24"
+426,326	LV	 |  |  | Ghati Lagna in D-9 | 80.26 | 24 Sc 45' 36.63"
+426,326	LV	Moon | 8 Ar 14' 23.78" | 1.1103 | Sun in D-7 (Trd) | 80.42 | 1 Sc 44' 13.48"
+426,326	LV	 |  |  | Mars in D-24 (Trd) | 96.17 | 12 Li 50' 23.32"
+426,326	LV	 |  |  | Jupiter in D-30 | 84.63 | 26 Li 41' 05.92"
+426,326	LV	 |  |  | Venus in D-9 | 97.27 | 11 Li 31' 06.33"
+426,326	LV	 |  |  | Saturn in D-11 | 80.83 | 1 Sc 14' 16.68"
+426,326	LV	 |  |  | Rahu in D-11 | 89.82 | 5 Li 11' 09.16"
+426,326	LV	 |  |  | Ketu in D-7 (Trd) | 90.48 | 19 Li 39' 49.46"
+426,326	LV	 |  |  | Bhava Lagna in D-12 (Trd) | 80.98 | 2 Li 32' 05.24"
+426,326	LV	 |  |  | Bhava Lagna in D-16 (Trd) | 87.38 | 23 Li 22' 46.99"
+426,326	LV	 |  |  | Hora Lagna in D-9 | 85.42 | 3 Li 51' 57.11"
+426,326	LV	 |  |  | Hora Lagna in D-10 (Trd) | 94.95 | 14 Li 17' 43.45"
+426,326	LV	 |  |  | Ghati Lagna in D-30 | 80.98 | 2 Li 32' 02.10"
+431,126	Button#1000	Show Natal Points Aspected in Transit
+686,150	ComboBox#1012	Rasi (D-1)
+479,223	ComboBox#1003	May
+582,220	Edit#100	15
+659,220	Edit#101	2026
+482,265	Edit#1004	12
+566,265	Edit#1005	0
+650,265	Edit#1006	0
+738,247	Edit#1020	5
+792,247	Edit#1021	30
+740,277	ComboBox#1079	East of GMT
+846,153	Button#201	[x] Quantify aspects based on Parasara's teachings and show aspects greater than this percentage:
+1121,161	Edit#1022	80
+845,194	Button#202	Consider conjunction, full, three-quarter and half aspects and take an orb of these many degrees:
+1121,202	Edit#1023	4
+846,236	Button#203	Consider perfect quadrants from natal points, within an orb of these many degrees:
+1121,244	Edit#1024	4
+846,280	Button#204	Consider perfect trines and 7th from natal points, within an orb of these many degrees:
+1121,288	Edit#1025	4
+503,298	Button#1001	<<
+540,299	ComboBox#1080	Month
+636,298	Button#1007	>>
+426,165	Static	Enter data below and click this button.
+434,221	Static	Date:
+506,205	Static	Month
+600,205	Static	Date
+647,225	Static	,
+677,205	Static	Year
+434,267	Static	Time:
+498,249	Static	Hours
+554,270	Static	:
+578,249	Static	Minutes
+638,270	Static	:
+659,249	Static	Seconds
+755,215	Static	Time Zone:
+741,234	Static	Hour
+780,252	Static	:
+798,234	Static	Min
+434,187	Static	Calculate transits for the following date and time:
+705,122	Static	Divisional chart to be used in transit
+848,126	Button#1008	Show some relevant research articles
+423,117	Static	Longitude Correlation
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min

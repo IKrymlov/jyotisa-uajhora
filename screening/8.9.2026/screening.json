@@ -1,0 +1,19 @@
+{
+ "version": "8.9.2026",
+ "build": "f:\\Screening\\JHora_8.9.2026",
+ "exe": "f:\\Screening\\JHora_8.9.2026\\bin\\jhora-uk.exe",
+ "exe_sha256": "f88a07b634944d9e4dee9caa974280ea4bb2be859bd265d0722e3635760f7948",
+ "chart": "ref2030.jhd",
+ "started": "2026-11-28 21:23",
+ "ini_before": {
+  "f:\\Screening\\JHora_8.9.2026\\jhcore\\jhora.ini": "7a2a913cef37a90f81aafbadbfb0c620ff61d32c29ee6c6dbf41806ebfe3539f",
+  "f:\\Screening\\JHora_8.9.2026\\jhcore\\jhora-uk.ini": "bd5a7cbbeece541c2711113482ce26e8bed2f9e76d923b70021710e2bb7f1d73"
+ },
+ "finished": "2026-11-28 22:27",
+ "capture_code": 0,
+ "ini_after": {
+  "f:\\Screening\\JHora_8.9.2026\\jhcore\\jhora.ini": "7a2a913cef37a90f81aafbadbfb0c620ff61d32c29ee6c6dbf41806ebfe3539f",
+  "f:\\Screening\\JHora_8.9.2026\\jhcore\\jhora-uk.ini": "bd5a7cbbeece541c2711113482ce26e8bed2f9e76d923b70021710e2bb7f1d73"
+ },
+ "ini_unchanged": true
+}

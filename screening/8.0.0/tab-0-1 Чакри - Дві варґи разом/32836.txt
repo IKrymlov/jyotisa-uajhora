@@ -1,0 +1,183 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxWnd42s id=13576 9,115 1705x802
+3,10	Many Vargas
+98,10	Mixed 2-Vargas
+209,10	Kalachakra
+291,10	Sarvatobhadra
+396,10	Kota Chakra
+484,10	Surya Kalanala
+593,10	Chandra Kalanala
+718,10	Sudarsana
+798,10	Shoola
+853,10	Tripataki
+## AfxFrameOrView42s id=59648 12,148 853x766
+533,576	1
+507,614	Mo
+561,614	Ma
+534,594	Me
+534,614	Sa
+507,634	SL
+561,632	A5
+547,561	2
+602,554	Ke
+602,574	Ur
+602,534	PP
+602,514	Md
+575,554	Gk
+385,393	3
+465,444	A2
+438,444	A6
+547,226	4
+602,257	A7
+533,219	5
+548,197	A9
+365,379	6
+380,303	As
+366,263	GL
+380,361	A3
+198,219	7
+213,197	A4
+186,197	A11
+206,217	UL
+182,226	8
+132,219	(Ju)
+132,239	Ra
+132,199	AL
+344,393	9
+182,561	10
+132,554	Pl
+132,592	A8
+198,576	11
+172,614	Ve
+226,614	BB
+226,632	A10
+365,416	12
+380,471	Su
+366,431	Ne
+339,451	HL
+47,47	Inner: Natal Chart
+47,47	Rasi
+507,698	Ma
+561,698	Gk
+686,554	As
+686,592	A3
+635,386	Mo
+635,406	Me
+635,366	Pl
+635,424	A4
+686,219	(Ju)
+686,239	Ur
+686,199	Md
+534,96	Ke
+507,76	PP
+199,96	BB
+213,114	A10
+49,219	Ve
+49,239	HL
+49,257	A9
+49,277	A11
+101,386	Sa
+101,406	Ne
+101,366	SL
+101,424	A5
+101,444	A6
+49,554	Su
+49,592	UL
+172,698	Ra
+226,698	GL
+199,678	AL
+226,716	A7
+246,716	A8
+380,700	A2
+47,20	Outer: Natal Chart
+47,20	Navamsa
+## AfxFrameOrView42s id=59649 872,148 841x766
+10,10	Prastara (spread-out) ashtakavarga or PAV given below belongs to D-1 of the Natal Chart. The 1st house is used instead of lagna.
+261,447	As
+323,447	Mo
+292,424	Ve
+370,378	As
+370,401	Mo
+370,355	Ve
+308,285	Mo
+292,239	Ma
+261,262	Me
+246,285	Ju
+308,262	Ve
+339,285	Sa
+370,193	As
+370,216	Mo
+370,170	Ma
+370,147	Ju
+339,204	Sa
+292,147	Mo
+261,124	Me
+323,124	Ju
+292,124	Sa
+215,193	As
+199,147	Ma
+168,170	Me
+153,193	Ju
+215,170	Ve
+106,147	As
+75,124	Su
+137,124	Ve
+29,193	As
+29,216	Mo
+29,170	Ve
+29,147	Sa
+122,285	As
+106,239	Mo
+75,262	Ma
+60,285	Me
+122,262	Ve
+153,285	Sa
+29,378	As
+29,401	Su
+29,355	Sa
+75,447	Su
+137,447	Mo
+106,424	Ma
+106,447	Me
+75,470	Ve
+44,470	Sa
+215,378	Mo
+199,332	Ma
+168,355	Ju
+153,378	Ve
+24,90	PAV
+24,90	Venus
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1132ca7	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min

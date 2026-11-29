@@ -1,0 +1,471 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,305	1
+245,344	Mo
+303,344	Ma
+274,323	Me
+274,344	Sa
+294,289	2
+347,281	Ke
+347,302	Ur
+347,260	PP
+347,239	SL
+318,281	Md
+318,302	Gk
+347,323	A2
+207,202	3
+289,257	A7
+294,115	4
+347,149	A6
+272,105	5
+289,86	A3
+260,86	A5
+185,189	6
+202,107	As
+187,65	GL
+202,170	A4
+98,105	7
+115,86	A9
+86,86	A11
+107,107	UL
+84,115	8
+28,107	(Ju)
+28,128	Ra
+28,86	AL
+171,202	9
+84,289	10
+28,281	Pl
+98,305	11
+71,344	Ve
+129,344	BB
+129,365	A10
+185,221	12
+202,281	Su
+187,239	Ne
+158,260	HL
+202,344	A8
+26,10	Natal Chart
+26,10	Rasi
+272,495	1
+274,455	Gk
+289,476	A7
+185,579	2
+202,497	As
+187,455	Ma
+202,560	A9
+98,495	3
+100,455	Mo
+71,434	Pl
+115,476	UL
+84,505	4
+28,497	Me
+28,518	Ur
+28,539	A4
+171,592	5
+115,584	(Ju)
+100,542	Ke
+71,563	PP
+57,584	Md
+115,563	AL
+115,647	A2
+86,647	A5
+84,679	6
+28,671	SL
+98,695	7
+71,734	BB
+129,755	A3
+151,755	A11
+185,611	8
+202,671	Ve
+187,629	HL
+202,734	A6
+173,734	A10
+272,695	9
+245,734	Sa
+303,734	Ne
+294,679	10
+347,671	Su
+347,713	A8
+207,592	11
+289,584	Ra
+294,505	12
+347,497	GL
+26,400	Natal Chart
+26,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Key Info
+66,775	Houses
+126,775	Amsa rulers
+214,775	KP
+## AfxFrameOrView42s id=59648 426,478 585x405
+10,10	Natal Chart:
+10,50	Date:
+10,73	Time:
+10,96	Time Zone:
+10,119	Place:
+10,176	Lunar Yr-Mo:
+10,199	Tithi:
+10,245	Vedic Weekday:
+10,268	Nakshatra:
+10,314	Yoga:
+10,337	Karana:
+10,360	Hora Lord:
+10,383	Mahakala Hora:
+10,406	Kaala Lord:
+10,429	Gouri Panchanga:
+10,463	Sunrise:
+10,486	Sunset:
+10,509	Janma Ghatis:
+10,543	Ayanamsa:
+10,566	Sid Time:
+10,589	Karaka Tithi:
+10,635	Karaka Yoga:
+182,50	April 4, 2030
+182,73	17:50:40
+182,96	5:30:00 (East of GMT)
+182,119	81 E 08' 00", 16 N 10' 00"
+182,142	Machilipatnam, India
+182,176	Sadharana - Chaitra
+182,199	Sukla Dwitiya (Mo) [Bhaga Maalini]
+182,222	  (51.95% left)
+182,245	Thursday (Ju)
+182,268	Aswini (Ke)
+182,291	  (29.48% left)
+182,314	Vishkambha (Sa) (92.20% left)
+182,337	Balava (Mo) (3.91% left)
+182,360	Mercury (5 min sign: Ge)
+182,383	Mercury (5 min sign: Ge)
+182,406	Mars (Mahakala: Mars)
+182,429	Shubha (Choghadiya)
+182,463	6:02:01
+182,486	18:15:12
+182,509	29.5268
+182,543	23-08-42.08
+182,566	6:36:40
+182,589	Krishna Dwadasi (Me) [Vijaya]
+182,612	  (16.99% left)
+182,635	Priti (Me) (40.15% left)
+## AfxFrameOrView42s id=59649 1018,478 693x405
+10,10	D-1 of the Natal Chart
+10,49	Bhinna ashtakavarga (BAV) - with reference to Virgo. Positions in D-1 are highlighted.
+194,200	5
+221,173	4
+194,151	6
+221,129	4
+194,129	2
+172,129	6
+150,129	1
+150,129	3
+150,151	2
+150,173	5
+150,200	8
+172,173	3
+137,103	As
+319,200	4
+346,173	2
+319,151	4
+346,129	5
+319,129	3
+297,129	4
+275,129	3
+275,129	4
+275,151	5
+275,173	6
+275,200	5
+297,173	3
+262,103	Su
+68,325	3
+95,298	4
+68,276	7
+95,254	2
+68,254	6
+46,254	5
+24,254	4
+24,254	4
+24,276	4
+24,298	4
+24,325	6
+46,298	0
+11,228	Mo
+194,325	3
+221,298	2
+194,276	3
+221,254	5
+194,254	3
+172,254	5
+150,254	3
+150,254	3
+150,276	3
+150,298	4
+150,325	5
+172,298	0
+137,228	Ma
+319,325	6
+346,298	4
+319,276	4
+346,254	5
+319,254	2
+297,254	5
+275,254	5
+275,254	4
+275,276	5
+275,298	5
+275,325	7
+297,298	2
+262,228	Me
+68,450	3
+95,423	6
+68,401	5
+95,379	4
+68,379	4
+46,379	5
+24,379	5
+24,379	4
+24,401	6
+24,423	5
+24,450	5
+46,423	4
+11,353	Ju
+194,450	3
+221,423	3
+194,401	6
+221,379	5
+194,379	4
+172,379	5
+150,379	3
+150,379	4
+150,401	6
+150,423	3
+150,450	6
+172,423	4
+137,353	Ve
+319,450	2
+346,423	0
+319,401	5
+346,379	2
+319,379	2
+297,379	7
+275,379	2
+275,379	2
+275,401	4
+275,423	4
+275,450	5
+297,423	4
+262,353	Sa
+68,200	24
+95,173	21
+68,151	34
+95,129	28
+68,129	24
+46,129	36
+46,153	6
+24,129	25
+24,129	25
+24,151	33
+24,173	31
+24,200	39
+46,173	17
+11,103	SAV
+## SysListView32 id=59648 426,119 1285x352
+5,19	Lagna
+161,19	15 Vi 43' 25.92"
+322,19	Hast
+436,19	2
+493,19	Vi
+550,19	Ta
+5,39	Sun - AmK
+161,39	21 Pi 38' 12.80"
+322,39	Reva
+436,39	2
+493,39	Pi
+550,39	Cp
+5,59	Moon - MK/PK
+161,59	 9 Ar 24' 08.91"
+322,59	Aswi
+436,59	3
+493,59	Ar
+550,59	Ge
+5,79	Mars - GK
+161,79	 4 Ar 05' 06.15"
+322,79	Aswi
+436,79	2
+493,79	Ar
+550,79	Ta
+5,99	Mercury - BK
+161,99	10 Ar 34' 07.35"
+322,99	Aswi
+436,99	4
+493,99	Ar
+550,99	Cn
+5,119	Jupiter (R) - DK
+161,119	 3 Sc 44' 35.57"
+322,119	Anu
+436,119	1
+493,119	Sc
+550,119	Le
+5,139	Venus - PiK
+161,139	 5 Aq 54' 47.81"
+322,139	Dhan
+436,139	4
+493,139	Aq
+550,139	Sc
+5,159	Saturn - AK
+161,159	29 Ar 40' 33.24"
+322,159	Krit
+436,159	1
+493,159	Ar
+550,159	Sg
+5,179	Rahu
+161,179	25 Sc 05' 03.20"
+322,179	Jye
+436,179	3
+493,179	Sc
+550,179	Aq
+5,199	Ketu
+161,199	25 Ta 05' 03.20"
+322,199	Mrig
+436,199	1
+493,199	Ta
+550,199	Le
+5,219	Uranus
+161,219	22 Ta 08' 33.19"
+322,219	Rohi
+436,219	4
+493,219	Ta
+550,219	Cn
+5,239	Neptune
+161,239	17 Pi 48' 52.48"
+322,239	Reva
+436,239	1
+493,239	Pi
+550,239	Sg
+5,259	Pluto
+161,259	18 Cp 34' 54.12"
+322,259	Srav
+436,259	3
+493,259	Cp
+550,259	Ge
+5,279	Maandi
+161,279	23 Ta 55' 59.48"
+322,279	Mrig
+436,279	1
+493,279	Ta
+550,279	Le
+5,299	Gulika
+161,299	12 Ta 42' 09.40"
+322,299	Rohi
+436,299	1
+493,299	Ta
+550,299	Ar
+5,319	Bhava Lagna
+161,319	18 Vi 47' 50.89"
+322,319	Hast
+436,319	3
+493,319	Vi
+550,319	Ge
+5,339	Hora Lagna
+161,339	15 Pi 57' 28.97"
+322,339	UBha
+436,339	4
+493,339	Pi
+550,339	Sc
+# CONTROLS
+0,0	Afx:400000:b:10003:6:3911f83	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+426,119	LV	Lagna | 15 Vi 43' 25.92" | Hast | 2 | Vi | Ta
+426,119	LV	Sun - AmK | 21 Pi 38' 12.80" | Reva | 2 | Pi | Cp
+426,119	LV	Moon - MK/PK | 9 Ar 24' 08.91" | Aswi | 3 | Ar | Ge
+426,119	LV	Mars - GK | 4 Ar 05' 06.15" | Aswi | 2 | Ar | Ta
+426,119	LV	Mercury - BK | 10 Ar 34' 07.35" | Aswi | 4 | Ar | Cn
+426,119	LV	Jupiter (R) - DK | 3 Sc 44' 35.57" | Anu | 1 | Sc | Le
+426,119	LV	Venus - PiK | 5 Aq 54' 47.81" | Dhan | 4 | Aq | Sc
+426,119	LV	Saturn - AK | 29 Ar 40' 33.24" | Krit | 1 | Ar | Sg
+426,119	LV	Rahu | 25 Sc 05' 03.20" | Jye | 3 | Sc | Aq
+426,119	LV	Ketu | 25 Ta 05' 03.20" | Mrig | 1 | Ta | Le
+426,119	LV	Uranus | 22 Ta 08' 33.19" | Rohi | 4 | Ta | Cn
+426,119	LV	Neptune | 17 Pi 48' 52.48" | Reva | 1 | Pi | Sg
+426,119	LV	Pluto | 18 Cp 34' 54.12" | Srav | 3 | Cp | Ge
+426,119	LV	Maandi | 23 Ta 55' 59.48" | Mrig | 1 | Ta | Le
+426,119	LV	Gulika | 12 Ta 42' 09.40" | Rohi | 1 | Ta | Ar
+426,119	LV	Bhava Lagna | 18 Vi 47' 50.89" | Hast | 3 | Vi | Ge
+426,119	LV	Hora Lagna | 15 Pi 57' 28.97" | UBha | 4 | Pi | Sc
+426,119	LV	Ghati Lagna | 7 Vi 26' 23.24" | UPha | 4 | Vi | Pi
+426,119	LV	Vighati Lagna | 24 Cp 50' 54.55" | Dhan | 1 | Cp | Le
+426,119	LV	Varnada Lagna | 15 Le 43' 25.92" | PPha | 1 | Le | Le
+426,119	LV	Sree Lagna | 29 Ta 35' 26.45" | Mrig | 2 | Ta | Vi
+426,119	LV	Pranapada Lagna | 24 Ta 50' 54.55" | Mrig | 1 | Ta | Le
+426,119	LV	Indu Lagna | 9 Cp 24' 08.91" | USha | 4 | Cp | Pi
+426,119	LV	Bhrigu Bindu | 2 Aq 14' 36.05" | Dhan | 3 | Aq | Li
+426,119	LV	Dhooma | 4 Le 58' 12.80" | Magh | 2 | Le | Ta
+426,119	LV	Vyatipata | 25 Sc 01' 47.20" | Jye | 3 | Sc | Aq
+426,119	LV	Parivesha | 25 Ta 01' 47.20" | Mrig | 1 | Ta | Le
+426,119	LV	Indra Chapa | 4 Aq 58' 12.80" | Dhan | 4 | Aq | Sc
+426,119	LV	Upaketu | 21 Aq 38' 12.80" | PBha | 1 | Aq | Ar
+426,119	LV	Kaala | 5 Cn 48' 15.93" | Push | 1 | Cn | Le
+426,119	LV	Mrityu | 18 Le 23' 21.87" | PPha | 2 | Le | Vi
+426,119	LV	Artha Prahara | 10 Vi 33' 48.42" | Hast | 1 | Vi | Ar
+426,119	LV	Yama Ghantaka | 5 Ar 02' 51.92" | Aswi | 2 | Ar | Ta
+426,119	LV	Prana Sphuta | 1 Vi 19' 19.00" | UPha | 2 | Vi | Cp
+426,119	LV	Deha Sphuta | 27 Cn 55' 20.66" | Asre | 4 | Cn | Pi
+426,119	LV	Mrityu Sphuta | 20 Cp 33' 18.57" | Srav | 4 | Cp | Cn
+426,119	LV	Sookshma TriSphuta | 19 Li 47' 58.22" | Swat | 4 | Li | Pi
+426,119	LV	Tithi Sphuta | 17 Ar 45' 56.11" | Bhar | 2 | Ar | Vi
+426,119	LV	Yoga Sphuta (Sun-Moon) | 1 Ar 02' 21.71" | Aswi | 1 | Ar | Ar
+426,119	LV	Rahu Tithi Sphuta | 3 Sg 26' 50.40" | Mool | 2 | Sg | Ta
+426,119	LV	Kshetra Sphuta | 17 Sc 13' 50.63" | Jye | 1 | Sc | Sg
+426,119	LV	Beeja Sphuta | 1 Vi 17' 36.18" | UPha | 2 | Vi | Cp
+426,119	LV	TriSphuta | 7 Sc 49' 44.22" | Anu | 2 | Sc | Vi
+426,119	LV	ChatusSphuta | 29 Li 27' 57.02" | Visa | 3 | Li | Ge
+426,119	LV	PanchaSphuta | 24 Ge 33' 00.22" | Puna | 2 | Ge | Ta
+426,119	LV	AL | 5 Sc 24' 48.79" | Anu | 1 | Sc | Le
+426,119	LV	A2 | 26 Ta 06' 09.69" | Mrig | 1 | Ta | Le
+426,119	LV	A3 | 22 Le 26' 46.39" | PPha | 3 | Le | Li
+426,119	LV	A4 | 21 Vi 45' 45.22" | Hast | 4 | Vi | Cn
+426,119	LV	A5 | 13 Le 37' 40.57" | PPha | 1 | Le | Le
+426,119	LV	A6 | 13 Cn 37' 40.57" | Push | 4 | Cn | Sc
+426,119	LV	A7 | 21 Ge 45' 45.22" | Puna | 1 | Ge | Ar
+426,119	LV	A8 | 22 Pi 26' 46.39" | Reva | 2 | Pi | Cp
+426,119	LV	A9 | 26 Li 06' 09.69" | Visa | 2 | Li | Ta
+426,119	LV	A10 | 5 Aq 24' 48.79" | Dhan | 4 | Aq | Sc
+426,119	LV	A11 | 3 Li 04' 51.90" | Chit | 3 | Li | Li
+426,119	LV	UL | 27 Li 32' 59.68" | Visa | 3 | Li | Ge
+426,119	LV	V2 | 15 Sc 43' 25.92" | Anu | 4 | Sc | Sc
+426,119	LV	V3 | 15 Sg 43' 25.92" | PSha | 1 | Sg | Le
+426,119	LV	V4 | 15 Pi 43' 25.92" | UBha | 4 | Pi | Sc
+426,119	LV	V5 | 15 Ar 43' 25.92" | Bhar | 1 | Ar | Le
+426,119	LV	V6 | 15 Cn 43' 25.92" | Push | 4 | Cn | Sc
+426,119	LV	V7 | 15 Le 43' 25.92" | PPha | 1 | Le | Le
+426,119	LV	V8 | 15 Sc 43' 25.92" | Anu | 4 | Sc | Sc
+426,119	LV	V9 | 15 Sg 43' 25.92" | PSha | 1 | Sg | Le
+426,119	LV	V10 | 15 Pi 43' 25.92" | UBha | 4 | Pi | Sc
+426,119	LV	V11 | 15 Ar 43' 25.92" | Bhar | 1 | Ar | Le
+426,119	LV	V12 | 15 Cn 43' 25.92" | Push | 4 | Cn | Sc
+426,119	LV	Kunda | 13 Cn 37' 59.53" | Push | 4 | Cn | Sc
+426,119	LV	Yoga Sphuta | 4 Cn 22' 21.71" | Push | 1 | Cn | Le
+426,119	LV	Avayoga Sphuta | 11 Cp 02' 21.71" | Srav | 1 | Cp | Ar
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min

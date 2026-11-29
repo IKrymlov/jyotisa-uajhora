@@ -1,0 +1,119 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxWnd42s id=13576 9,115 1705x802
+3,10	Many Vargas
+98,10	Mixed 2-Vargas
+209,10	Kalachakra
+291,10	Sarvatobhadra
+396,10	Kota Chakra
+484,10	Surya Kalanala
+593,10	Chandra Kalanala
+718,10	Sudarsana
+798,10	Shoola
+853,10	Tripataki
+## AfxFrameOrView42s id=13580 10,146 1705x770
+420,444	Stambha  Pillar
+420,524	Durgantara  Interior
+460,604	Praakaara  Wall
+500,684	Bahya  Exterior
+20,20	Aswi
+100,100	Bhar
+180,180	Krit
+340,260	Rohi
+340,180	Mrig
+340,100	Ardr
+340,20	Puna
+660,20	Push
+580,100	Asre
+500,180	Magh
+420,340	PPha
+500,340	UPha
+580,340	Hast
+660,340	Chit
+660,660	Swat
+580,580	Visa
+500,500	Anu
+340,420	Jye
+340,500	Mool
+340,580	PSha
+340,660	USha
+20,660	Abhi
+100,580	Srav
+180,500	Dhan
+260,340	Sata
+180,340	PBha
+100,340	UBha
+20,340	Reva
+30,360	Su
+30,40	Mo
+60,40	Ma
+30,60	Me
+590,600	(Ju)
+190,520	Ve
+190,200	Sa
+350,440	Ra
+350,200	Ke
+100,0	Kota Swami (fort lord): Mars
+100,0	Kota Pala (fort guard): Venus
+# CONTROLS
+0,0	Afx:400000:b:10003:6:4572ab3	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min
+# DIALOG Change Date and Time
+# DIALOG CONTROLS
+0,0	#32770	Change Date and Time
+54,54	ComboBox#1003	June
+159,52	Edit#100	15
+236,52	Edit#101	2026
+59,98	Edit#1004	12
+143,98	Edit#1005	0
+227,98	Edit#1006	0
+80,145	Edit#1020	5
+134,145	Edit#1021	30
+185,146	ComboBox#1079	East of GMT
+56,205	Button#1	OK
+176,205	Button#2	Cancel
+11,54	Static	Date:
+83,34	Static	Month
+177,36	Static	Date
+224,57	Static	,
+254,36	Static	Year
+11,101	Static	Time:
+75,81	Static	Hours
+131,102	Static	:
+155,81	Static	Minutes
+215,102	Static	:
+236,81	Static	Seconds
+11,150	Static	Time Zone:
+83,132	Static	Hour
+122,150	Static	:
+140,132	Static	Min

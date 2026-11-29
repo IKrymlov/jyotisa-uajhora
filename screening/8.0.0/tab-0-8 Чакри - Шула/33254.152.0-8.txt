@@ -1,0 +1,119 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxWnd42s id=13576 9,115 1705x802
+3,10	Many Vargas
+98,10	Mixed 2-Vargas
+209,10	Kalachakra
+291,10	Sarvatobhadra
+396,10	Kota Chakra
+484,10	Surya Kalanala
+593,10	Chandra Kalanala
+718,10	Sudarsana
+798,10	Shoola
+853,10	Tripataki
+## AfxFrameOrView42s id=13584 10,146 1705x770
+353,667	Reva
+293,601	Aswi
+293,544	Bhar
+293,487	Krit
+323,421	Rohi
+323,365	Mrig
+323,308	Ardr
+212,100	Puna
+171,53	Push
+141,100	Asre
+141,185	Magh
+141,242	PPha
+171,299	UPha
+323,100	Hast
+353,53	Chit
+394,100	Swat
+394,166	Visa
+323,195	Anu
+394,223	Jye
+505,100	Mool
+535,53	PSha
+576,100	USha
+576,185	Abhi
+576,242	Srav
+535,299	Dhan
+394,487	Sata
+394,544	PBha
+394,601	UBha
+20,20	Sahamas (sahams):
+427,187	Puny
+204,320	Vidy
+427,121	Yasa
+427,622	Mitr
+326,565	Maha
+356,216	Asha
+204,341	Smrth
+386,688	Bhra
+427,142	Gaurv
+427,244	Pitr
+427,265	Rajy
+568,74	Matr
+326,622	Putr
+326,643	Jeev
+171,320	Karm
+427,565	Roga
+326,586	Kali
+394,121	Sstr
+394,142	Bndhu
+427,208	Mri
+568,320	PDes
+356,386	Arth
+174,121	PDar
+356,121	Vanik
+609,263	KSidh
+245,121	Vivah
+293,622	Santap
+204,74	Sradh
+174,263	Priti
+427,643	Jady
+174,284	Vyapr
+141,263	Satru
+609,121	JPatan
+386,709	Bndhan
+394,187	ApMri
+609,284	Labh
+# CONTROLS
+0,0	Afx:400000:b:10003:6:60203f9	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min
+# DIALOG Select a divisional chart
+# DIALOG CONTROLS
+0,0	#32770	Select a divisional chart
+3,42	Static	Select a divisional chart
+80,65	ComboBox#1003	Rasi
+56,107	Button#1	OK
+153,107	Button#2	Cancel

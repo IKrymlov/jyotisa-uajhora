@@ -1,0 +1,122 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxWnd42s id=13576 9,115 1705x802
+3,10	Many Vargas
+98,10	Mixed 2-Vargas
+209,10	Kalachakra
+291,10	Sarvatobhadra
+396,10	Kota Chakra
+484,10	Surya Kalanala
+593,10	Chandra Kalanala
+718,10	Sudarsana
+798,10	Shoola
+853,10	Tripataki
+## AfxFrameOrView42s id=13581 10,146 1705x770
+409,667	Reva
+232,667	Aswi
+126,667	Bhar
+20,610	Krit
+20,483	Rohi
+20,398	Mrig
+20,313	Ardr
+20,176	Puna
+20,53	Push
+114,53	Asre
+173,53	Magh
+232,53	PPha
+291,53	UPha
+350,53	Hast
+409,53	Chit
+468,53	Swat
+527,53	Visa
+586,53	Anu
+644,53	Jye
+703,53	Mool
+798,53	PSha
+798,176	USha
+798,313	Abhi
+798,398	Srav
+798,483	Dhan
+798,610	Sata
+692,667	PBha
+586,667	UBha
+20,20	Sahamas (sahams):
+566,74	Puny
+330,74	Vidy
+507,74	Yasa
+625,688	Mitr
+165,688	Maha
+625,74	Asha
+330,95	Smrth
+448,688	Bhra
+507,95	Gaurv
+683,74	Pitr
+683,95	Rajy
+837,74	Matr
+271,688	Putr
+271,709	Jeev
+291,74	Karm
+731,688	Roga
+165,709	Kali
+468,74	Sstr
+468,95	Bndhu
+566,95	Mri
+837,504	PDes
+59,419	Arth
+153,74	PDar
+389,74	Vanik
+837,419	KSidh
+59,197	Vivah
+232,688	Santap
+59,74	Sradh
+271,74	Priti
+625,709	Jady
+271,95	Vyapr
+232,74	Satru
+837,197	JPatan
+448,709	Bndhan
+527,74	ApMri
+837,440	Labh
+# CONTROLS
+0,0	Afx:400000:b:10003:6:4b20171	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min
+# DIALOG Choose the base nakshatra
+# DIALOG CONTROLS
+0,0	#32770	Choose the base nakshatra
+65,117	ComboBox#1005	Stick to the default base star mentioned above
+110,166	ComboBox#1003	Aswini
+95,231	Button#1	OK
+200,231	Button#2	Cancel
+5,52	Static#1004	Star of Sun is taken as the base in natal charts
+5,69	Static#1008	and the star of lagna in Tajaka/TP charts.
+5,85	Static#1010	It is placed in the eastern corner.

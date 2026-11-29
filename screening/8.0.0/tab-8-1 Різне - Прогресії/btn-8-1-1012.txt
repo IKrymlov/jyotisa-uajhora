@@ -1,0 +1,557 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+294,291	1
+347,282	SL
+347,304	BB
+347,326	A7
+207,203	2
+289,194	Ur
+274,150	PP
+289,260	A6
+260,260	A8
+294,115	3
+347,106	AL
+347,150	A2
+272,104	4
+289,84	A10
+184,192	5
+201,106	As
+186,62	Ke
+201,172	A5
+172,172	A9
+96,104	6
+98,62	GL
+69,40	Gk
+113,84	A11
+82,115	7
+26,106	Ju
+26,128	Md
+169,203	8
+113,260	UL
+82,291	9
+26,282	Ma
+26,304	Ve
+26,260	HL
+96,307	10
+69,348	Su
+127,348	(Pl)
+127,370	A4
+184,219	11
+201,282	Ra
+201,348	A3
+272,307	12
+245,348	Mo
+303,348	Me
+274,326	Sa
+274,348	Ne
+24,10	Progressed (Bhrigu)
+24,10	Rasi
+82,681	1
+26,672	(Pl)
+26,694	AL
+26,716	A2
+96,697	2
+69,738	BB
+184,609	3
+201,672	Ke
+201,738	A3
+172,738	A5
+201,716	A10
+172,716	A11
+272,697	4
+245,738	HL
+303,738	Gk
+294,681	5
+347,672	Ve
+347,694	PP
+347,716	A6
+207,593	6
+289,584	Mo
+274,540	Me
+245,562	GL
+289,650	A7
+294,505	7
+347,496	Sa
+347,518	Ne
+347,540	A9
+272,494	8
+274,452	Ma
+245,430	SL
+303,430	Md
+289,474	A8
+184,582	9
+201,496	As
+186,452	Ra
+96,494	10
+113,474	A4
+84,474	UL
+82,505	11
+26,496	Ju
+169,593	12
+113,584	Su
+98,540	Ur
+24,400	Progressed (Bhrigu)
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Angular Return
+109,775	Progressions
+206,775	Prasna (Horary)
+318,775	Panchanga
+400,775	Laghu Parasari
+## AfxFrameOrView42s id=59664 426,606 520x277
+10,10	Progressed (Bhrigu):
+10,50	Date:
+10,70	Time:
+10,90	Time Zone:
+10,110	Place:
+10,160	Lunar Yr-Mo:
+10,180	Tithi:
+10,220	Vedic Weekday:
+10,240	Nakshatra:
+10,280	Yoga:
+10,300	Karana:
+10,320	Hora Lord:
+10,340	Mahakala Hora:
+10,360	Kaala Lord:
+10,380	Gouri Panchanga:
+10,410	Sunrise:
+10,430	Sunset:
+10,450	Janma Ghatis:
+10,480	Ayanamsa:
+10,500	Sid Time:
+10,520	Karaka Tithi:
+10,560	Karaka Yoga:
+110,50	June 15, 2026
+110,70	12:00:00
+110,90	5:30:00 (East of GMT)
+110,110	81 E 08' 00", 16 N 10' 00"
+110,130	Machilipatnam, India
+110,160	Parabhava - Nija Jyeshtha
+110,180	Sukla Panchami (Ju) [Vahni Vaasini]
+110,200	  (4.65% left)
+110,220	Monday (Mo)
+110,240	Uttarabhadra (Sa)
+110,260	  (66.29% left)
+110,280	Siva (Me) (78.41% left)
+110,300	Balava (Mo) (9.29% left)
+110,320	Mercury (5 min sign: Cp)
+110,340	Venus (5 min sign: Le)
+110,360	Mars (Mahakala: Mars)
+110,380	Roga (Choghadiya)
+110,410	5:37:11
+110,430	18:34:41
+110,450	15.9505
+110,480	24-12-38.07
+110,500	5:28:47
+110,520	Krishna Dasami (Mo) [Nitya]
+110,540	  (74.66% left)
+110,560	Dhriti (Ra) (41.12% left)
+280,10	Natal Chart:
+280,50	Date:
+280,70	Time:
+280,90	Time Zone:
+280,110	Place:
+280,160	Lunar Yr-Mo:
+280,180	Tithi:
+280,220	Vedic Weekday:
+280,240	Nakshatra:
+280,280	Yoga:
+280,300	Karana:
+280,320	Hora Lord:
+280,340	Mahakala Hora:
+280,360	Kaala Lord:
+280,380	Gouri Panchanga:
+280,410	Sunrise:
+280,430	Sunset:
+280,450	Janma Ghatis:
+280,480	Ayanamsa:
+280,500	Sid Time:
+280,520	Karaka Tithi:
+280,560	Karaka Yoga:
+380,50	April 4, 2030
+380,70	17:50:40
+380,90	5:30:00 (East of GMT)
+380,110	81 E 08' 00", 16 N 10' 00"
+380,130	Machilipatnam, India
+380,160	Sadharana - Chaitra
+380,180	Sukla Dwitiya (Mo) [Bhaga Maalini]
+380,200	  (51.95% left)
+380,220	Thursday (Ju)
+380,240	Aswini (Ke)
+380,260	  (37.87% left)
+380,280	Vaidhriti (Ju) (8.98% left)
+380,300	Balava (Mo) (3.91% left)
+380,320	Mercury (5 min sign: Ge)
+380,340	Mercury (5 min sign: Ge)
+380,360	Mars (Mahakala: Mars)
+380,380	Shubha (Choghadiya)
+380,410	6:02:01
+380,430	18:15:12
+380,450	29.5268
+380,480	24-15-49.22
+380,500	6:36:40
+380,520	Krishna Dwadasi (Me) [Vijaya]
+380,540	  (16.99% left)
+380,560	Priti (Me) (56.93% left)
+## SysListView32 id=59649 953,119 758x480
+5,19	Lagna
+140,19	28 Le 14' 13.13"
+280,19	UPha
+380,19	1
+430,19	Le
+480,19	Sg
+5,37	Sun - GK
+140,37	 8 Cp 23' 05.96"
+280,37	USha
+380,37	4
+430,37	Cp
+480,37	Pi
+5,55	Moon - DK
+140,55	 7 Pi 49' 39.23"
+280,55	UBha
+380,55	2
+430,55	Pi
+480,55	Vi
+5,73	Mars - AK
+140,73	25 Sg 04' 16.56"
+280,73	PSha
+380,73	4
+430,73	Sg
+480,73	Sc
+5,91	Mercury - PK
+140,91	 9 Pi 39' 21.21"
+280,91	UBha
+380,91	2
+430,91	Pi
+480,91	Vi
+5,109	Jupiter - AmK
+140,109	16 Li 06' 43.68"
+280,109	Swat
+380,109	3
+430,109	Li
+480,109	Aq
+5,127	Venus - BK
+140,127	14 Sg 02' 03.10"
+280,127	PSha
+380,127	1
+430,127	Sg
+480,127	Le
+5,145	Saturn - MK
+140,145	12 Pi 52' 22.29"
+280,145	UBha
+380,145	3
+430,145	Pi
+480,145	Li
+5,163	Rahu
+140,163	 8 Aq 02' 10.13"
+280,163	Sata
+380,163	1
+430,163	Aq
+480,163	Sg
+5,181	Ketu
+140,181	 8 Le 02' 10.13"
+280,181	Magh
+380,181	3
+430,181	Le
+480,181	Ge
+5,199	Uranus
+140,199	 8 Ta 40' 09.19"
+280,199	Krit
+380,199	4
+430,199	Ta
+480,199	Pi
+5,217	Neptune
+140,217	10 Pi 04' 24.83"
+280,217	UBha
+380,217	3
+430,217	Pi
+480,217	Li
+5,235	Pluto (R)
+140,235	10 Cp 57' 06.37"
+280,235	Srav
+380,235	1
+430,235	Cp
+480,235	Ar
+5,253	Maandi
+140,253	 4 Li 47' 42.26"
+280,253	Chit
+380,253	4
+430,253	Li
+480,253	Sc
+5,271	Gulika
+140,271	23 Vi 12' 15.64"
+280,271	Hast
+380,271	4
+430,271	Vi
+480,271	Cn
+5,289	Bhava Lagna
+140,289	 5 Vi 26' 06.89"
+280,289	UPha
+380,289	3
+430,289	Vi
+480,289	Aq
+5,307	Hora Lagna
+140,307	11 Sg 08' 17.08"
+280,307	Mool
+380,307	4
+430,307	Sg
+480,307	Cn
+5,325	Ghati Lagna
+140,325	28 Vi 14' 47.64"
+280,325	Chit
+380,325	2
+430,325	Vi
+480,325	Vi
+5,343	Vighati Lagna
+140,343	23 Vi 47' 20.42"
+280,343	Chit
+380,343	1
+430,343	Vi
+480,343	Le
+5,361	Varnada Lagna
+140,361	28 Ta 14' 13.13"
+280,361	Mrig
+380,361	2
+430,361	Ta
+480,361	Pi
+5,379	Sree Lagna
+140,379	25 Ar 48' 13.71"
+280,379	Bhar
+380,379	4
+430,379	Ar
+480,379	Sc
+5,397	Pranapada Lagna
+140,397	24 Ta 02' 35.02"
+280,397	Mrig
+380,397	1
+430,397	Ta
+480,397	Le
+5,415	Indu Lagna
+140,415	 2 Sg 07' 55.58"
+280,415	Mool
+380,415	1
+430,415	Sg
+480,415	Ar
+5,433	Bhrigu Bindu
+140,433	 5 Ar 05' 02.86"
+280,433	Aswi
+380,433	2
+430,433	Ar
+480,433	Ta
+5,451	Dhooma
+140,451	13 Li 19' 11.31"
+280,451	Swat
+380,451	2
+430,451	Li
+480,451	Cp
+5,469	Vyatipata
+140,469	16 Vi 40' 48.69"
+280,469	Hast
+380,469	3
+430,469	Vi
+480,469	Ge
+## AfxFrameOrView42s id=59665 953,606 758x277
+182,215	1
+176,228	Mo
+192,228	Ma
+184,222	Me
+184,228	Sa
+176,234	SL
+192,232	A5
+186,210	2
+204,210	Ke
+204,216	Ur
+204,204	PP
+204,198	Md
+196,210	Gk
+138,159	3
+163,175	A2
+155,175	A6
+186,108	4
+204,118	A7
+182,106	5
+188,100	A9
+131,154	6
+137,134	As
+133,122	GL
+137,150	A3
+80,106	7
+86,100	A4
+78,100	A11
+84,106	UL
+75,108	8
+62,108	(Ju)
+62,114	Ra
+62,102	AL
+123,159	9
+75,210	10
+62,210	Pl
+62,220	A8
+80,215	11
+74,228	Ve
+90,228	BB
+90,232	A10
+131,167	12
+137,185	Su
+133,173	Ne
+125,179	HL
+35,51	Inner: Natal Chart
+35,51	Rasi
+176,254	SL
+192,254	BB
+192,258	A7
+230,210	Ur
+230,216	PP
+230,220	A6
+230,226	A8
+215,159	AL
+215,169	A2
+230,118	A10
+184,71	As
+176,65	Ke
+188,75	A5
+180,75	A9
+125,76	GL
+141,76	Gk
+141,80	A11
+82,71	Ju
+74,65	Md
+37,118	UL
+52,159	Ma
+52,165	Ve
+52,153	HL
+37,210	Su
+37,216	(Pl)
+37,220	A4
+74,254	Ra
+90,258	A3
+133,249	Mo
+125,243	Me
+141,243	Sa
+133,243	Ne
+35,39	Outer: Progressed (Bhrigu)
+35,39	Rasi
+# CONTROLS
+0,0	Afx:400000:b:10003:6:4570339	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+423,117	Static	Angular Return
+614,178	ComboBox#1007	Rasi
+614,262	ComboBox#1013	Moon
+480,309	ComboBox#1003	June
+585,308	Edit#100	15
+662,308	Edit#101	2026
+485,353	Edit#1004	12
+569,353	Edit#1005	0
+653,353	Edit#1006	0
+434,212	Button#1009	Nakshatra Dasa Progression (based on chosen varga)
+594,124	Button#1008	Sudarsana Chakra Dasa Progression
+432,127	Button#1000	Back to Natal Chart
+434,169	Button#1001	Solar Progression (1sign per year in chosen varga)
+434,252	Button#1012	Bhrigu Pada Progression (based on chosen varga)
+434,384	Button#1002	Show a BIG Mixed Progressed-Natal Chart!
+429,150	Static	Must click this at the end
+437,309	Static	Date:
+509,296	Static	Month
+603,295	Static	Date
+650,312	Static	,
+680,295	Static	Year
+437,356	Static	Time:
+501,340	Static	Hours
+557,358	Static	:
+581,340	Static	Minutes
+641,358	Static	:
+662,340	Static	Seconds
+614,221	ComboBox#1014	Vimsottari
+636,163	Static	Choose varga
+614,205	Static	Choose nakshatra dasa
+620,246	Static	Nakshatra dasa seed
+953,119	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+953,119	LV	Lagna | 28 Le 14' 13.13" | UPha | 1 | Le | Sg
+953,119	LV	Sun - GK | 8 Cp 23' 05.96" | USha | 4 | Cp | Pi
+953,119	LV	Moon - DK | 7 Pi 49' 39.23" | UBha | 2 | Pi | Vi
+953,119	LV	Mars - AK | 25 Sg 04' 16.56" | PSha | 4 | Sg | Sc
+953,119	LV	Mercury - PK | 9 Pi 39' 21.21" | UBha | 2 | Pi | Vi
+953,119	LV	Jupiter - AmK | 16 Li 06' 43.68" | Swat | 3 | Li | Aq
+953,119	LV	Venus - BK | 14 Sg 02' 03.10" | PSha | 1 | Sg | Le
+953,119	LV	Saturn - MK | 12 Pi 52' 22.29" | UBha | 3 | Pi | Li
+953,119	LV	Rahu | 8 Aq 02' 10.13" | Sata | 1 | Aq | Sg
+953,119	LV	Ketu | 8 Le 02' 10.13" | Magh | 3 | Le | Ge
+953,119	LV	Uranus | 8 Ta 40' 09.19" | Krit | 4 | Ta | Pi
+953,119	LV	Neptune | 10 Pi 04' 24.83" | UBha | 3 | Pi | Li
+953,119	LV	Pluto (R) | 10 Cp 57' 06.37" | Srav | 1 | Cp | Ar
+953,119	LV	Maandi | 4 Li 47' 42.26" | Chit | 4 | Li | Sc
+953,119	LV	Gulika | 23 Vi 12' 15.64" | Hast | 4 | Vi | Cn
+953,119	LV	Bhava Lagna | 5 Vi 26' 06.89" | UPha | 3 | Vi | Aq
+953,119	LV	Hora Lagna | 11 Sg 08' 17.08" | Mool | 4 | Sg | Cn
+953,119	LV	Ghati Lagna | 28 Vi 14' 47.64" | Chit | 2 | Vi | Vi
+953,119	LV	Vighati Lagna | 23 Vi 47' 20.42" | Chit | 1 | Vi | Le
+953,119	LV	Varnada Lagna | 28 Ta 14' 13.13" | Mrig | 2 | Ta | Pi
+953,119	LV	Sree Lagna | 25 Ar 48' 13.71" | Bhar | 4 | Ar | Sc
+953,119	LV	Pranapada Lagna | 24 Ta 02' 35.02" | Mrig | 1 | Ta | Le
+953,119	LV	Indu Lagna | 2 Sg 07' 55.58" | Mool | 1 | Sg | Ar
+953,119	LV	Bhrigu Bindu | 5 Ar 05' 02.86" | Aswi | 2 | Ar | Ta
+953,119	LV	Dhooma | 13 Li 19' 11.31" | Swat | 2 | Li | Cp
+953,119	LV	Vyatipata | 16 Vi 40' 48.69" | Hast | 3 | Vi | Ge
+953,119	LV	Parivesha | 16 Pi 40' 48.69" | Reva | 1 | Pi | Sg
+953,119	LV	Indra Chapa | 13 Ar 19' 11.31" | Aswi | 4 | Ar | Cn
+953,119	LV	Upaketu | 29 Ar 59' 11.31" | Krit | 1 | Ar | Sg
+953,119	LV	Kaala | 19 Sc 16' 15.18" | Jye | 1 | Sc | Sg
+953,119	LV	Mrityu | 2 Cn 49' 23.19" | Puna | 4 | Cn | Cn
+953,119	LV	Artha Prahara | 24 Cn 58' 52.90" | Asre | 3 | Cn | Aq
+953,119	LV	Yama Ghantaka | 17 Le 56' 31.64" | PPha | 2 | Le | Vi
+953,119	LV	Prana Sphuta | 14 Li 23' 21.27" | Swat | 3 | Li | Aq
+953,119	LV	Deha Sphuta | 10 Aq 15' 40.25" | Sata | 2 | Aq | Cp
+953,119	LV	Mrityu Sphuta | 12 Li 25' 00.77" | Swat | 2 | Li | Cp
+953,119	LV	Sookshma TriSphuta | 7 Pi 04' 02.30" | UBha | 2 | Pi | Vi
+953,119	LV	Tithi Sphuta | 2 Ar 08' 44.26" | Aswi | 1 | Ar | Ar
+953,119	LV	Yoga Sphuta (Sun-Moon) | 2 Le 07' 06.89" | Magh | 1 | Le | Ar
+953,119	LV	Rahu Tithi Sphuta | 8 Sg 02' 58.82" | Mool | 3 | Sg | Ge
+953,119	LV	Kshetra Sphuta | 0 Li 50' 10.52" | Chit | 3 | Li | Li
+953,119	LV	Beeja Sphuta | 10 Sg 34' 00.56" | Mool | 4 | Sg | Cn
+953,119	LV	TriSphuta | 23 Ar 34' 24.34" | Bhar | 4 | Ar | Sc
+953,119	LV	ChatusSphuta | 23 Ge 33' 35.65" | Puna | 2 | Ge | Ta
+953,119	LV	PanchaSphuta | 1 Ta 35' 45.79" | Krit | 2 | Ta | Cp
+953,119	LV	V2 | 28 Ge 14' 13.13" | Puna | 3 | Ge | Aq
+953,119	LV	V3 | 28 Vi 14' 13.13" | Chit | 2 | Vi | Cn
+953,119	LV	V4 | 28 Li 14' 13.13" | Visa | 3 | Li | Li
+953,119	LV	V5 | 28 Cp 14' 13.13" | Dhan | 2 | Cp | Cn
+953,119	LV	V6 | 28 Aq 14' 13.13" | PBha | 3 | Aq | Aq
+953,119	LV	V7 | 28 Ta 14' 13.13" | Mrig | 2 | Ta | Pi
+953,119	LV	V8 | 28 Ge 14' 13.13" | Puna | 3 | Ge | Aq
+953,119	LV	V9 | 28 Vi 14' 13.13" | Chit | 2 | Vi | Cn
+953,119	LV	V10 | 28 Li 14' 13.13" | Visa | 3 | Li | Li
+953,119	LV	V11 | 28 Cp 14' 13.13" | Dhan | 2 | Cp | Cn
+953,119	LV	V12 | 28 Aq 14' 13.13" | PBha | 3 | Aq | Aq
+953,119	LV	Kunda | 7 Le 11' 43.27" | Magh | 3 | Le | Ge
+953,119	LV	Yoga Sphuta | 5 Sc 27' 06.89" | Anu | 1 | Sc | Le
+953,119	LV	Avayoga Sphuta | 12 Ta 07' 06.89" | Rohi | 1 | Ta | Ar
+423,117	Static	Progressions
+423,117	Static	Prasna (Horary)
+423,117	Static	Panchanga
+423,117	Static	Laghu Parasari
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min
+# DIALOG Showing Bhrigu Pada Progression
+# DIALOG CONTROLS
+0,0	#32770	Showing Bhrigu Pada Progression
+317,159	Button#2	ОК
+14,49	Static	Please note that only the physical and divisional longitudes of 7 planets are accurate in this progression chart. Other mathematical points and various other calculations shown with the chart are fake and should be ignored. For the ease of programming, the progression data is represented as a standard chart accompanied by all standard calculations.
