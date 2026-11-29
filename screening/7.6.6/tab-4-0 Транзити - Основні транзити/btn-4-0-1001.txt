@@ -1,6 +1,357 @@
 # GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+294,291	1
+347,282	Ma
+347,304	SL
+347,260	BB
+347,326	A7
+207,203	2
+289,194	Su
+274,150	Ur
+245,172	PP
+289,260	A6
+260,260	UL
+294,115	3
+347,106	Mo
+347,128	Me
+272,104	4
+274,62	Ju
+245,40	Ve
+184,192	5
+201,106	As
+186,62	Ke
+96,104	6
+98,62	GL
+69,40	Gk
+113,84	A4
+84,84	A10
+82,115	7
+26,106	Md
+169,203	8
+113,194	AL
+113,260	A8
+82,291	9
+26,282	HL
+26,326	A2
+96,307	10
+69,348	(Pl)
+127,370	A3
+149,370	A9
+184,219	11
+201,282	Ra
+201,348	A5
+272,307	12
+245,348	Sa
+303,348	Ne
+303,370	A11
+24,10	Transit
+24,10	Rasi
+82,681	1
+26,672	(Pl)
+26,716	A7
+96,697	2
+69,738	Me
+127,738	BB
+184,609	3
+201,672	Ke
+201,738	A5
+272,697	4
+245,738	Ju
+303,738	HL
+274,716	Gk
+294,681	5
+347,672	PP
+347,716	A11
+207,593	6
+289,584	Su
+274,540	Ve
+245,562	GL
+294,505	7
+347,496	Mo
+347,518	Ne
+347,540	A3
+347,562	A8
+318,540	A9
+272,494	8
+274,452	Ma
+245,430	SL
+303,430	Md
+289,474	A2
+260,474	A4
+184,582	9
+201,496	As
+186,452	Sa
+157,474	Ra
+96,494	10
+113,474	A6
+84,474	A10
+105,496	UL
+82,505	11
+26,496	AL
+169,593	12
+113,584	Ur
+24,400	Transit
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Basic Transit Results
+153,775	Transit Calendar
+270,775	Special Search
+377,775	Longitude Correlation
+## SysListView32 id=59664 426,326 1285x272
+5,19	Sun
+100,19	Pratyak (Obstacles)
+300,19	Swarna - golden
+430,19	2nd
+530,19	-
+680,19	-
+5,37	Moon
+100,37	Pratyak (Obstacles)
+300,37	-
+430,37	3rd (Good)
+530,37	-
+680,37	-
+5,55	Mars
+100,55	Sampat (Wealth)
+300,55	Swarna - golden
+430,55	1st
+530,55	-
+680,55	-
+5,73	Mercury
+100,73	Naidhana (Death)
+300,73	Taamra - copper
+430,73	3rd
+530,73	-
+680,73	-
+5,91	Jupiter
+100,91	Naidhana (Death)
+300,91	Rajata - silver
+430,91	4th
+530,91	-
+680,91	-
+5,109	Venus
+100,109	Mitra (Friend)
+300,109	Swarna - golden
+430,109	4th (Good)
+530,109	-
+680,109	-
+5,127	Saturn
+100,127	Parama Mitra (Good friend)
+300,127	Loha - iron
+430,127	12th
+530,127	-
+680,127	-
+5,145	Rahu
+100,145	Saadhana (Achievement)
+300,145	Taamra - copper
+430,145	11th (Good)
+530,145	-
+680,145	-
+5,163	Ketu
+100,163	Janma (Birth)
+300,163	Taamra - copper
+430,163	5th
+530,163	-
+680,163	-
+5,199	Reference:
+100,199	Moon of natal D-1
+## AfxFrameOrView42s id=59648 426,605 481x278
+10,10	Transit:
+10,50	Date:
+10,70	Time:
+10,90	Time Zone:
+10,110	Place:
+10,160	Lunar Yr-Mo:
+10,180	Tithi:
+10,220	Vedic Weekday:
+10,240	Nakshatra:
+10,280	Yoga:
+10,300	Karana:
+10,320	Hora Lord:
+10,340	Mahakala Hora:
+10,360	Kaala Lord:
+10,380	Gouri Panchanga:
+10,410	Sunrise:
+10,430	Sunset:
+10,450	Janma Ghatis:
+10,480	Ayanamsa:
+10,500	Sid Time:
+10,520	Karaka Tithi:
+10,560	Karaka Yoga:
+110,50	June 15, 2026
+110,70	12:00:00
+110,90	5:30:00 (East of GMT)
+110,110	81 E 08' 00", 16 N 10' 00"
+110,130	Machilipatnam, India
+110,160	Parabhava - Nija Jyeshtha
+110,180	Sukla Pratipat (Su) [Kaameswari]
+110,200	  (82.09% left)
+110,220	Monday (Mo)
+110,240	Mrigasira (Ma)
+110,260	  (33.99% left)
+110,280	Ganda (Sa) (84.09% left)
+110,300	Kimstughna (Ve) (64.19% left)
+110,320	Mercury (5 min sign: Cp)
+110,340	Venus (5 min sign: Le)
+110,360	Mars (Mahakala: Mars)
+110,380	Roga (Choghadiya)
+110,410	5:37:11
+110,430	18:34:41
+110,450	15.9504
+110,480	24-12-38.10
+110,500	5:28:47
+110,520	Krishna Trayodasi (Ju) [Sarva Mangala]
+110,540	  (82.90% left)
+110,560	Sukarman (Ma) (54.81% left)
+280,10	Natal Chart:
+280,50	Date:
+280,70	Time:
+280,90	Time Zone:
+280,110	Place:
+280,160	Lunar Yr-Mo:
+280,180	Tithi:
+280,220	Vedic Weekday:
+280,240	Nakshatra:
+280,280	Yoga:
+280,300	Karana:
+280,320	Hora Lord:
+280,340	Mahakala Hora:
+280,360	Kaala Lord:
+280,380	Gouri Panchanga:
+280,410	Sunrise:
+280,430	Sunset:
+280,450	Janma Ghatis:
+280,480	Ayanamsa:
+280,500	Sid Time:
+280,520	Karaka Tithi:
+280,560	Karaka Yoga:
+380,50	April 4, 2030
+380,70	17:50:40
+380,90	5:30:00 (East of GMT)
+380,110	81 E 08' 00", 16 N 10' 00"
+380,130	Machilipatnam, India
+380,160	Sadharana - Chaitra
+380,180	Sukla Dwitiya (Mo) [Bhaga Maalini]
+380,200	  (51.93% left)
+380,220	Thursday (Ju)
+380,240	Aswini (Ke)
+380,260	  (37.85% left)
+380,280	Vaidhriti (Ju) (8.96% left)
+380,300	Balava (Mo) (3.86% left)
+380,320	Mercury (5 min sign: Ge)
+380,340	Mercury (5 min sign: Ge)
+380,360	Mars (Mahakala: Mars)
+380,380	Shubha (Choghadiya)
+380,410	6:02:02
+380,430	18:15:12
+380,450	29.5267
+380,480	24-15-49.25
+380,500	6:36:40
+380,520	Krishna Dwadasi (Me) [Vijaya]
+380,540	  (16.99% left)
+380,560	Priti (Me) (56.93% left)
+## SysListView32 id=59649 914,605 797x278
+5,19	Lagna
+140,19	28 Le 14' 13.10"
+280,19	UPha
+380,19	1
+430,19	Le
+480,19	Sg
+5,37	Sun - AK
+140,37	29 Ta 59' 12.01"
+280,37	Mrig
+380,37	2
+430,37	Ta
+480,37	Vi
+5,55	Moon - DK
+140,55	 2 Ge 08' 07.13"
+280,55	Mrig
+380,55	3
+430,55	Ge
+480,55	Li
+5,73	Mars - AmK
+140,73	26 Ar 02' 20.82"
+280,73	Bhar
+380,73	4
+430,73	Ar
+480,73	Sc
+5,91	Mercury - BK
+140,91	24 Ge 28' 14.11"
+280,91	Puna
+380,91	2
+430,91	Ge
+480,91	Ta
+5,109	Jupiter - GK
+140,109	 2 Cn 39' 54.81"
+280,109	Puna
+380,109	4
+430,109	Cn
+480,109	Cn
+5,127	Venus - PK
+140,127	 7 Cn 54' 55.46"
+280,127	Push
+380,127	2
+430,127	Cn
+480,127	Vi
+5,145	Saturn - MK
+140,145	19 Pi 06' 53.80"
+280,145	Reva
+380,145	1
+430,145	Pi
+480,145	Sg
+5,163	Rahu
+140,163	 8 Aq 02' 09.73"
+280,163	Sata
+380,163	1
+430,163	Aq
+480,163	Sg
+5,181	Ketu
+140,181	 8 Le 02' 09.73"
+280,181	Magh
+380,181	3
+430,181	Le
+480,181	Ge
+5,199	Uranus
+140,199	 8 Ta 40' 09.39"
+280,199	Krit
+380,199	4
+430,199	Ta
+480,199	Pi
+5,217	Neptune
+140,217	10 Pi 04' 24.56"
+280,217	UBha
+380,217	3
+430,217	Pi
+480,217	Li
+5,235	Pluto (R)
+140,235	10 Cp 57' 06.81"
+280,235	Srav
+380,235	1
+430,235	Cp
+480,235	Ar
+5,253	Maandi
+140,253	 4 Li 47' 43.03"
+280,253	Chit
+380,253	4
+430,253	Li
+480,253	Sc
+5,271	Gulika
+140,271	23 Vi 12' 16.42"
+280,271	Hast
+380,271	4
+430,271	Vi
+480,271	Cn
 # CONTROLS
-0,0	Afx:400000:b:10003:6:29002e5	Jagannatha Hora - ref2030.jhd
+0,0	Afx:400000:b:10003:6:dc70ebf	Jagannatha Hora - ref2030.jhd
 8,84	Static	Chakras
 8,84	Static	Basics
 8,84	Static	Strengths

@@ -6,8 +6,8 @@
     0
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Many Vargas"
    ],
    "clicks": [
     [
@@ -26,8 +26,8 @@
     1
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Mixed 2-Vargas"
    ],
    "clicks": [
     [
@@ -46,8 +46,8 @@
     2
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Kalachakra"
    ],
    "clicks": [
     [
@@ -66,8 +66,8 @@
     3
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Sarvatobhadra"
    ],
    "clicks": [
     [
@@ -86,8 +86,8 @@
     4
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Kota Chakra"
    ],
    "clicks": [
     [
@@ -106,8 +106,8 @@
     5
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Surya Kalanala"
    ],
    "clicks": [
     [
@@ -126,8 +126,8 @@
     6
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Chandra Kalanala"
    ],
    "clicks": [
     [
@@ -146,8 +146,8 @@
     7
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Sudarsana"
    ],
    "clicks": [
     [
@@ -166,8 +166,8 @@
     8
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Shoola"
    ],
    "clicks": [
     [
@@ -186,8 +186,8 @@
     9
    ],
    "labels": [
-    "?",
-    "?"
+    "Chakras",
+    "Tripataki"
    ],
    "clicks": [
     [
@@ -206,8 +206,8 @@
     0
    ],
    "labels": [
-    "?",
-    "?"
+    "Basics",
+    "Key Info"
    ],
    "clicks": [
     [
@@ -226,8 +226,8 @@
     1
    ],
    "labels": [
-    "?",
-    "?"
+    "Basics",
+    "Houses"
    ],
    "clicks": [
     [
@@ -246,8 +246,8 @@
     2
    ],
    "labels": [
-    "?",
-    "?"
+    "Basics",
+    "Amsa rulers"
    ],
    "clicks": [
     [
@@ -266,8 +266,8 @@
     3
    ],
    "labels": [
-    "?",
-    "?"
+    "Basics",
+    "KP"
    ],
    "clicks": [
     [
@@ -286,8 +286,8 @@
     0
    ],
    "labels": [
-    "?",
-    "?"
+    "Strengths",
+    "Ashtakavarga"
    ],
    "clicks": [
     [
@@ -306,8 +306,8 @@
     1
    ],
    "labels": [
-    "?",
-    "?"
+    "Strengths",
+    "Other strengths"
    ],
    "clicks": [
     [
@@ -326,8 +326,8 @@
     2
    ],
    "labels": [
-    "?",
-    "?"
+    "Strengths",
+    "Bar graphs"
    ],
    "clicks": [
     [
@@ -346,8 +346,8 @@
     0
    ],
    "labels": [
-    "?",
-    "?"
+    "Dasas",
+    "Nakshatra dasas"
    ],
    "clicks": [
     [
@@ -366,8 +366,8 @@
     1
    ],
    "labels": [
-    "?",
-    "?"
+    "Dasas",
+    "Rasi dasas"
    ],
    "clicks": [
     [
@@ -375,7 +375,7 @@
      15
     ],
     [
-     122,
+     150,
      783
     ]
    ]
@@ -386,8 +386,8 @@
     2
    ],
    "labels": [
-    "?",
-    "?"
+    "Dasas",
+    "Other dasas"
    ],
    "clicks": [
     [
@@ -395,7 +395,7 @@
      15
     ],
     [
-     2,
+     230,
      783
     ]
    ]
@@ -406,8 +406,8 @@
     0
    ],
    "labels": [
-    "?",
-    "?"
+    "Transits",
+    "Basic Transit Results"
    ],
    "clicks": [
     [
@@ -426,8 +426,8 @@
     1
    ],
    "labels": [
-    "?",
-    "?"
+    "Transits",
+    "Transit Calendar"
    ],
    "clicks": [
     [
@@ -446,8 +446,8 @@
     2
    ],
    "labels": [
-    "?",
-    "?"
+    "Transits",
+    "Special Search"
    ],
    "clicks": [
     [
@@ -466,8 +466,8 @@
     3
    ],
    "labels": [
-    "?",
-    "?"
+    "Transits",
+    "Longitude Correlation"
    ],
    "clicks": [
     [
@@ -485,7 +485,7 @@
     5
    ],
    "labels": [
-    "?"
+    "Tajaka"
    ],
    "clicks": [
     [
@@ -499,7 +499,7 @@
     6
    ],
    "labels": [
-    "?"
+    "Tithi Pravesha"
    ],
    "clicks": [
     [
@@ -513,7 +513,7 @@
     7
    ],
    "labels": [
-    "?"
+    "Mundane"
    ],
    "clicks": [
     [
@@ -528,8 +528,8 @@
     0
    ],
    "labels": [
-    "?",
-    "?"
+    "Miscellany",
+    "Angular Return"
    ],
    "clicks": [
     [
@@ -548,8 +548,8 @@
     1
    ],
    "labels": [
-    "?",
-    "?"
+    "Miscellany",
+    "Progressions"
    ],
    "clicks": [
     [
@@ -568,8 +568,8 @@
     2
    ],
    "labels": [
-    "?",
-    "?"
+    "Miscellany",
+    "Prasna (Horary)"
    ],
    "clicks": [
     [
@@ -588,8 +588,8 @@
     3
    ],
    "labels": [
-    "?",
-    "?"
+    "Miscellany",
+    "Panchanga"
    ],
    "clicks": [
     [
@@ -608,8 +608,8 @@
     4
    ],
    "labels": [
-    "?",
-    "?"
+    "Miscellany",
+    "Laghu Parasari"
    ],
    "clicks": [
     [
@@ -20945,121 +20945,121 @@
         true
        ],
        [
-        32971,
+        32853,
         [
-         "Use Tribhagi variation"
+         "Moola dasa"
         ],
         false,
         false
        ],
        [
-        32846,
+        33164,
         [
-         "Vimsottari dasa"
+         "Naisargika dasa"
         ],
         false,
         false
        ],
        [
-        32854,
+        33106,
         [
-         "Ashtottari dasa"
+         "Tara dasa"
         ],
         false,
         false
        ],
        [
-        32847,
+        33266,
         [
-         "Kalachakra dasa"
+         "Kaala dasa"
         ],
         false,
         false
        ],
        [
-        32848,
+        33288,
         [
-         "Yogini dasa"
+         "Chakra dasa"
         ],
         false,
         false
        ],
        [
-        32855,
+        32864,
         [
-         "Dwisaptati sama dasa"
+         "AK Kendradi Graha dasa"
         ],
         false,
         false
        ],
        [
-        32856,
+        32852,
         [
-         "Shattrimsa sama dasa"
+         "Patyayini dasa"
         ],
         false,
         false
        ],
        [
-        32857,
+        33128,
         [
-         "Dwadasottari dasa"
+         "Sudarsana Chakra dasa"
         ],
         false,
         false
        ],
        [
-        32858,
+        33235,
         [
-         "Chaturaseeti sama dasa"
+         "Buddhi gati dasa (Agni purana)"
         ],
         false,
         false
        ],
        [
-        32859,
+        32863,
         [
-         "Sataabdika dasa"
+         "Rasi-Bhukta Vimsottari (RBV) dasa"
         ],
         false,
         false
        ],
        [
-        32860,
+        33267,
         [
-         "Shodasottari dasa"
+         "Karaka dasa"
         ],
         false,
         false
        ],
        [
-        32861,
+        32865,
         [
-         "Panchottari dasa"
+         "Tithi Ashtottari dasa"
         ],
         false,
         false
        ],
        [
-        32862,
+        33203,
         [
-         "Shashtihayani dasa"
+         "Yoga Vimsottari dasa"
         ],
         false,
         false
        ],
        [
-        33329,
+        33204,
         [
-         "Saptarshi nakshatra dasa (Pt Rath)"
+         "Karana Chaturaseeti sama dasa"
         ],
         false,
         false
        ],
        [
-        33130,
+        32866,
         [
-         "Vimsottari seed strength comparison help"
+         "Tithi Yogini dasa"
         ],
         false,
         false
@@ -21084,14 +21084,6 @@
         32991,
         [
          "Print this window"
-        ],
-        false,
-        false
-       ],
-       [
-        33389,
-        [
-         "Sum of longitudes of planets upto this level"
         ],
         false,
         false

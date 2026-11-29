@@ -1,6 +1,61 @@
 # GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxWnd42s id=13576 9,115 1705x802
+3,10	Many Vargas
+98,10	Mixed 2-Vargas
+209,10	Kalachakra
+291,10	Sarvatobhadra
+396,10	Kota Chakra
+484,10	Surya Kalanala
+593,10	Chandra Kalanala
+718,10	Sudarsana
+798,10	Shoola
+853,10	Tripataki
+## AfxFrameOrView42s id=13582 10,146 1705x770
+353,53	Reva
+277,53	Aswi
+277,171	Bhar
+318,261	Krit
+232,308	Rohi
+156,299	Mrig
+20,299	Ardr
+20,369	Puna
+20,440	Push
+156,440	Asre
+232,393	Magh
+318,450	PPha
+252,568	UPha
+277,667	Hast
+353,667	Chit
+429,667	Swat
+454,568	Visa
+389,450	Anu
+475,393	Jye
+555,440	Mool
+687,440	PSha
+687,369	USha
+687,299	Abhi
+555,299	Srav
+475,308	Dhan
+389,261	Sata
+429,171	PBha
+429,53	UBha
+20,20	Trisphuta etc:
+348,474	PS
+186,464	DS
+585,323	MS
+383,691	STS
 # CONTROLS
-0,0	Afx:400000:b:10003:6:27d0f49	Jagannatha Hora - ref2030.jhd
+0,0	Afx:400000:b:10003:6:7f50297	Jagannatha Hora - ref2030.jhd
 9,115	Static	Many Vargas
 9,115	Static	Mixed 2-Vargas
 9,115	Static	Kalachakra

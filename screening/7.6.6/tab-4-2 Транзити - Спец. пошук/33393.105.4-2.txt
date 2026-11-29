@@ -1,6 +1,308 @@
 # GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,307	1
+245,348	Mo
+303,348	Ma
+274,326	Me
+274,348	Sa
+245,370	SL
+303,370	A5
+294,291	2
+347,282	Ke
+347,304	Ur
+347,260	PP
+347,238	Md
+318,282	Gk
+207,203	3
+289,260	A2
+260,260	A6
+294,115	4
+347,150	A7
+272,104	5
+289,84	A9
+184,192	6
+201,106	As
+186,62	GL
+201,172	A3
+96,104	7
+113,84	A4
+84,84	A11
+105,106	UL
+82,115	8
+26,106	(Ju)
+26,128	Ra
+26,84	AL
+169,203	9
+82,291	10
+26,282	Pl
+26,326	A8
+96,307	11
+69,348	Ve
+127,348	BB
+127,370	A10
+184,219	12
+201,282	Su
+186,238	Ne
+157,260	HL
+24,10	Natal Chart
+24,10	Rasi
+272,494	1
+274,452	Ma
+245,430	Gk
+184,582	2
+201,496	As
+201,562	A3
+96,494	3
+98,452	Mo
+69,430	Me
+127,430	Pl
+113,474	A4
+82,505	4
+26,496	(Ju)
+26,518	Ur
+26,474	Md
+169,593	5
+113,584	Ke
+98,540	PP
+82,681	6
+96,697	7
+69,738	BB
+127,760	A10
+184,609	8
+201,672	Ve
+186,628	HL
+201,738	A9
+172,738	A11
+272,697	9
+245,738	Sa
+303,738	Ne
+274,716	SL
+303,760	A5
+325,760	A6
+294,681	10
+347,672	Su
+347,716	UL
+207,593	11
+289,584	Ra
+274,540	GL
+245,562	AL
+289,650	A7
+260,650	A8
+294,505	12
+347,540	A2
+24,400	Natal Chart
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Basic Transit Results
+153,775	Transit Calendar
+270,775	Special Search
+377,775	Longitude Correlation
+## SysListView32 id=59649 1175,119 536x416
+5,19	Sun
+90,19	-
+230,19	-
+380,19	12.0185 deg
+5,37	Moon
+90,37	-
+230,37	-
+380,37	12.2129 deg
+5,55	Mars
+90,55	-
+230,55	-
+380,55	17.5334 deg
+5,73	Mercury
+90,73	-
+230,73	-
+380,73	11.0497 deg
+5,91	Jupiter
+90,91	Yes
+230,91	-
+380,91	7.8754 deg
+5,109	Venus
+90,109	-
+230,109	-
+380,109	13.7051 deg
+5,127	Saturn
+90,127	Yes
+230,127	-
+380,127	8.0573 deg
+5,145	Rahu
+90,145	-
+230,145	-
+380,145	13.4654 deg
+5,163	Ketu
+90,163	-
+230,163	-
+380,163	10.4654 deg
+5,181	Maandi
+90,181	-
+230,181	-
+380,181	9.3147 deg
+5,199	Lagna
+90,199	Yes
+230,199	-
+380,199	6.1052 deg
+5,217	2nd house
+90,217	-
+230,217	-
+380,217	9.0434 deg
+5,235	3rd house
+90,235	-
+230,235	-
+380,235	3.8080 deg
+5,253	4th house
+90,253	-
+230,253	-
+380,253	8.3406 deg
+5,271	5th house
+90,271	Yes
+230,271	-
+380,271	0.8080 deg
+5,289	6th house
+90,289	-
+230,289	-
+380,289	4.0434 deg
+5,307	7th house
+90,307	-
+230,307	-
+380,307	6.1052 deg
+5,325	8th house
+90,325	-
+230,325	-
+380,325	6.0434 deg
+5,343	9th house
+90,343	Yes
+230,343	-
+380,343	0.8080 deg
+5,361	10th house
+90,361	-
+230,361	-
+380,361	3.3406 deg
+5,379	11th house
+90,379	-
+230,379	-
+380,379	6.8080 deg
+5,397	12th house
+90,397	-
+230,397	-
+380,397	4.0434 deg
+## AfxFrameOrView42s id=59664 426,542 742x341
+10,10	Natal Chart:
+10,50	Date:
+10,70	Time:
+10,90	Time Zone:
+10,110	Place:
+10,160	Lunar Yr-Mo:
+10,180	Tithi:
+10,220	Vedic Weekday:
+10,240	Nakshatra:
+10,280	Yoga:
+10,300	Karana:
+10,320	Hora Lord:
+10,340	Mahakala Hora:
+10,360	Kaala Lord:
+10,380	Gouri Panchanga:
+10,410	Sunrise:
+10,430	Sunset:
+10,450	Janma Ghatis:
+10,480	Ayanamsa:
+10,500	Sid Time:
+10,520	Karaka Tithi:
+10,560	Karaka Yoga:
+160,50	April 4, 2030
+160,70	17:50:40
+160,90	5:30:00 (East of GMT)
+160,110	81 E 08' 00", 16 N 10' 00"
+160,130	Machilipatnam, India
+160,160	Sadharana - Chaitra
+160,180	Sukla Dwitiya (Mo) [Bhaga Maalini]
+160,200	  (51.93% left)
+160,220	Thursday (Ju)
+160,240	Aswini (Ke)
+160,260	  (37.85% left)
+160,280	Vaidhriti (Ju) (8.96% left)
+160,300	Balava (Mo) (3.86% left)
+160,320	Mercury (5 min sign: Ge)
+160,340	Mercury (5 min sign: Ge)
+160,360	Mars (Mahakala: Mars)
+160,380	Shubha (Choghadiya)
+160,410	6:02:02
+160,430	18:15:12
+160,450	29.5267
+160,480	24-15-49.25
+160,500	6:36:40
+160,520	Krishna Dwadasi (Me) [Vijaya]
+160,540	  (16.99% left)
+160,560	Priti (Me) (56.93% left)
+## SysListView32 id=59665 1175,542 536x341
+5,19	Sun
+100,19	Parama Mitra (Good friend)
+300,19	Taamra - copper
+430,19	12th
+530,19	-
+680,19	-
+5,37	Moon
+100,37	Janma (Birth)
+300,37	-
+430,37	1st (Good)
+530,37	-
+680,37	-
+5,55	Mars
+100,55	Janma (Birth)
+300,55	Swarna - golden
+430,55	1st
+530,55	-
+680,55	-
+5,73	Mercury
+100,73	Janma (Birth)
+300,73	Taamra - copper
+430,73	1st
+530,73	-
+680,73	-
+5,91	Jupiter
+100,91	Naidhana (Death)
+300,91	Swarna - golden
+430,91	8th
+530,91	-
+680,91	-
+5,109	Venus
+100,109	Pratyak (Obstacles)
+300,109	Swarna - golden
+430,109	11th (Good)
+530,109	-
+680,109	-
+5,127	Saturn
+100,127	Vipat (Danger)
+300,127	Rajata - silver
+430,127	1st
+530,127	-
+680,127	-
+5,145	Rahu
+100,145	Parama Mitra (Good friend)
+300,145	Swarna - golden
+430,145	8th
+530,145	-
+680,145	-
+5,163	Ketu
+100,163	Pratyak (Obstacles)
+300,163	Swarna - golden
+430,163	2nd
+530,163	-
+680,163	-
+5,199	Reference:
+100,199	Moon of natal D-1
 # CONTROLS
-0,0	Afx:400000:b:10003:6:28b0a99	Jagannatha Hora - ref2030.jhd
+0,0	Afx:400000:b:10003:6:b6b02b7	Jagannatha Hora - ref2030.jhd
 8,84	Static	Chakras
 8,84	Static	Basics
 8,84	Static	Strengths

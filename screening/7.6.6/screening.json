@@ -4,11 +4,11 @@
  "exe": "f:\\Screening\\JHora_7.6.6.0\\bin\\jhora.exe",
  "exe_sha256": "aae674843ba85226f6acee953f8147cc5364bb9295ddc3ba5e71cd1a8f459ac6",
  "chart": "ref2030.jhd",
- "started": "2026-11-29 10:06",
+ "started": "2026-11-29 15:24",
  "ini_before": {
   "f:\\Screening\\JHora_7.6.6.0\\jhcore\\jhora.ini": "c5b57a3257df256f7ed6c3c72ac9cf9eeef9e27058034aafd091e2d01ce05828"
  },
- "finished": "2026-11-29 11:18",
+ "finished": "2026-11-29 16:43",
  "capture_code": 0,
  "ini_after": {
   "f:\\Screening\\JHora_7.6.6.0\\jhcore\\jhora.ini": "c5b57a3257df256f7ed6c3c72ac9cf9eeef9e27058034aafd091e2d01ce05828"

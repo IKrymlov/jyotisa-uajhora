@@ -1,6 +1,283 @@
 # GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,307	1
+245,348	Mo
+303,348	Ma
+274,326	Me
+274,348	Sa
+245,370	SL
+303,370	A5
+294,291	2
+347,282	Ke
+347,304	Ur
+347,260	PP
+347,238	Md
+318,282	Gk
+207,203	3
+289,260	A2
+260,260	A6
+294,115	4
+347,150	A7
+272,104	5
+289,84	A9
+184,192	6
+201,106	As
+186,62	GL
+201,172	A3
+96,104	7
+113,84	A4
+84,84	A11
+105,106	UL
+82,115	8
+26,106	(Ju)
+26,128	Ra
+26,84	AL
+169,203	9
+82,291	10
+26,282	Pl
+26,326	A8
+96,307	11
+69,348	Ve
+127,348	BB
+127,370	A10
+184,219	12
+201,282	Su
+186,238	Ne
+157,260	HL
+24,10	Natal Chart
+24,10	Rasi
+272,494	1
+274,452	Ma
+245,430	Gk
+184,582	2
+201,496	As
+201,562	A3
+96,494	3
+98,452	Mo
+69,430	Me
+127,430	Pl
+113,474	A4
+82,505	4
+26,496	(Ju)
+26,518	Ur
+26,474	Md
+169,593	5
+113,584	Ke
+98,540	PP
+82,681	6
+96,697	7
+69,738	BB
+127,760	A10
+184,609	8
+201,672	Ve
+186,628	HL
+201,738	A9
+172,738	A11
+272,697	9
+245,738	Sa
+303,738	Ne
+274,716	SL
+303,760	A5
+325,760	A6
+294,681	10
+347,672	Su
+347,716	UL
+207,593	11
+289,584	Ra
+274,540	GL
+245,562	AL
+289,650	A7
+260,650	A8
+294,505	12
+347,540	A2
+24,400	Natal Chart
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Key Info
+66,775	Houses
+126,775	Amsa rulers
+214,775	KP
+## SysListView32 id=13578 424,117 1289x768
+5,19	Lagna
+120,19	6
+190,19	2
+260,19	Aswini Kumaras
+5,37	Sun
+120,37	9
+190,37	1
+260,37	Ganesa
+5,55	Moon
+120,55	4
+190,55	4
+260,55	Ahi (Sarpa)
+5,73	Mars
+120,73	2
+190,73	2
+260,73	Aswini Kumaras
+5,91	Mercury
+120,91	4
+190,91	4
+260,91	Ahi (Sarpa)
+5,109	Jupiter (R)
+120,109	2
+190,109	2
+260,109	Aswini Kumaras
+5,127	Venus
+120,127	2
+190,127	2
+260,127	Aswini Kumaras
+5,145	Saturn
+120,145	12
+190,145	4
+260,145	Ahi (Sarpa)
+5,163	Rahu
+120,163	10
+190,163	2
+260,163	Aswini Kumaras
+5,181	Ketu
+120,181	10
+190,181	2
+260,181	Aswini Kumaras
+5,199	Uranus
+120,199	9
+190,199	1
+260,199	Ganesa
+5,217	Neptune
+120,217	7
+190,217	3
+260,217	Yama
+5,235	Pluto
+120,235	7
+190,235	3
+260,235	Yama
+5,253	Bhava Lagna
+120,253	7
+190,253	3
+260,253	Yama
+5,271	Hora Lagna
+120,271	6
+190,271	2
+260,271	Aswini Kumaras
+5,289	Ghati Lagna
+120,289	3
+190,289	3
+260,289	Yama
+5,307	Vighati Lagna
+120,307	10
+190,307	2
+260,307	Aswini Kumaras
+5,325	Pranapada Lagna
+120,325	10
+190,325	2
+260,325	Aswini Kumaras
+5,343	Sree Lagna
+120,343	12
+190,343	4
+260,343	Ahi (Sarpa)
+5,361	Indu Lagna
+120,361	4
+190,361	4
+260,361	Ahi (Sarpa)
+5,379	Bhrigu Bindu
+120,379	1
+190,379	1
+260,379	Ganesa
+5,397	Kunda
+120,397	6
+190,397	2
+260,397	Aswini Kumaras
+5,415	Dhooma
+120,415	2
+190,415	2
+260,415	Aswini Kumaras
+5,433	Vyatipata
+120,433	11
+190,433	3
+260,433	Yama
+5,451	Parivesha
+120,451	11
+190,451	3
+260,451	Yama
+5,469	Indra Chapa
+120,469	2
+190,469	2
+260,469	Aswini Kumaras
+5,487	Upaketu
+120,487	9
+190,487	1
+260,487	Ganesa
+5,505	Kaala
+120,505	2
+190,505	2
+260,505	Aswini Kumaras
+5,523	Mrityu
+120,523	7
+190,523	3
+260,523	Yama
+5,541	Artha Prahara
+120,541	4
+190,541	4
+260,541	Ahi (Sarpa)
+5,559	Yama Ghantaka
+120,559	2
+190,559	2
+260,559	Aswini Kumaras
+5,577	Maandi
+120,577	10
+190,577	2
+260,577	Aswini Kumaras
+5,595	Gulika
+120,595	5
+190,595	1
+260,595	Ganesa
+5,613	Prana Sphuta
+120,613	10
+190,613	2
+260,613	Aswini Kumaras
+5,631	Deha Sphuta
+120,631	8
+190,631	4
+260,631	Ahi (Sarpa)
+5,649	Mrityu Sphuta
+120,649	5
+190,649	1
+260,649	Ganesa
+5,667	Sookshma TriSphuta
+120,667	10
+190,667	2
+260,667	Aswini Kumaras
+5,685	Tithi Sphuta
+120,685	8
+190,685	4
+260,685	Ahi (Sarpa)
+5,703	Yoga Sphuta (Sun-Moon)
+120,703	12
+190,703	4
+260,703	Ahi (Sarpa)
+5,721	Rahu Tithi Sphuta
+120,721	2
+190,721	2
+260,721	Aswini Kumaras
+5,739	Kshetra Sphuta
+120,739	6
+190,739	2
+260,739	Aswini Kumaras
+5,757	Beeja Sphuta
+120,757	12
+190,757	4
+260,757	Ahi (Sarpa)
 # CONTROLS
-0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+0,0	Afx:400000:b:10003:6:57e0eed	Jagannatha Hora - ref2030.jhd
 8,84	Static	Chakras
 423,117	Static	Key Info
 423,117	Static	Houses

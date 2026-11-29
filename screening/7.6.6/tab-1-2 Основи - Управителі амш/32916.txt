@@ -1,6 +1,283 @@
 # GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,307	1
+245,348	Mo
+303,348	Ma
+274,326	Me
+274,348	Sa
+245,370	SL
+303,370	A5
+294,291	2
+347,282	Ke
+347,304	Ur
+347,260	PP
+347,238	Md
+318,282	Gk
+207,203	3
+289,260	A2
+260,260	A6
+294,115	4
+347,150	A7
+272,104	5
+289,84	A9
+184,192	6
+201,106	As
+186,62	GL
+201,172	A3
+96,104	7
+113,84	A4
+84,84	A11
+105,106	UL
+82,115	8
+26,106	(Ju)
+26,128	Ra
+26,84	AL
+169,203	9
+82,291	10
+26,282	Pl
+26,326	A8
+96,307	11
+69,348	Ve
+127,348	BB
+127,370	A10
+184,219	12
+201,282	Su
+186,238	Ne
+157,260	HL
+24,10	Natal Chart
+24,10	Rasi
+272,494	1
+274,452	Ma
+245,430	Gk
+184,582	2
+201,496	As
+201,562	A3
+96,494	3
+98,452	Mo
+69,430	Me
+127,430	Pl
+113,474	A4
+82,505	4
+26,496	(Ju)
+26,518	Ur
+26,474	Md
+169,593	5
+113,584	Ke
+98,540	PP
+82,681	6
+96,697	7
+69,738	BB
+127,760	A10
+184,609	8
+201,672	Ve
+186,628	HL
+201,738	A9
+172,738	A11
+272,697	9
+245,738	Sa
+303,738	Ne
+274,716	SL
+303,760	A5
+325,760	A6
+294,681	10
+347,672	Su
+347,716	UL
+207,593	11
+289,584	Ra
+274,540	GL
+245,562	AL
+289,650	A7
+260,650	A8
+294,505	12
+347,540	A2
+24,400	Natal Chart
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Key Info
+66,775	Houses
+126,775	Amsa rulers
+214,775	KP
+## SysListView32 id=13578 424,117 1289x768
+5,19	Lagna
+120,19	1
+190,19	2
+260,19	Pitris  -  Moon
+5,37	Sun
+120,37	2
+190,37	1
+260,37	Devas  -  Sun
+5,55	Moon
+120,55	1
+190,55	1
+260,55	Devas  -  Sun
+5,73	Mars
+120,73	1
+190,73	1
+260,73	Devas  -  Sun
+5,91	Mercury
+120,91	1
+190,91	1
+260,91	Devas  -  Sun
+5,109	Jupiter (R)
+120,109	1
+190,109	2
+260,109	Pitris  -  Moon
+5,127	Venus
+120,127	1
+190,127	1
+260,127	Devas  -  Sun
+5,145	Saturn
+120,145	2
+190,145	2
+260,145	Pitris  -  Moon
+5,163	Rahu
+120,163	2
+190,163	1
+260,163	Devas  -  Sun
+5,181	Ketu
+120,181	2
+190,181	1
+260,181	Devas  -  Sun
+5,199	Uranus
+120,199	2
+190,199	1
+260,199	Devas  -  Sun
+5,217	Neptune
+120,217	2
+190,217	1
+260,217	Devas  -  Sun
+5,235	Pluto
+120,235	2
+190,235	1
+260,235	Devas  -  Sun
+5,253	Bhava Lagna
+120,253	2
+190,253	1
+260,253	Devas  -  Sun
+5,271	Hora Lagna
+120,271	1
+190,271	2
+260,271	Pitris  -  Moon
+5,289	Ghati Lagna
+120,289	1
+190,289	2
+260,289	Pitris  -  Moon
+5,307	Vighati Lagna
+120,307	2
+190,307	1
+260,307	Devas  -  Sun
+5,325	Pranapada Lagna
+120,325	2
+190,325	1
+260,325	Devas  -  Sun
+5,343	Sree Lagna
+120,343	2
+190,343	2
+260,343	Pitris  -  Moon
+5,361	Indu Lagna
+120,361	1
+190,361	2
+260,361	Pitris  -  Moon
+5,379	Bhrigu Bindu
+120,379	1
+190,379	1
+260,379	Devas  -  Sun
+5,397	Kunda
+120,397	1
+190,397	1
+260,397	Devas  -  Sun
+5,415	Dhooma
+120,415	1
+190,415	1
+260,415	Devas  -  Sun
+5,433	Vyatipata
+120,433	2
+190,433	1
+260,433	Devas  -  Sun
+5,451	Parivesha
+120,451	2
+190,451	1
+260,451	Devas  -  Sun
+5,469	Indra Chapa
+120,469	1
+190,469	1
+260,469	Devas  -  Sun
+5,487	Upaketu
+120,487	2
+190,487	2
+260,487	Pitris  -  Moon
+5,505	Kaala
+120,505	1
+190,505	2
+260,505	Pitris  -  Moon
+5,523	Mrityu
+120,523	2
+190,523	2
+260,523	Pitris  -  Moon
+5,541	Artha Prahara
+120,541	1
+190,541	2
+260,541	Pitris  -  Moon
+5,559	Yama Ghantaka
+120,559	1
+190,559	1
+260,559	Devas  -  Sun
+5,577	Maandi
+120,577	2
+190,577	1
+260,577	Devas  -  Sun
+5,595	Gulika
+120,595	1
+190,595	2
+260,595	Pitris  -  Moon
+5,613	Prana Sphuta
+120,613	2
+190,613	2
+260,613	Pitris  -  Moon
+5,631	Deha Sphuta
+120,631	2
+190,631	1
+260,631	Devas  -  Sun
+5,649	Mrityu Sphuta
+120,649	1
+190,649	2
+260,649	Pitris  -  Moon
+5,667	Sookshma TriSphuta
+120,667	2
+190,667	1
+260,667	Devas  -  Sun
+5,685	Tithi Sphuta
+120,685	2
+190,685	2
+260,685	Pitris  -  Moon
+5,703	Yoga Sphuta (Sun-Moon)
+120,703	2
+190,703	1
+260,703	Devas  -  Sun
+5,721	Rahu Tithi Sphuta
+120,721	1
+190,721	1
+260,721	Devas  -  Sun
+5,739	Kshetra Sphuta
+120,739	1
+190,739	2
+260,739	Pitris  -  Moon
+5,757	Beeja Sphuta
+120,757	2
+190,757	2
+260,757	Pitris  -  Moon
 # CONTROLS
-0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+0,0	Afx:400000:b:10003:6:57e0eed	Jagannatha Hora - ref2030.jhd
 8,84	Static	Chakras
 423,117	Static	Key Info
 423,117	Static	Houses

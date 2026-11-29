@@ -1,6 +1,74 @@
 # GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxWnd42s id=13576 9,115 1705x802
+3,10	Many Vargas
+98,10	Mixed 2-Vargas
+209,10	Kalachakra
+291,10	Sarvatobhadra
+396,10	Kota Chakra
+484,10	Surya Kalanala
+593,10	Chandra Kalanala
+718,10	Sudarsana
+798,10	Shoola
+853,10	Tripataki
+## AfxFrameOrView42s id=13578 10,146 1705x770
+353,53	Reva
+353,129	Aswi
+353,204	Bhar
+384,289	Krit
+464,251	Rohi
+525,195	Mrig
+586,138	Ardr
+677,384	Puna
+596,384	Push
+515,384	Asre
+424,384	Magh
+464,459	PPha
+525,516	UPha
+586,572	Hast
+353,657	Chit
+353,582	Swat
+353,506	Visa
+323,440	Anu
+242,459	Jye
+181,516	Mool
+121,572	PSha
+30,384	USha
+111,384	Abhi
+191,384	Srav
+282,327	Dhan
+242,251	Sata
+181,195	PBha
+121,138	UBha
+303,20	EAST: Indra (power)
+566,95	SE: Agni (prosperity)
+586,360	S: Yama (death)
+566,648	SW: Nirriti (curses of gods)
+303,724	W: Varuna (suffering/foreign things)
+40,648	NW: Vayu (wandering)
+20,360	N: Kubera (money)
+40,95	NE: Isana (blessings of gods)
+20,20	Planets:
+360,70	Su
+360,146	Mo
+360,160	Ma
+360,174	Me
+360,523	(Ju)
+289,344	Ve
+391,306	Sa
+249,476	Ra
+532,212	Ke
 # CONTROLS
-0,0	Afx:400000:b:10003:6:73c0555	Jagannatha Hora - ref2030.jhd
+0,0	Afx:400000:b:10003:6:9250b13	Jagannatha Hora - ref2030.jhd
 9,115	Static	Many Vargas
 9,115	Static	Mixed 2-Vargas
 9,115	Static	Kalachakra
