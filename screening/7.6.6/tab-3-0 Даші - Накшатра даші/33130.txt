@@ -1,0 +1,41 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1f201c5	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+428,127	Button#3	<
+449,127	Button#4	|
+466,127	Button#5	>
+494,127	Button#2	Quick Info
+614,127	Button#1	Options
+423,117	Static	Nakshatra dasas
+423,117	Static	Rasi dasas
+423,117	Static	Other dasas
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Vimsottari Seed Strength Comparison Help
+# DIALOG CONTROLS
+0,0	Afx:400000:b:10003:6:32a0f49	Vimsottari Seed Strength Comparison Help
+8,51	LV	House | Start | End | Planets in it
+8,51	LV	1st | 0 Ar 00' 00.00" | 0 Ta 00' 00.00" | Mo, Ma, Me, Sa
+8,51	LV	2nd | 0 Ta 00' 00.00" | 0 Ge 00' 00.00" | Ke
+8,51	LV	3rd | 0 Ge 00' 00.00" | 0 Cn 00' 00.00" | 
+8,51	LV	4th | 0 Cn 00' 00.00" | 0 Le 00' 00.00" | 
+8,51	LV	5th | 0 Le 00' 00.00" | 0 Vi 00' 00.00" | 
+8,51	LV	6th | 0 Vi 00' 00.00" | 0 Li 00' 00.00" | 
+8,51	LV	7th | 0 Li 00' 00.00" | 0 Sc 00' 00.00" | 
+8,51	LV	8th | 0 Sc 00' 00.00" | 0 Sg 00' 00.00" | Ju, Ra
+8,51	LV	9th | 0 Sg 00' 00.00" | 0 Cp 00' 00.00" | 
+8,51	LV	10th | 0 Cp 00' 00.00" | 0 Aq 00' 00.00" | 
+8,51	LV	11th | 0 Aq 00' 00.00" | 0 Pi 00' 00.00" | Ve
+8,51	LV	12th | 0 Pi 00' 00.00" | 0 Ar 00' 00.00" | Su
+8,51	LV	 |  |  | 
+8,51	LV	Three | planets in kendras | (excluding Moon) | 

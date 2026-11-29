@@ -1,0 +1,46 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:21802a7	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+423,117	Static	Ashtakavarga
+426,119	LV	Planet | Shadbala | In rupas | % Strength | IshtaPhala | KashtaPhala
+426,119	LV	Sun | 455.64 | 7.59 | 151.88 | 42.97 | 12.87
+426,119	LV	Moon | 411.26 | 6.85 | 114.24 | 17.51 | 21.11
+426,119	LV	Mars | 524.70 | 8.74 | 174.90 | 13.22 | 34.65
+426,119	LV	Mercury | 431.53 | 7.19 | 102.75 | 14.12 | 42.93
+426,119	LV	Jupiter | 339.10 | 5.65 | 86.95 | 30.85 | 23.62
+426,119	LV	Venus | 362.97 | 6.05 | 109.99 | 37.66 | 21.56
+426,119	LV	Saturn | 382.28 | 6.37 | 127.43 | 6.35 | 51.19
+426,302	LV	Planet | Dwadasa-vargeeya
+426,302	LV	Sun | 4 (out of 12)
+426,302	LV	Moon | 8 (out of 12)
+426,302	LV	Mars | 10 (out of 12)
+426,302	LV	Mercury | 5 (out of 12)
+426,302	LV	Jupiter | 8 (out of 12)
+426,302	LV	Venus | 7 (out of 12)
+426,302	LV	Saturn | 7 (out of 12)
+426,509	LV	Yoga | Varga | Yoga givers | Results ascribed to yoga | Brief definition of yoga
+426,509	LV	Ubhayachara | D-1 | Ma, Me, Sa, Ve | Enjoys comforts, king or an equal | Planets other than Moon in 2nd and 12th from Sun
+426,509	LV	Chandra-Mangala | D-1 | Mo, Ma | Worldly wise and materially successful | Moon and Mars together or in mutual 7ths
+426,509	LV	Kedaara | D-1 | Naabhasa yoga - throughout life | Happy, wealthy, helpful and may be an agriculturalist | Seven planets in 4 rasis
+426,509	LV	Sarala | D-1 | Ma | Long-lived, fearless, learned, celebrated, prosperous | The 8th lord in the 8th house
+426,509	LV	Rajayoga | D-1 | Me, Sa | Successful and high achievements | Conjunction, aspect or exchange of kendra/kona lords
+426,509	LV	Maha Yogada | D-1 | Su | Power, authority and wealth | Associated with lagna, GL and HL (by aspect, conjunction or ownership)
+426,509	LV	Yogada (GL) | D-1 | Me | Power and authority | Associated with lagna and GL (by aspect, conjunction or ownership)
+426,509	LV	Viparita Raja Yoga | D-1 | Sa | Success after pressures or someone else's losses | 6th lord in 8th or 12th
+426,509	LV	Viparita Raja Yoga | D-1 | Sa, Ma | Success after pressures or someone else's losses | The 6th and 8th lords in conjunction or samasaptaka
+426,509	LV	Raja Sambandha | D-1 | Me, Me | Important person in a king's court | Dispositor of amatya karaka conjoining/aspecting 10th lord
+426,509	LV	Parivraja/Pravrajya | D-1 | Sa, Mo | Inclination to renounce material comforts | Moon and Saturn together aspecting arudha lagna
+423,117	Static	Other strengths
+423,117	Static	Bar graphs
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

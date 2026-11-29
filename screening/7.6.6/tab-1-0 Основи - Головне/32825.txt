@@ -1,0 +1,27 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:180036f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Chara karaka | Planet | Meaning of portfolio
+426,119	LV	AK | Saturn | Self
+426,119	LV	AmK | Sun | Minister (advisor)
+426,119	LV	BK | Mercury | Brother (associate)
+426,119	LV	MK | Moon | Mother (nourisher)
+426,119	LV	PK | Venus | Son (follower)
+426,119	LV	GK | Mars | Cousin (rival)
+426,119	LV	DK | Jupiter | Spouse (partner)
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

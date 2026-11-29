@@ -1,0 +1,67 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:80902b9	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+473,127	Button#1001	Back to Natal Chart
+464,187	Button#1004	Find Angular Return Chart
+437,298	ComboBox#1006	before
+500,340	ComboBox#1007	June
+576,338	Edit#102	15
+624,338	Edit#103	2026
+503,381	Edit#1008	12
+563,381	Edit#1009	0
+624,381	Edit#1010	0
+500,423	Edit#1020	5
+554,423	Edit#1021	30
+605,425	ComboBox#1079	East of GMT
+705,202	Button#1018	Tithi Ashtottari dasa
+705,272	Button#1017	Narayana dasa
+705,296	Button#1019	Mixed TP-Natal Chart
+462,152	Static	Must click this at the end
+705,145	Static	You can go to other views and see dasas, strengths etc of this chart. For convenience, some links are given below.
+687,124	Button	Links
+482,212	Static	Edit data below and click
+612,343	Static	,
+507,327	Static	Month
+578,325	Static	Date
+627,324	Static	Year
+455,384	Static	Time:
+551,384	Static	:
+612,384	Static	:
+431,428	Static	Time Zone:
+503,410	Static	Hour
+542,428	Static	:
+560,410	Static	Min
+455,342	Static	Date:
+507,366	Static	Hour
+567,366	Static	Min
+629,366	Static	Sec
+705,249	Button#1023	Yoga Vimsottari dasa
+705,226	Button#1014	Vimsottari dasa
+572,264	ComboBox#1012	Lagna
+429,264	ComboBox#1011	Lagna
+456,241	Static	Find the angular return between
+531,267	Static	and
+543,303	Static	the following date and time.
+1110,486	LV	Planet | Combust?
+1110,486	LV	Mars | -
+1110,486	LV	Mercury | -
+1110,486	LV	Jupiter | -
+1110,486	LV	Venus | -
+1110,486	LV	Saturn | -
+423,117	Static	Angular Return
+423,117	Static	Progressions
+423,117	Static	Prasna (Horary)
+423,117	Static	Panchanga
+423,117	Static	Laghu Parasari
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

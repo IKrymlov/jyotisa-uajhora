@@ -1,0 +1,34 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1dd0b13	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Choose the base nakshatra
+# DIALOG CONTROLS
+0,0	#32770	Choose the base nakshatra
+65,117	ComboBox#1005	Stick to the default base star mentioned above
+110,166	ComboBox#1003	Aswini
+95,231	Button#1	OK
+200,231	Button#2	Cancel
+5,69	Static#1008	Natal Moonstar is taken as the base nakshatra.
+5,85	Static#1010	It is placed in the northeastern corner.

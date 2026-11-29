@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-24 (Trd)
+424,117	LV	Lagna | 12 | 1 | Skanda
+424,117	LV	Sun | 17 | 8 | Antaka
+424,117	LV	Moon | 7 | 7 | Maya
+424,117	LV	Mars | 3 | 3 | Anala
+424,117	LV	Mercury | 8 | 8 | Antaka
+424,117	LV	Jupiter (R) | 3 | 10 | Govinda
+424,117	LV	Venus | 4 | 4 | Viswa-karmaa
+424,117	LV	Saturn | 23 | 11 | Madana
+424,117	LV	Rahu | 20 | 5 | Bhaga
+424,117	LV	Ketu | 20 | 5 | Bhaga
+424,117	LV	Uranus | 17 | 8 | Antaka
+424,117	LV	Neptune | 14 | 11 | Madana
+424,117	LV	Pluto | 14 | 11 | Madana
+424,117	LV	Bhava Lagna | 14 | 11 | Madana
+424,117	LV	Hora Lagna | 12 | 1 | Skanda
+424,117	LV	Ghati Lagna | 5 | 8 | Antaka
+424,117	LV	Vighati Lagna | 19 | 6 | Mitra
+424,117	LV	Pranapada Lagna | 19 | 6 | Mitra
+424,117	LV	Sree Lagna | 23 | 11 | Madana
+424,117	LV	Indu Lagna | 7 | 6 | Mitra
+424,117	LV	Bhrigu Bindu | 1 | 1 | Skanda
+424,117	LV	Kunda | 11 | 11 | Madana
+424,117	LV	Dhooma | 4 | 4 | Viswa-karmaa
+424,117	LV	Vyatipata | 21 | 4 | Viswa-karmaa
+424,117	LV	Parivesha | 21 | 4 | Viswa-karmaa
+424,117	LV	Indra Chapa | 4 | 4 | Viswa-karmaa
+424,117	LV	Upaketu | 17 | 5 | Bhaga
+424,117	LV	Kaala | 4 | 9 | Vrisha-dhwaja
+424,117	LV	Mrityu | 14 | 2 | Parasu Raama
+424,117	LV	Artha Prahara | 8 | 5 | Bhaga
+424,117	LV	Yama Ghantaka | 4 | 4 | Viswa-karmaa
+424,117	LV	Maandi | 19 | 6 | Mitra
+424,117	LV	Gulika | 10 | 3 | Anala
+424,117	LV	Prana Sphuta | 20 | 8 | Antaka
+424,117	LV	Deha Sphuta | 15 | 10 | Govinda
+424,117	LV	Mrityu Sphuta | 10 | 3 | Anala
+424,117	LV	Sookshma TriSphuta | 20 | 5 | Bhaga
+424,117	LV	Tithi Sphuta | 15 | 3 | Anala
+424,117	LV	Yoga Sphuta (Sun-Moon) | 24 | 1 | Skanda
+424,117	LV	Rahu Tithi Sphuta | 3 | 3 | Anala
+424,117	LV	Kshetra Sphuta | 12 | 1 | Skanda
+424,117	LV	Beeja Sphuta | 23 | 11 | Madana
+424,117	LV	TriSphuta | 4 | 9 | Vrisha-dhwaja
+424,117	LV	ChatusSphuta | 20 | 8 | Antaka
+424,117	LV	PanchaSphuta | 16 | 4 | Viswa-karmaa
+424,117	LV	Yoga Sphuta | 2 | 11 | Madana
+424,117	LV	Avayoga Sphuta | 8 | 5 | Bhaga
+424,117	LV	Varnada Lagna | 12 | 12 | Bheema
+424,117	LV	V2 | 12 | 1 | Skanda
+424,117	LV	V3 | 12 | 12 | Bheema
+424,117	LV	V4 | 12 | 1 | Skanda
+424,117	LV	V5 | 12 | 12 | Bheema
+424,117	LV	V6 | 12 | 1 | Skanda
+424,117	LV	V7 | 12 | 12 | Bheema
+424,117	LV	V8 | 12 | 1 | Skanda
+424,117	LV	V9 | 12 | 12 | Bheema
+424,117	LV	V10 | 12 | 1 | Skanda
+424,117	LV	V11 | 12 | 12 | Bheema
+424,117	LV	V12 | 12 | 1 | Skanda
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

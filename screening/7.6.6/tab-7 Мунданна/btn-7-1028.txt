@@ -1,0 +1,143 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:9c60417	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+453,163	Button#1015	Swearing-in Chart Mode
+465,122	Button#1016	Back to Natal Chart
+453,146	Static	Must click this at the end
+890,141	Static	Compressed dasas can be found in the dasa view. Some links:
+896,172	Button#1014	Vimsottari dasa
+441,231	Static	Years (of 365.24219 days):
+527,229	Edit#100	1
+441,262	Static	Plus days:
+527,254	Edit#101	0
+438,185	Static	Treat the current chart as a mundane chart with the following time period of effect (edit the data and click the button)
+896,197	Button#1017	Narayana dasa
+890,367	Button#1018	Planetary Transit Mode
+885,393	Static	Find when the following planet changed a zodiacal division (rasi, nakshatra, navamsa etc) before/after the current date (edit and click the button)
+879,450	ComboBox#1003	Sun
+960,450	ComboBox#1004	Rasi
+1047,450	ComboBox#1005	Before
+441,297	Button#1019	Solar New Year (Ar)
+576,301	ComboBox#1006	Previous
+441,345	Button#1020	Solar New Month
+576,346	ComboBox#1007	Previous
+884,242	Button#1021	Conjunction/Opposition Mode
+879,267	Static	Find when the following planets conjoined/opposed before/after the current date (edit and click the button)
+990,307	ComboBox#1012	Saturn
+879,307	ComboBox#1009	Jupiter
+1026,332	ComboBox#1010	Before
+666,145	Button#1022	Lunar New Year
+801,146	ComboBox#1029	Previous
+666,169	Button#1023	Lunar New Month
+801,169	ComboBox#1011	Previous
+881,124	Button	Dasas
+669,332	Button#1024	Annual Full Moon
+804,333	ComboBox#1030	Previous
+669,356	Button#1025	Monthly Full Moon
+804,356	ComboBox#1013	Previous
+666,193	Button#1026	New Lunar Day
+801,193	ComboBox#1027	Previous
+440,445	Button#1028	Eclipse Mode
+426,478	Static	Find the
+471,471	ComboBox#1031	Previous
+552,471	ComboBox#1032	Lunar
+426,501	Static	eclipse. Make a chart at
+666,224	Button#1033	Financial New Year
+801,224	ComboBox#1034	Previous
+441,322	Button#1035	Solar New Year (Cp)
+576,323	ComboBox#1008	Previous
+876,332	ComboBox#1036	Conjunction (yuti)
+552,497	ComboBox#1037	Start
+441,413	Button#1038	Ardra Pravesha
+576,414	ComboBox#1039	Previous
+666,254	Button#1040	Custom Lunar New Year using sign
+801,270	ComboBox#1041	Previous
+801,249	ComboBox#1042	Ar
+666,297	Button#1043	Fortnight Chart
+801,299	ComboBox#1044	Previous
+657,127	Button	Lunar Charts
+434,281	Button	Solar Charts
+441,372	Button#1045	Custom Solar New Year using sign
+575,390	ComboBox#1046	Previous
+575,369	ComboBox#1047	Ar
+660,395	Button#1052	Stationary Transit Mode
+654,421	Static	Find when the following planet changed retrogression status (i.e. retrograde/direct) before/after the current date (edit and click the button)
+677,478	ComboBox#1053	Jupiter
+774,478	ComboBox#1055	Before
+911,588	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+911,588	LV	Lagna | 21 Vi 10' 07.16" | Hast | 4 | Vi | Cn
+911,588	LV	Sun - GK | 4 Sg 57' 16.29" | Mool | 2 | Sg | Ta
+911,588	LV	Moon - DK | 3 Ge 29' 56.55" | Mrig | 4 | Ge | Sc
+911,588	LV	Mars - PK | 11 Cp 40' 35.34" | Srav | 1 | Cp | Ar
+911,588	LV	Mercury - MK | 23 Sg 15' 55.09" | PSha | 3 | Sg | Li
+911,588	LV	Jupiter - BK | 24 Li 15' 47.71" | Visa | 2 | Li | Ta
+911,588	LV	Venus (R) - AK | 29 Sg 27' 34.26" | USha | 1 | Sg | Sg
+911,588	LV	Saturn (R) - AmK | 24 Ar 36' 29.21" | Bhar | 4 | Ar | Sc
+911,588	LV	Rahu | 1 Sg 16' 52.47" | Mool | 1 | Sg | Ar
+911,588	LV	Ketu | 1 Ge 16' 52.47" | Mrig | 3 | Ge | Li
+911,588	LV	Uranus (R) | 21 Ta 43' 44.20" | Rohi | 4 | Ta | Cn
+911,588	LV	Neptune | 14 Pi 04' 05.79" | UBha | 4 | Pi | Sc
+911,588	LV	Pluto | 14 Cp 36' 28.86" | Srav | 2 | Cp | Ta
+911,588	LV	Maandi | 9 Li 51' 01.24" | Swat | 1 | Li | Sg
+911,588	LV	Gulika | 28 Vi 20' 20.29" | Chit | 2 | Vi | Vi
+911,588	LV	Bhava Lagna | 13 Vi 52' 33.17" | Hast | 2 | Vi | Ta
+911,588	LV	Hora Lagna | 23 Ge 35' 16.88" | Puna | 2 | Ge | Ta
+911,588	LV	Ghati Lagna | 22 Li 43' 28.02" | Visa | 1 | Li | Ar
+911,588	LV	Vighati Lagna | 18 Ge 24' 23.72" | Ardr | 4 | Ge | Pi
+911,588	LV	Varnada Lagna | 21 Sg 10' 07.16" | PSha | 3 | Sg | Le
+911,588	LV	Sree Lagna | 25 Ge 38' 34.11" | Puna | 2 | Ge | Ta
+911,588	LV	Pranapada Lagna | 19 Li 11' 50.55" | Swat | 4 | Li | Pi
+911,588	LV	Indu Lagna | 3 Ge 29' 56.55" | Mrig | 4 | Ge | Sc
+911,588	LV	Bhrigu Bindu | 2 Pi 23' 24.51" | PBha | 4 | Pi | Cn
+911,588	LV	Dhooma | 18 Ar 17' 16.29" | Bhar | 2 | Ar | Vi
+911,588	LV	Vyatipata | 11 Pi 42' 43.71" | UBha | 3 | Pi | Li
+911,588	LV	Parivesha | 11 Vi 42' 43.71" | Hast | 1 | Vi | Ar
+911,588	LV	Indra Chapa | 18 Li 17' 16.29" | Swat | 4 | Li | Pi
+911,588	LV	Upaketu | 4 Sc 57' 16.29" | Anu | 1 | Sc | Le
+911,588	LV	Kaala | 24 Sc 07' 47.96" | Jye | 3 | Sc | Aq
+911,588	LV	Mrityu | 7 Cn 36' 04.34" | Push | 2 | Cn | Vi
+911,588	LV	Artha Prahara | 29 Cn 55' 55.58" | Asre | 4 | Cn | Pi
+911,588	LV	Yama Ghantaka | 23 Le 04' 49.22" | PPha | 3 | Le | Li
+911,588	LV	Prana Sphuta | 14 Aq 10' 56.07" | Sata | 3 | Aq | Aq
+911,588	LV	Deha Sphuta | 26 Aq 19' 52.72" | PBha | 2 | Aq | Ta
+911,588	LV	Mrityu Sphuta | 23 Ta 19' 38.30" | Rohi | 4 | Ta | Cn
+911,588	LV	Sookshma TriSphuta | 3 Pi 50' 27.09" | UBha | 1 | Pi | Le
+911,588	LV	Tithi Sphuta | 28 Vi 32' 40.27" | Chit | 2 | Vi | Vi
+911,588	LV	Yoga Sphuta (Sun-Moon) | 8 Aq 27' 12.84" | Sata | 1 | Aq | Sg
+911,588	LV	Rahu Tithi Sphuta | 26 Pi 19' 36.18" | Reva | 3 | Pi | Aq
+911,588	LV	Kshetra Sphuta | 9 Li 26' 19.61" | Swat | 1 | Li | Sg
+911,588	LV	Beeja Sphuta | 28 Pi 40' 38.25" | Reva | 4 | Pi | Pi
+911,588	LV	TriSphuta | 23 Ta 00' 24.00" | Rohi | 4 | Ta | Cn
+911,588	LV	ChatusSphuta | 27 Cp 57' 40.28" | Dhan | 2 | Cp | Vi
+911,588	LV	PanchaSphuta | 29 Vi 14' 32.75" | Chit | 2 | Vi | Vi
+911,588	LV	V2 | 21 Ta 10' 07.16" | Rohi | 4 | Ta | Sc
+911,588	LV	V3 | 21 Ar 10' 07.16" | Bhar | 3 | Ar | Sg
+911,588	LV	V4 | 21 Ta 10' 07.16" | Rohi | 4 | Ta | Pi
+911,588	LV	V5 | 21 Sg 10' 07.16" | PSha | 3 | Sg | Ar
+911,588	LV	V6 | 21 Vi 10' 07.16" | Hast | 4 | Vi | Cn
+911,588	LV	V7 | 21 Le 10' 07.16" | PPha | 3 | Le | Le
+911,588	LV	V8 | 21 Ta 10' 07.16" | Rohi | 4 | Ta | Sc
+911,588	LV	V9 | 21 Ar 10' 07.16" | Bhar | 3 | Ar | Sg
+911,588	LV	V10 | 21 Ta 10' 07.16" | Rohi | 4 | Ta | Pi
+911,588	LV	V11 | 21 Le 10' 07.16" | PPha | 3 | Le | Ar
+911,588	LV	V12 | 21 Vi 10' 07.16" | Hast | 4 | Vi | Cn
+911,588	LV	Kunda | 4 Li 39' 39.67" | Chit | 4 | Li | Sc
+911,588	LV	Yoga Sphuta | 11 Ta 47' 12.84" | Rohi | 1 | Ta | Ar
+911,588	LV	Avayoga Sphuta | 18 Sc 27' 12.84" | Jye | 1 | Sc | Sg
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Tot Lun Ecli: Contact Times
+# DIALOG CONTROLS
+0,0	#32770	Tot Lun Ecli: Contact Times
+296,250	Button#2	ОК
+14,49	Static	Lunar eclipse shown below may or may not be visible at the place. Check if it is in the night time or not.       Start of penumbral phase: 1:10:40 (December 21, 2029)         Start of partial phase: 2:24:30 (December 21, 2029)         Start of totality: 3:43:56 (December 21, 2029)         Maximum eclipse point: 4:11:41 (December 21, 2029)         End of totality: 4:39:25 (December 21, 2029)         End of partial phase: 5:58:52 (December 21, 2029)         End of penumbral phase: 7:12:34 (December 21, 2029)

@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-60 (Trd)
+424,117	LV	Lagna | 30 | 31 | Mrityu
+424,117	LV	Sun | 42 | 19 | Mridu
+424,117	LV	Moon | 17 | 17 | Amrita
+424,117	LV	Mars | 6 | 6 | Kinnara
+424,117	LV	Mercury | 19 | 19 | Mridu
+424,117	LV	Jupiter (R) | 6 | 55 | Kroora
+424,117	LV	Venus | 10 | 10 | Vahni
+424,117	LV	Saturn | 58 | 58 | Payodhi
+424,117	LV	Rahu | 48 | 13 | Apaampati
+424,117	LV	Ketu | 48 | 13 | Apaampati
+424,117	LV	Uranus | 43 | 18 | Indu
+424,117	LV	Neptune | 34 | 27 | Kali-naasa
+424,117	LV	Pluto | 35 | 26 | Aardra
+424,117	LV	Bhava Lagna | 35 | 26 | Aardra
+424,117	LV	Hora Lagna | 29 | 32 | Kaala
+424,117	LV	Ghati Lagna | 12 | 49 | Chandra-mukhi
+424,117	LV	Vighati Lagna | 47 | 14 | Marutvaan
+424,117	LV	Pranapada Lagna | 48 | 13 | Apaampati
+424,117	LV	Sree Lagna | 57 | 57 | Amrita
+424,117	LV	Indu Lagna | 17 | 44 | Kaala
+424,117	LV	Bhrigu Bindu | 3 | 3 | Deva
+424,117	LV	Kunda | 27 | 27 | Kali-naasa
+424,117	LV	Dhooma | 8 | 8 | Kulaghna
+424,117	LV	Vyatipata | 53 | 8 | Kulaghna
+424,117	LV	Parivesha | 53 | 8 | Kulaghna
+424,117	LV	Indra Chapa | 8 | 8 | Kulaghna
+424,117	LV	Upaketu | 42 | 42 | Vamsa-kshaya
+424,117	LV	Kaala | 10 | 51 | Kaala Paavaka
+424,117	LV	Mrityu | 35 | 35 | Yama
+424,117	LV	Artha Prahara | 19 | 42 | Vamsa-kshaya
+424,117	LV	Yama Ghantaka | 8 | 8 | Kulaghna
+424,117	LV	Maandi | 46 | 15 | Kaala
+424,117	LV	Gulika | 24 | 37 | Sudhaa
+424,117	LV	Prana Sphuta | 50 | 50 | Praveena
+424,117	LV	Deha Sphuta | 36 | 25 | Deva
+424,117	LV	Mrityu Sphuta | 24 | 37 | Sudhaa
+424,117	LV	Sookshma TriSphuta | 49 | 12 | Pureeshaka
+424,117	LV	Tithi Sphuta | 36 | 36 | Kantaka
+424,117	LV	Yoga Sphuta (Sun-Moon) | 58 | 3 | Deva
+424,117	LV	Rahu Tithi Sphuta | 7 | 7 | Bhrashta
+424,117	LV	Kshetra Sphuta | 28 | 33 | Daavaagni
+424,117	LV	Beeja Sphuta | 56 | 56 | Ati-seetaka
+424,117	LV	TriSphuta | 9 | 52 | Dandaayudha
+424,117	LV	ChatusSphuta | 50 | 50 | Praveena
+424,117	LV	PanchaSphuta | 38 | 38 | Amrita
+424,117	LV	Yoga Sphuta | 5 | 56 | Ati-seetaka
+424,117	LV	Avayoga Sphuta | 18 | 43 | Utpaata
+424,117	LV	Varnada Lagna | 30 | 30 | Gulika
+424,117	LV	V2 | 30 | 31 | Mrityu
+424,117	LV	V3 | 30 | 30 | Gulika
+424,117	LV	V4 | 30 | 31 | Mrityu
+424,117	LV	V5 | 30 | 30 | Gulika
+424,117	LV	V6 | 30 | 31 | Mrityu
+424,117	LV	V7 | 30 | 30 | Gulika
+424,117	LV	V8 | 30 | 31 | Mrityu
+424,117	LV	V9 | 30 | 30 | Gulika
+424,117	LV	V10 | 30 | 31 | Mrityu
+424,117	LV	V11 | 30 | 30 | Gulika
+424,117	LV	V12 | 30 | 31 | Mrityu
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

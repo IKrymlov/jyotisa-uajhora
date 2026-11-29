@@ -1,0 +1,25 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:25b01dd	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+423,117	Static	Ashtakavarga
+423,117	Static	Other strengths
+423,117	Static	Bar graphs
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Natal Chart or Derived Chart?
+# DIALOG CONTROLS
+0,0	#32770	Natal Chart or Derived Chart?
+3,42	Static	Use natal chart or derived chart?
+51,67	ComboBox#1003	Natal Chart
+56,107	Button#1	OK
+161,107	Button#2	Cancel

@@ -1,0 +1,115 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:2e302ab	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+453,163	Button#1015	Swearing-in Chart Mode
+465,122	Button#1016	Back to Natal Chart
+453,146	Static	Must click this at the end
+890,141	Static	Compressed dasas can be found in the dasa view. Some links:
+896,172	Button#1014	Vimsottari dasa
+441,231	Static	Years (of 365.24219 days):
+527,229	Edit#100	1
+441,262	Static	Plus days:
+527,254	Edit#101	0
+438,185	Static	Treat the current chart as a mundane chart with the following time period of effect (edit the data and click the button)
+896,197	Button#1017	Narayana dasa
+890,367	Button#1018	Planetary Transit Mode
+885,393	Static	Find when the following planet changed a zodiacal division (rasi, nakshatra, navamsa etc) before/after the current date (edit and click the button)
+879,450	ComboBox#1003	Sun
+960,450	ComboBox#1004	Rasi
+1047,450	ComboBox#1005	Before
+441,297	Button#1019	Solar New Year (Ar)
+576,301	ComboBox#1006	Previous
+441,345	Button#1020	Solar New Month
+576,346	ComboBox#1007	Previous
+884,242	Button#1021	Conjunction/Opposition Mode
+879,267	Static	Find when the following planets conjoined/opposed before/after the current date (edit and click the button)
+990,307	ComboBox#1012	Saturn
+879,307	ComboBox#1009	Jupiter
+1026,332	ComboBox#1010	Before
+666,145	Button#1022	Lunar New Year
+801,146	ComboBox#1029	Previous
+666,169	Button#1023	Lunar New Month
+801,169	ComboBox#1011	Previous
+881,124	Button	Dasas
+669,332	Button#1024	Annual Full Moon
+804,333	ComboBox#1030	Previous
+669,356	Button#1025	Monthly Full Moon
+804,356	ComboBox#1013	Previous
+666,193	Button#1026	New Lunar Day
+801,193	ComboBox#1027	Previous
+440,445	Button#1028	Eclipse Mode
+426,478	Static	Find the
+471,471	ComboBox#1031	Previous
+552,471	ComboBox#1032	Lunar
+426,501	Static	eclipse. Make a chart at
+666,224	Button#1033	Financial New Year
+801,224	ComboBox#1034	Previous
+441,322	Button#1035	Solar New Year (Cp)
+576,323	ComboBox#1008	Previous
+876,332	ComboBox#1036	Conjunction (yuti)
+552,497	ComboBox#1037	Start
+441,413	Button#1038	Ardra Pravesha
+576,414	ComboBox#1039	Previous
+666,254	Button#1040	Custom Lunar New Year using sign
+801,270	ComboBox#1041	Previous
+801,249	ComboBox#1042	Ar
+666,297	Button#1043	Fortnight Chart
+801,299	ComboBox#1044	Previous
+657,127	Button	Lunar Charts
+434,281	Button	Solar Charts
+441,372	Button#1045	Custom Solar New Year using sign
+575,390	ComboBox#1046	Previous
+575,369	ComboBox#1047	Ar
+660,395	Button#1052	Stationary Transit Mode
+654,421	Static	Find when the following planet changed retrogression status (i.e. retrograde/direct) before/after the current date (edit and click the button)
+677,478	ComboBox#1053	Jupiter
+774,478	ComboBox#1055	Before
+911,588	LV	Special Tithi | Seed | Name | % left | Lord | Deity | Index | Index in paksha
+911,588	LV	Janma tithi | 1 | Sukla Dwitiya | 52% | Moon | Bhaga Maalini | 2th | 2th in Brighter half
+911,588	LV	Dhana tithi | 2 | Sukla Tritiya | 4% | Mars | Nitya Klinna | 3th | 3th in Brighter half
+911,588	LV	Bhratri tithi | 3 | Sukla Panchami | 56% | Jupiter | Vahni Vaasini | 5th | 5th in Brighter half
+911,588	LV	Matri tithi | 4 | Sukla Shashthi | 8% | Venus | Vajreswari | 6th | 6th in Brighter half
+911,588	LV	Putra tithi | 5 | Sukla Ashtami | 60% | Rahu | Tvarita | 8th | 8th in Brighter half
+911,588	LV	Satru tithi | 6 | Sukla Navami | 12% | Sun | Kula Sundari | 9th | 9th in Brighter half
+911,588	LV	Kalatra tithi | 7 | Sukla Ekadasi | 63% | Mars | Neela Pataaka | 11th | 11th in Brighter half
+911,588	LV	Mrityu tithi | 8 | Sukla Dwadasi | 15% | Mercury | Vijaya | 12th | 12th in Brighter half
+911,588	LV	Bhagya tithi | 9 | Sukla Chaturdasi | 67% | Venus | Jwaalaa Maalini | 14th | 14th in Brighter half
+911,588	LV	Karma tithi | 10 | Pournimasya | 19% | Saturn | Chitra | 15th | 15th in Brighter half
+911,588	LV	Laabha tithi | 11 | Krishna Dwitiya | 71% | Moon | Bhaga Maalini | 17th | 2th in Darker half
+911,588	LV	Vyaya tithi | 12 | Krishna Tritiya | 23% | Mars | Nitya Klinna | 18th | 3th in Darker half
+911,588	LV	Janma tithi (cycle 2) | 13 | Krishna Panchami | 75% | Jupiter | Vahni Vaasini | 20th | 5th in Darker half
+911,588	LV	Dhana tithi (cycle 2) | 14 | Krishna Shashthi | 27% | Venus | Vajreswari | 21th | 6th in Darker half
+911,588	LV	Bhratri tithi (cycle 2) | 15 | Krishna Ashtami | 79% | Rahu | Tvarita | 23th | 8th in Darker half
+911,588	LV	Matri tithi (cycle 2) | 16 | Krishna Navami | 31% | Sun | Kula Sundari | 24th | 9th in Darker half
+911,588	LV	Putra tithi (cycle 2) | 17 | Krishna Ekadasi | 83% | Mars | Neela Pataaka | 26th | 11th in Darker half
+911,588	LV	Satru tithi (cycle 2) | 18 | Krishna Dwadasi | 35% | Mercury | Vijaya | 27th | 12th in Darker half
+911,588	LV	Kalatra tithi (cycle 2) | 19 | Krishna Chaturdasi | 87% | Venus | Jwaalaa Maalini | 29th | 14th in Darker half
+911,588	LV	Mrityu tithi (cycle 2) | 20 | Amavasya | 39% | Rahu | Chitra | 30th | 15th in Darker half
+911,588	LV	Bhagya tithi (cycle 2) | 21 | Sukla Dwitiya | 90% | Moon | Bhaga Maalini | 2th | 2th in Brighter half
+911,588	LV	Karma tithi (cycle 2) | 22 | Sukla Tritiya | 42% | Mars | Nitya Klinna | 3th | 3th in Brighter half
+911,588	LV	Laabha tithi (cycle 2) | 23 | Sukla Panchami | 94% | Jupiter | Vahni Vaasini | 5th | 5th in Brighter half
+911,588	LV	Vyaya tithi (cycle 2) | 24 | Sukla Shashthi | 46% | Venus | Vajreswari | 6th | 6th in Brighter half
+911,588	LV	Janma tithi (cycle 3) | 25 | Sukla Ashtami | 98% | Rahu | Tvarita | 8th | 8th in Brighter half
+911,588	LV	Dhana tithi (cycle 3) | 26 | Sukla Navami | 50% | Sun | Kula Sundari | 9th | 9th in Brighter half
+911,588	LV	Bhratri tithi (cycle 3) | 27 | Sukla Dasami | 2% | Moon | Nitya | 10th | 10th in Brighter half
+911,588	LV	Matri tithi (cycle 3) | 28 | Sukla Dwadasi | 54% | Mercury | Vijaya | 12th | 12th in Brighter half
+911,588	LV	Putra tithi (cycle 3) | 29 | Sukla Trayodasi | 6% | Jupiter | Sarva Mangala | 13th | 13th in Brighter half
+911,588	LV	Satru tithi (cycle 3) | 30 | Pournimasya | 58% | Saturn | Chitra | 15th | 15th in Brighter half
+911,588	LV	Kalatra tithi (cycle 3) | 3 | Krishna Pratipat | 10% | Sun | Kaameswari | 16th | 1th in Darker half
+911,588	LV	Mrityu tithi (cycle 3) | 6 | Krishna Tritiya | 62% | Mars | Nitya Klinna | 18th | 3th in Darker half
+911,588	LV	Bhagya tithi (cycle 3) | 4 | Krishna Chaturthi | 14% | Mercury | Bherunda | 19th | 4th in Darker half
+911,588	LV	Karma tithi (cycle 3) | 2 | Krishna Shashthi | 66% | Venus | Vajreswari | 21th | 6th in Darker half
+911,588	LV	Laabha tithi (cycle 3) | 1 | Krishna Sapthami | 17% | Saturn | Siva Dooti | 22th | 7th in Darker half
+911,588	LV	Vyaya tithi (cycle 3) | 4 | Krishna Navami | 69% | Sun | Kula Sundari | 24th | 9th in Darker half
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

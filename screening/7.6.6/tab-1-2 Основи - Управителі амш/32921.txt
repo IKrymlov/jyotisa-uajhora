@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-12 (Trd)
+424,117	LV	Lagna | 6 | 2 | Aswini Kumaras
+424,117	LV	Sun | 9 | 1 | Ganesa
+424,117	LV	Moon | 4 | 4 | Ahi (Sarpa)
+424,117	LV	Mars | 2 | 2 | Aswini Kumaras
+424,117	LV	Mercury | 4 | 4 | Ahi (Sarpa)
+424,117	LV	Jupiter (R) | 2 | 2 | Aswini Kumaras
+424,117	LV	Venus | 2 | 2 | Aswini Kumaras
+424,117	LV	Saturn | 12 | 4 | Ahi (Sarpa)
+424,117	LV	Rahu | 10 | 2 | Aswini Kumaras
+424,117	LV	Ketu | 10 | 2 | Aswini Kumaras
+424,117	LV	Uranus | 9 | 1 | Ganesa
+424,117	LV	Neptune | 7 | 3 | Yama
+424,117	LV	Pluto | 7 | 3 | Yama
+424,117	LV	Bhava Lagna | 7 | 3 | Yama
+424,117	LV	Hora Lagna | 6 | 2 | Aswini Kumaras
+424,117	LV	Ghati Lagna | 3 | 3 | Yama
+424,117	LV	Vighati Lagna | 10 | 2 | Aswini Kumaras
+424,117	LV	Pranapada Lagna | 10 | 2 | Aswini Kumaras
+424,117	LV	Sree Lagna | 12 | 4 | Ahi (Sarpa)
+424,117	LV	Indu Lagna | 4 | 4 | Ahi (Sarpa)
+424,117	LV	Bhrigu Bindu | 1 | 1 | Ganesa
+424,117	LV	Kunda | 6 | 2 | Aswini Kumaras
+424,117	LV	Dhooma | 2 | 2 | Aswini Kumaras
+424,117	LV	Vyatipata | 11 | 3 | Yama
+424,117	LV	Parivesha | 11 | 3 | Yama
+424,117	LV	Indra Chapa | 2 | 2 | Aswini Kumaras
+424,117	LV	Upaketu | 9 | 1 | Ganesa
+424,117	LV	Kaala | 2 | 2 | Aswini Kumaras
+424,117	LV	Mrityu | 7 | 3 | Yama
+424,117	LV	Artha Prahara | 4 | 4 | Ahi (Sarpa)
+424,117	LV	Yama Ghantaka | 2 | 2 | Aswini Kumaras
+424,117	LV	Maandi | 10 | 2 | Aswini Kumaras
+424,117	LV	Gulika | 5 | 1 | Ganesa
+424,117	LV	Prana Sphuta | 10 | 2 | Aswini Kumaras
+424,117	LV	Deha Sphuta | 8 | 4 | Ahi (Sarpa)
+424,117	LV	Mrityu Sphuta | 5 | 1 | Ganesa
+424,117	LV	Sookshma TriSphuta | 10 | 2 | Aswini Kumaras
+424,117	LV	Tithi Sphuta | 8 | 4 | Ahi (Sarpa)
+424,117	LV	Yoga Sphuta (Sun-Moon) | 12 | 4 | Ahi (Sarpa)
+424,117	LV	Rahu Tithi Sphuta | 2 | 2 | Aswini Kumaras
+424,117	LV	Kshetra Sphuta | 6 | 2 | Aswini Kumaras
+424,117	LV	Beeja Sphuta | 12 | 4 | Ahi (Sarpa)
+424,117	LV	TriSphuta | 2 | 2 | Aswini Kumaras
+424,117	LV	ChatusSphuta | 10 | 2 | Aswini Kumaras
+424,117	LV	PanchaSphuta | 8 | 4 | Ahi (Sarpa)
+424,117	LV	Yoga Sphuta | 1 | 1 | Ganesa
+424,117	LV	Avayoga Sphuta | 4 | 4 | Ahi (Sarpa)
+424,117	LV	Varnada Lagna | 6 | 2 | Aswini Kumaras
+424,117	LV	V2 | 6 | 2 | Aswini Kumaras
+424,117	LV	V3 | 6 | 2 | Aswini Kumaras
+424,117	LV	V4 | 6 | 2 | Aswini Kumaras
+424,117	LV	V5 | 6 | 2 | Aswini Kumaras
+424,117	LV	V6 | 6 | 2 | Aswini Kumaras
+424,117	LV	V7 | 6 | 2 | Aswini Kumaras
+424,117	LV	V8 | 6 | 2 | Aswini Kumaras
+424,117	LV	V9 | 6 | 2 | Aswini Kumaras
+424,117	LV	V10 | 6 | 2 | Aswini Kumaras
+424,117	LV	V11 | 6 | 2 | Aswini Kumaras
+424,117	LV	V12 | 6 | 2 | Aswini Kumaras
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

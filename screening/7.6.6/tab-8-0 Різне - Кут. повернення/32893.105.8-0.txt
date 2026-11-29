@@ -1,0 +1,98 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:80902b9	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+473,127	Button#1001	Back to Natal Chart
+464,187	Button#1004	Find Angular Return Chart
+437,298	ComboBox#1006	before
+500,340	ComboBox#1007	June
+576,338	Edit#102	15
+624,338	Edit#103	2026
+503,381	Edit#1008	12
+563,381	Edit#1009	0
+624,381	Edit#1010	0
+500,423	Edit#1020	5
+554,423	Edit#1021	30
+605,425	ComboBox#1079	East of GMT
+705,202	Button#1018	Tithi Ashtottari dasa
+705,272	Button#1017	Narayana dasa
+705,296	Button#1019	Mixed TP-Natal Chart
+462,152	Static	Must click this at the end
+705,145	Static	You can go to other views and see dasas, strengths etc of this chart. For convenience, some links are given below.
+687,124	Button	Links
+482,212	Static	Edit data below and click
+612,343	Static	,
+507,327	Static	Month
+578,325	Static	Date
+627,324	Static	Year
+455,384	Static	Time:
+551,384	Static	:
+612,384	Static	:
+431,428	Static	Time Zone:
+503,410	Static	Hour
+542,428	Static	:
+560,410	Static	Min
+455,342	Static	Date:
+507,366	Static	Hour
+567,366	Static	Min
+629,366	Static	Sec
+705,249	Button#1023	Yoga Vimsottari dasa
+705,226	Button#1014	Vimsottari dasa
+572,264	ComboBox#1012	Lagna
+429,264	ComboBox#1011	Lagna
+456,241	Static	Find the angular return between
+531,267	Static	and
+543,303	Static	the following date and time.
+1110,486	LV	Special Tithi | Seed | Name | % left | Lord | Deity | Index | Index in paksha
+1110,486	LV	Janma tithi | 1 | Sukla Dwitiya | 52% | Moon | Bhaga Maalini | 2th | 2th in Brighter half
+1110,486	LV	Dhana tithi | 2 | Sukla Tritiya | 4% | Mars | Nitya Klinna | 3th | 3th in Brighter half
+1110,486	LV	Bhratri tithi | 3 | Sukla Panchami | 56% | Jupiter | Vahni Vaasini | 5th | 5th in Brighter half
+1110,486	LV	Matri tithi | 4 | Sukla Shashthi | 8% | Venus | Vajreswari | 6th | 6th in Brighter half
+1110,486	LV	Putra tithi | 5 | Sukla Ashtami | 60% | Rahu | Tvarita | 8th | 8th in Brighter half
+1110,486	LV	Satru tithi | 6 | Sukla Navami | 12% | Sun | Kula Sundari | 9th | 9th in Brighter half
+1110,486	LV	Kalatra tithi | 7 | Sukla Ekadasi | 63% | Mars | Neela Pataaka | 11th | 11th in Brighter half
+1110,486	LV	Mrityu tithi | 8 | Sukla Dwadasi | 15% | Mercury | Vijaya | 12th | 12th in Brighter half
+1110,486	LV	Bhagya tithi | 9 | Sukla Chaturdasi | 67% | Venus | Jwaalaa Maalini | 14th | 14th in Brighter half
+1110,486	LV	Karma tithi | 10 | Pournimasya | 19% | Saturn | Chitra | 15th | 15th in Brighter half
+1110,486	LV	Laabha tithi | 11 | Krishna Dwitiya | 71% | Moon | Bhaga Maalini | 17th | 2th in Darker half
+1110,486	LV	Vyaya tithi | 12 | Krishna Tritiya | 23% | Mars | Nitya Klinna | 18th | 3th in Darker half
+1110,486	LV	Janma tithi (cycle 2) | 13 | Krishna Panchami | 75% | Jupiter | Vahni Vaasini | 20th | 5th in Darker half
+1110,486	LV	Dhana tithi (cycle 2) | 14 | Krishna Shashthi | 27% | Venus | Vajreswari | 21th | 6th in Darker half
+1110,486	LV	Bhratri tithi (cycle 2) | 15 | Krishna Ashtami | 79% | Rahu | Tvarita | 23th | 8th in Darker half
+1110,486	LV	Matri tithi (cycle 2) | 16 | Krishna Navami | 31% | Sun | Kula Sundari | 24th | 9th in Darker half
+1110,486	LV	Putra tithi (cycle 2) | 17 | Krishna Ekadasi | 83% | Mars | Neela Pataaka | 26th | 11th in Darker half
+1110,486	LV	Satru tithi (cycle 2) | 18 | Krishna Dwadasi | 35% | Mercury | Vijaya | 27th | 12th in Darker half
+1110,486	LV	Kalatra tithi (cycle 2) | 19 | Krishna Chaturdasi | 87% | Venus | Jwaalaa Maalini | 29th | 14th in Darker half
+1110,486	LV	Mrityu tithi (cycle 2) | 20 | Amavasya | 39% | Rahu | Chitra | 30th | 15th in Darker half
+1110,486	LV	Bhagya tithi (cycle 2) | 21 | Sukla Dwitiya | 90% | Moon | Bhaga Maalini | 2th | 2th in Brighter half
+1110,486	LV	Karma tithi (cycle 2) | 22 | Sukla Tritiya | 42% | Mars | Nitya Klinna | 3th | 3th in Brighter half
+1110,486	LV	Laabha tithi (cycle 2) | 23 | Sukla Panchami | 94% | Jupiter | Vahni Vaasini | 5th | 5th in Brighter half
+1110,486	LV	Vyaya tithi (cycle 2) | 24 | Sukla Shashthi | 46% | Venus | Vajreswari | 6th | 6th in Brighter half
+1110,486	LV	Janma tithi (cycle 3) | 25 | Sukla Ashtami | 98% | Rahu | Tvarita | 8th | 8th in Brighter half
+1110,486	LV	Dhana tithi (cycle 3) | 26 | Sukla Navami | 50% | Sun | Kula Sundari | 9th | 9th in Brighter half
+1110,486	LV	Bhratri tithi (cycle 3) | 27 | Sukla Dasami | 2% | Moon | Nitya | 10th | 10th in Brighter half
+1110,486	LV	Matri tithi (cycle 3) | 28 | Sukla Dwadasi | 54% | Mercury | Vijaya | 12th | 12th in Brighter half
+1110,486	LV	Putra tithi (cycle 3) | 29 | Sukla Trayodasi | 6% | Jupiter | Sarva Mangala | 13th | 13th in Brighter half
+1110,486	LV	Satru tithi (cycle 3) | 30 | Pournimasya | 58% | Saturn | Chitra | 15th | 15th in Brighter half
+1110,486	LV	Kalatra tithi (cycle 3) | 3 | Krishna Pratipat | 10% | Sun | Kaameswari | 16th | 1th in Darker half
+1110,486	LV	Mrityu tithi (cycle 3) | 6 | Krishna Tritiya | 62% | Mars | Nitya Klinna | 18th | 3th in Darker half
+1110,486	LV	Bhagya tithi (cycle 3) | 4 | Krishna Chaturthi | 14% | Mercury | Bherunda | 19th | 4th in Darker half
+1110,486	LV	Karma tithi (cycle 3) | 2 | Krishna Shashthi | 66% | Venus | Vajreswari | 21th | 6th in Darker half
+1110,486	LV	Laabha tithi (cycle 3) | 1 | Krishna Sapthami | 17% | Saturn | Siva Dooti | 22th | 7th in Darker half
+1110,486	LV	Vyaya tithi (cycle 3) | 4 | Krishna Navami | 69% | Sun | Kula Sundari | 24th | 9th in Darker half
+423,117	Static	Angular Return
+423,117	Static	Progressions
+423,117	Static	Prasna (Horary)
+423,117	Static	Panchanga
+423,117	Static	Laghu Parasari
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

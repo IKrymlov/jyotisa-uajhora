@@ -1,0 +1,132 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:2a30a99	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+437,275	Static	Year:
+488,271	Edit#100	2026
+437,306	Static	Month:
+488,302	ComboBox#1003	None
+437,335	Static	Sixty-hour Period:
+527,330	ComboBox#1004	None
+437,362	Static	Five-hour Period:
+527,358	ComboBox#1005	None
+437,390	Static	25-min period:
+527,385	ComboBox#1006	None
+437,418	Static	2-min period:
+527,413	ComboBox#1007	None
+435,179	Button#1000	Find Tajaka Chart
+435,202	Static	Use the data below
+435,125	Button#1001	Back to Natal Chart
+423,150	Static	Must click this at the end
+611,314	Button#1002	Patyayini dasa
+603,128	Static	You can go to other views and see dasas, strengths etc of this Tajaka chart. For convenience, some links are given below.
+611,340	Button#1008	Mudda dasa
+611,288	Button#1017	Narayana dasa
+611,198	Button#1010	Pancha-vargeeya Bala
+611,223	Button#1011	Dwadasa-vargeeya Bala (12)
+611,249	Button#1015	Harsha Bala
+611,377	Button#1012	Show Mixed Tajaka-Natal Chart!
+435,221	Button#1014	Find Tajaka Sunrise Chart
+435,244	Static	Use the data below
+1015,548	LV	Body | D-1 | D-9 | D-2 (US) | D-3 (Trd) | D-4 | D-5 | D-6 | D-7 (Trd) | D-8 | D-10 (Trd) | D-11 | D-12 (Trd) | D-16 (Trd) | D-20 (Trd) | D-24 (Trd) | D-27 (Trd) | D-30 | D-40 | D-45 | D-60 (Trd) | D-81 | D-108 | D-144
+1015,548	LV	Lagna | Vi | Ta | Pi | Cp | Sg | Pi | Sg | Ge | Sc | Vi | Ar | Aq | Cn | Ta | Ge | Le | Pi | Ta | Vi | Aq | Ar | Vi | 
+1015,548	LV	Sun | Pi | Cp | Aq | Sc | Vi | Cp | Aq | Cp | Cp | Ta | Sg | Sc | Li | Vi | Sc | Cn | Cp | Cp | Ge | Le | Aq | Aq | 
+1015,548	LV	Moon | Ar | Ge | Ar | Ar | Cn | Aq | Ta | Ta | Ge | Ge | Cn | Cn | Le | Vi | Aq | Sc | Aq | Pi | Ar | Le | Aq | Sc | 
+1015,548	LV	Mars | Ar | Ar | Ar | Ar | Ar | Ar | Ar | Ar | Ar | Ar | Ta | Ta | Ta | Ta | Li | Ge | Ar | Cn | Le | Vi | Sg | Aq | 
+1015,548	LV	Mercury | Ar | Ge | Ar | Ar | Cn | Aq | Ta | Ge | Ge | Cn | Cn | Cn | Vi | Li | Pi | Sg | Aq | Ar | Ge | Li | Ta | Ar | 
+1015,548	LV	Jupiter (R) | Sc | Cn | Cn | Sc | Sc | Ta | Li | Ta | Sg | Cn | Vi | Sg | Vi | Cp | Vi | Pi | Ta | Cp | Sc | Ar | Aq | Ar | 
+1015,548	LV	Venus | Aq | Sc | Sg | Aq | Aq | Ar | Ar | Pi | Cp | Pi | Cn | Pi | Li | Pi | Sc | Aq | Ar | Li | Pi | Sc | Li | Ar | 
+1015,548	LV	Saturn | Ar | Sg | Ta | Sg | Cp | Li | Vi | Li | Sc | Cp | Aq | Pi | Cn | Sc | Ge | Ta | Li | Ge | Li | Cp | Vi | Ge | 
+1015,548	LV	Rahu | Sc | Aq | Ge | Cn | Le | Cp | Aq | Li | Ge | Aq | Ta | Le | Le | Pi | Aq | Li | Cp | Ta | Cn | Li | Sc | Ar | 
+1015,548	LV	Ketu | Ta | Le | Ge | Cp | Aq | Cp | Aq | Ar | Ge | Le | Sc | Aq | Le | Pi | Aq | Ar | Cp | Ta | Cn | Ar | Ta | Li | 
+1015,548	LV	Uranus | Ta | Cn | Ge | Cp | Sc | Cp | Aq | Pi | Ta | Le | Li | Cp | Cn | Aq | Sc | Cp | Cp | Aq | Pi | Sc | Vi | Li | 
+1015,548	LV	Neptune | Pi | Sg | Aq | Cn | Vi | Pi | Cp | Sg | Sg | Ar | Sc | Vi | Le | Cn | Le | Ar | Pi | Le | Cp | Sg | Ar | Sg | 
+1015,548	LV	Pluto | Cp | Ge | Li | Ta | Cn | Pi | Cp | Sc | Le | Aq | Cp | Cn | Cp | Pi | Le | Li | Pi | Vi | Ge | Sc | Sg | Le | 
+1015,548	LV	Maandi | Ta | Cn | Ge | Cp | Aq | Cp | Aq | Ar | Ge | Le | Sc | Aq | Le | Pi | Cp | Pi | Cp | Ar | Ge | Aq | Aq | Ta | 
+1015,548	LV	Gulika | Ta | Ar | Cn | Vi | Le | Vi | Sg | Cp | Pi | Ar | Cn | Vi | Aq | Cn | Ar | Ta | Vi | Cp | Cp | Ar | Le | Vi | 
+1015,548	LV	Bhava Lagna | Vi | Ge | Aq | Cp | Pi | Pi | Cp | Cn | Sg | Li | Ta | Pi | Vi | Cn | Le | Li | Pi | Le | Cp | Cn | Sc | Cn | 
+1015,548	LV	Hora Lagna | Pi | Sc | Pi | Cn | Ge | Pi | Sg | Sg | Sc | Pi | Li | Le | Cn | Ta | Ge | Cp | Pi | Ta | Vi | Cn | Vi | Aq | 
+1015,548	LV	Ghati Lagna | Vi | Aq | Pi | Vi | Vi | Ta | Sc | Ar | Vi | Ge | Cp | Sc | Pi | Sc | Sc | Sg | Vi | Ta | Le | Le | Ar | Sc | 
+1015,548	LV	Vighati Lagna | Cp | Cn | Li | Vi | Li | Cp | Aq | Sg | Li | Ar | Pi | Li | Ar | Cn | Cp | Pi | Cp | Ar | Aq | Sc | Pi | Ge | 
+1015,548	LV	Varnada Lagna | Le | Sg | Aq | Ar | Pi | Aq | Vi | Pi | Ge | Le | Sc | Cn | Li | Ge | Vi | Ta | Aq | Ge | Aq | Ta | Vi | Sg | 
+1015,548	LV	Sree Lagna | Ar | Sg | Ta | Sg | Cp | Li | Vi | Li | Sc | Cp | Aq | Pi | Cn | Li | Ge | Ta | Li | Ta | Li | Sg | Le | Ge | 
+1015,548	LV	Pranapada Lagna | Ta | Le | Ge | Cp | Aq | Cp | Aq | Ar | Ge | Le | Sc | Aq | Le | Pi | Cp | Ar | Cp | Ta | Cn | Ar | Ta | Vi | 
+1015,548	LV	Indu Lagna | Cp | Pi | Sc | Cp | Ar | Vi | Sc | Le | Ge | Sc | Li | Ar | Le | Vi | Cp | Aq | Vi | Vi | Ar | Ta | Sc | Le | 
+1015,548	LV	Bhrigu Bindu | Aq | Li | Sg | Aq | Aq | Ar | Ar | Aq | Sg | Aq | Ge | Aq | Le | Sg | Le | Sc | Ar | Ta | Vi | Ar | Cp | Aq | 
+1015,548	LV	Dhooma | Le | Ta | Sg | Le | Le | Ar | Ar | Le | Cp | Vi | Cp | Vi | Li | Aq | Sc | Cn | Ar | Vi | Cp | Pi | Aq | Ge | 
+1015,548	LV	Vyatipata | Sc | Aq | Ge | Cn | Le | Sc | Pi | Sc | Ge | Pi | Ge | Vi | Vi | Ta | Pi | Sg | Sc | Le | Sc | Pi | Ta | Sg | 
+1015,548	LV	Parivesha | Ta | Le | Ge | Cp | Aq | Sc | Pi | Ta | Ge | Vi | Sg | Pi | Vi | Ta | Pi | Ge | Sc | Le | Sc | Vi | Sc | Ge | 
+1015,548	LV	Indra Chapa | Aq | Sc | Sg | Aq | Aq | Ar | Ar | Aq | Cp | Pi | Cn | Pi | Li | Aq | Sc | Cp | Ar | Vi | Cp | Vi | Le | Sg | 
+1015,548	LV	Upaketu | Aq | Ar | Cp | Li | Le | Ge | Le | Ge | Ta | Le | Cp | Li | Ge | Cp | Sg | Ar | Ge | Cn | Aq | Cn | Ta | Ta | 
+1015,548	LV	Kaala | Cn | Le | Sc | Cn | Cn | Ta | Li | Aq | Ta | Ar | Aq | Le | Ge | Cn | Li | Ta | Ta | Ar | Sc | Ar | Cn | Sg | 
+1015,548	LV	Mrityu | Le | Vi | Cp | Sg | Aq | Sg | Cn | Sg | Ar | Cp | Ge | Aq | Ta | Sc | Vi | Cn | Sg | Pi | Vi | Ge | Aq | Sc | 
+1015,548	LV	Artha Prahara | Vi | Pi | Pi | Vi | Sg | Vi | Sc | Ta | Li | Le | Aq | Sg | Ta | Aq | Aq | Pi | Vi | Li | Aq | Pi | Aq | Cp | 
+1015,548	LV	Yama Ghantaka | Ar | Ta | Ar | Ar | Ar | Ar | Ar | Ar | Ta | Ta | Ta | Ta | Ge | Ge | Sc | Cn | Ar | Vi | Vi | Sc | Aq | Cn | 
+1015,548	LV	Prana Sphuta | Le | Sc | Cp | Ar | Ta | Li | Le | Cp | Ge | Ar | Vi | Ta | Vi | Ar | Pi | Aq | Ge | Sg | Le | Vi | Li | Pi | 
+1015,548	LV	Deha Sphuta | Cn | Sg | Li | Sc | Cp | Pi | Cp | Ta | Le | Le | Cn | Aq | Cp | Pi | Vi | Ta | Pi | Vi | Ge | Ge | Cn | Ar | 
+1015,548	LV	Mrityu Sphuta | Cp | Ar | Sc | Ta | Ar | Vi | Sg | Vi | Cn | Sg | Sc | Ta | Li | Sc | Ar | Ta | Vi | Cp | Vi | Sg | Le | Vi | 
+1015,548	LV	Sookshma TriSphuta | Vi | Le | Aq | Ta | Ge | Sc | Aq | Le | Aq | Cp | Cn | Ge | Sg | Sg | Aq | Ar | Cp | Ge | Sg | Vi | Ge | Li | 
+1015,548	LV	Tithi Sphuta | Ar | Vi | Ta | Le | Li | Sg | Cn | Le | Le | Vi | Li | Sc | Cp | Pi | Li | Cn | Sg | Pi | Ge | Pi | Pi | Sg | 
+1015,548	LV	Yoga Sphuta (Sun-Moon) | Pi | Pi | Aq | Sc | Sg | Sc | Pi | Pi | Pi | Le | Pi | Aq | Pi | Pi | Ge | Aq | Sc | Sg | Cn | Sg | Sg | Li | 
+1015,548	LV	Rahu Tithi Sphuta | Sg | Ta | Le | Sg | Sg | Ar | Ar | Sg | Le | Cp | Vi | Cp | Cp | Li | Li | Cn | Ar | Le | Ta | Ge | Cp | Ta | 
+1015,548	LV	Kshetra Sphuta | Sc | Sc | Cn | Pi | Aq | Pi | Sg | Le | Pi | Sc | Aq | Ar | Pi | Vi | Ge | Cp | Pi | Ar | Ar | Aq | Le | Sg | 
+1015,548	LV	Beeja Sphuta | Le | Sg | Cp | Ar | Ta | Li | Vi | Aq | Cn | Ta | Li | Cn | Li | Ge | Ge | Ta | Li | Ta | Cp | Pi | Cn | Ar | 
+1015,548	LV	TriSphuta | Sc | Le | Cn | Sc | Sc | Ta | Li | Ge | Cp | Le | Li | Sg | Li | Aq | Li | Ta | Ta | Pi | Aq | Cn | Cn | Sg | 
+1015,548	LV	ChatusSphuta | Li | Ta | Ta | Ge | Cn | Li | Le | Pi | Li | Ge | Cn | Cn | Ta | Le | Pi | Le | Ge | Cp | Ta | Sc | Ta | Li | 
+1015,548	LV	PanchaSphuta | Ge | Pi | Vi | Li | Sg | Ge | Cn | Li | Cp | Sg | Le | Cp | Li | Le | Sc | Pi | Ge | Ta | Ar | Cn | Cp | Sc | 
+1015,548	LV	AL | Sc | Aq | Sc | Sc | Li | Cn | Le | Pi | Cp | Ta | Ge | Ar | Vi | Cp | Vi | Ge | Cn | Pi | Sg | Ge | Le | Sc | 
+1015,548	LV	A2 | Ge | Pi | Cp | Sg | Li | Cp | Ta | Pi | Vi | Le | Vi | Ge | Sg | Aq | Vi | Sg | Cp | Aq | Le | Ta | Pi | Cn | 
+1015,548	LV	A3 | Vi | Ta | Cn | Cn | Sg | Pi | Ar | Ge | Vi | Vi | Le | Ge | Ge | Sc | Sc | Ge | Pi | Sc | Pi | Aq | Ar | Aq | 
+1015,548	LV	A4 | Li | Ge | Aq | Cp | Cn | Li | Ta | Sg | Li | Aq | Ar | Cp | Cn | Li | Ge | Cp | Li | Ge | Li | Aq | Vi | Le | 
+1015,548	LV	A5 | Ar | Sg | Li | Le | Cp | Vi | Cp | Le | Ge | Li | Ar | Le | Aq | Sc | Sg | Pi | Vi | Sc | Ar | Aq | Ta | Sc | 
+1015,548	LV	A6 | Ge | Sg | Ta | Aq | Le | Ge | Pi | Vi | Cp | Sg | Ta | Ar | Pi | Le | Aq | Vi | Ge | Cn | Sg | Vi | Cp | Ge | 
+1015,548	LV	A7 | Cn | Aq | Sc | Li | Le | Cn | Ar | Li | Vi | Sc | Cp | Sc | Li | Cn | Pi | Ge | Cn | Le | Cn | Ta | Cn | Ta | 
+1015,548	LV	A8 | Cp | Aq | Aq | Sc | Ar | Cn | Pi | Ar | Pi | Cp | Le | Ta | Sc | Aq | Sc | Sg | Cn | Aq | Sg | Sc | Le | Sg | 
+1015,548	LV	A9 | Le | Sc | Vi | Sc | Li | Pi | Ta | Ge | Ta | Cp | Pi | Le | Sg | Vi | Li | Le | Pi | Sc | Cp | Sg | Ar | Pi | 
+1015,548	LV	A10 | Aq | Li | Aq | Ge | Ta | Li | Cp | Cn | Ge | Le | Pi | Aq | Ge | Ar | Sg | Le | Li | Ta | Pi | Vi | Ta | Aq | 
+1015,548	LV	A11 | Li | Sc | Vi | Vi | Ge | Ar | Cn | Cp | Sg | Ta | Ta | Vi | Pi | Sc | Cp | Pi | Ar | Sc | Li | Le | Ar | Pi | 
+1015,548	LV	UL | Li | Cp | Li | Li | Aq | Sg | Aq | Cp | Cp | Sc | Sg | Ta | Vi | Ge | Aq | Pi | Sg | Cn | Ar | Li | Cp | Ta | 
+1015,548	LV	Sun's Arudha | Cp | Pi | Sc | Aq | Cn | Pi | Sc | Pi | Pi | Le | Ar | Aq | Ge | Cn | Aq | Vi | Pi | Pi | Li | Ta | Sc | Sc | 
+1015,548	LV	Moon's Arudha | Cn | Le | Cn | Cn | Ar | Sg | Vi | Vi | Le | Le | Ar | Ar | Ge | Ta | Sg | Pi | Sg | Sc | Cn | Ge | Sg | Pi | 
+1015,548	LV	Mars's Arudha | Cp | Ge | Cp | Cp | Ge | Cp | Cp | Cp | Ge | Cp | Aq | Aq | Aq | Aq | Sg | Ar | Cp | Li | Sc | Sc | Li | Ge | 
+1015,548	LV	Mercury's Arudha | Aq | Pi | Le | Aq | Sc | Ar | Cp | Pi | Pi | Ta | Sc | Ta | Ge | Le | Ge | Vi | Ar | Le | Pi | Le | Cp | Le | 
+1015,548	LV	Jupiter's Arudha | Cn | Ta | Ta | Cp | Cp | Cn | Le | Cp | Vi | Sc | Sg | Pi | Sg | Ta | Ge | Ge | Cn | Ta | Cn | Aq | Li | Aq | 
+1015,548	LV	Venus's Arudha | Ta | Le | Li | Ge | Ta | Cp | Ge | Ta | Vi | Cn | Pi | Cn | Cn | Cn | Vi | Ge | Cp | Sg | Ta | Vi | Sg | Cp | 
+1015,548	LV	Saturn's Arudha | Sg | Ar | Le | Ar | Pi | Cp | Cn | Cp | Pi | Pi | Sc | Cp | Vi | Pi | Li | Le | Cp | Le | Ge | Li | Cn | Li | 
+1015,548	LV	Rahu's Arudha | Aq | Sc | Li | Vi | Ta | Pi | Sc | Ge | Li | Sc | Le | Ta | Ta | Cp | Sc | Ge | Pi | Le | Vi | Ge | Aq | Sg | 
+1015,548	LV	Ketu's Arudha | Aq | Sc | Ar | Vi | Ta | Vi | Ta | Ge | Ar | Sc | Le | Ta | Sc | Cn | Ta | Ge | Vi | Aq | Pi | Ge | Aq | Sg | 
+1015,548	LV	Mars's Ar Arudha | Cp | Cp | Cp | Cp | Cp | Cp | Cp | Cp | Cp | Cp | Pi | Pi | Pi | Pi | Cn | Aq | Cp | Li | Sg | Sc | Le | Ge | 
+1015,548	LV	Mercury's Ge Arudha | Le | Pi | Le | Le | Ta | Li | Cn | Pi | Pi | Ta | Ta | Ta | Sg | Aq | Ge | Vi | Li | Le | Pi | Aq | Cn | Le | 
+1015,548	LV	Jupiter's Sg Arudha | Cp | Ta | Ta | Cp | Cp | Cn | Aq | Cn | Vi | Ta | Sg | Vi | Sg | Sc | Sg | Ge | Cn | Sc | Cp | Le | Li | Le | 
+1015,548	LV	Venus's Ta Arudha | Ta | Le | Li | Ta | Ta | Ge | Ge | Cn | Vi | Cn | Pi | Cn | Sg | Cn | Le | Ta | Ge | Sg | Cn | Le | Sg | Ge | 
+1015,548	LV	Saturn's Cp Arudha | Cn | Aq | Vi | Aq | Li | Cp | Ta | Cp | Pi | Li | Sg | Sc | Ar | Pi | Le | Vi | Cp | Le | Cp | Li | Ta | Le | 
+1015,548	LV	Mars's Sc Arudha | Ge | Ge | Ge | Ge | Ge | Ge | Ge | Ge | Ge | Ge | Aq | Aq | Aq | Aq | Sg | Ar | Ge | Pi | Sc | Cp | Li | Ta | 
+1015,548	LV	Mercury's Vi Arudha | Aq | Vi | Aq | Aq | Sc | Ar | Cp | Vi | Vi | Sc | Sc | Sc | Ge | Le | Sg | Pi | Ar | Aq | Vi | Le | Cp | Aq | 
+1015,548	LV	Jupiter's Pi Arudha | Cn | Sc | Sc | Cn | Cn | Cp | Le | Cp | Pi | Sc | Ge | Pi | Ge | Ta | Ge | Sg | Cp | Ta | Cn | Aq | Ar | Aq | 
+1015,548	LV	Venus's Li Arudha | Ge | Vi | Le | Ge | Ge | Cp | Cp | Ta | Ar | Ta | Li | Ta | Cn | Ta | Vi | Ge | Cp | Cn | Ta | Vi | Cn | Cp | 
+1015,548	LV	Saturn's Aq Arudha | Sg | Ar | Le | Ar | Pi | Ge | Cn | Ge | Aq | Pi | Sc | Cp | Vi | Aq | Li | Le | Ge | Li | Ge | Pi | Cn | Li | 
+1015,548	LV	V2 | Sc | Pi | Ta | Cn | Ar | Ta | Li | Ar | Vi | Sc | Sg | Le | Cp | Vi | Li | Sg | Ta | Vi | Ta | Sg | Sg | Vi | 
+1015,548	LV	V3 | Sg | Ar | Ge | Le | Cn | Ge | Cp | Cn | Li | Sg | Pi | Sc | Aq | Li | Cp | Vi | Ge | Li | Ge | Vi | Ta | Sg | 
+1015,548	LV	V4 | Pi | Cn | Vi | Sc | Le | Vi | Aq | Le | Cp | Pi | Ar | Sg | Ta | Cp | Aq | Sg | Vi | Cp | Vi | Sg | Ar | Ta | 
+1015,548	LV	V5 | Ar | Le | Li | Sg | Sc | Li | Ta | Sc | Aq | Ar | Cn | Pi | Ge | Aq | Ta | Ta | Li | Aq | Li | Ta | Ta | Ar | 
+1015,548	LV	V6 | Cn | Sc | Cp | Pi | Sg | Cp | Ge | Sg | Ta | Cn | Le | Ar | Vi | Ta | Ge | Ar | Cp | Ta | Cp | Ar | Sg | Ta | 
+1015,548	LV	V7 | Le | Sg | Aq | Ar | Pi | Aq | Vi | Pi | Ge | Le | Sc | Cn | Li | Ge | Vi | Ta | Aq | Ge | Aq | Ta | Vi | Sg | 
+1015,548	LV	V8 | Sc | Pi | Ta | Cn | Ar | Ta | Li | Ar | Vi | Sc | Sg | Le | Cp | Vi | Li | Sg | Ta | Vi | Ta | Sg | Sg | Vi | 
+1015,548	LV	V9 | Sg | Ar | Ge | Le | Cn | Ge | Cp | Cn | Li | Sg | Pi | Sc | Aq | Li | Cp | Vi | Ge | Li | Ge | Vi | Ta | Sg | 
+1015,548	LV	V10 | Pi | Cn | Vi | Sc | Le | Vi | Aq | Le | Cp | Pi | Ar | Sg | Ta | Cp | Aq | Sg | Vi | Cp | Vi | Sg | Ar | Ta | 
+1015,548	LV	V11 | Ar | Le | Li | Sg | Sc | Li | Ta | Sc | Aq | Ar | Cn | Pi | Ge | Aq | Ta | Ta | Li | Aq | Li | Ta | Ta | Ar | 
+1015,548	LV	V12 | Cn | Sc | Cp | Pi | Sg | Cp | Ge | Sg | Ta | Cn | Le | Ar | Vi | Ta | Ge | Ar | Cp | Ta | Cp | Ar | Sg | Ta | 
+1015,548	LV	Kunda | Ar | Cn | Ar | Le | Cn | Sg | Ge | Cn | Cn | Le | Le | Vi | Li | Sg | Ge | Pi | Sg | Vi | Sc | Ge | Pi | Ta | 
+1015,548	LV	Yoga Sphuta | Cn | Cn | Sc | Cn | Cn | Ta | Li | Cp | Ar | Pi | Cp | Cn | Ta | Ta | Le | Aq | Ta | Sg | Cn | Sc | Sg | Aq | 
+1015,548	LV	Avayoga Sphuta | Cp | Pi | Sc | Cp | Ar | Vi | Sc | Vi | Ge | Sc | Li | Ar | Le | Vi | Aq | Aq | Vi | Vi | Ta | Ge | Sg | Li | 
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

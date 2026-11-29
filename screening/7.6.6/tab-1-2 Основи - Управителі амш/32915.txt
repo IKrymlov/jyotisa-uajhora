@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-9
+424,117	LV	Lagna | 5 | 1 | Deva
+424,117	LV	Sun | 7 | 3 | Raakshasa
+424,117	LV	Moon | 3 | 3 | Raakshasa
+424,117	LV	Mars | 1 | 1 | Deva
+424,117	LV	Mercury | 3 | 3 | Raakshasa
+424,117	LV	Jupiter (R) | 1 | 2 | Manushya
+424,117	LV	Venus | 2 | 3 | Raakshasa
+424,117	LV	Saturn | 9 | 3 | Raakshasa
+424,117	LV	Rahu | 8 | 3 | Raakshasa
+424,117	LV	Ketu | 8 | 3 | Raakshasa
+424,117	LV	Uranus | 7 | 2 | Manushya
+424,117	LV	Neptune | 6 | 2 | Manushya
+424,117	LV	Pluto | 6 | 3 | Raakshasa
+424,117	LV	Bhava Lagna | 6 | 2 | Manushya
+424,117	LV	Hora Lagna | 5 | 1 | Deva
+424,117	LV	Ghati Lagna | 2 | 1 | Deva
+424,117	LV	Vighati Lagna | 7 | 1 | Deva
+424,117	LV	Pranapada Lagna | 8 | 3 | Raakshasa
+424,117	LV	Sree Lagna | 9 | 3 | Raakshasa
+424,117	LV	Indu Lagna | 3 | 3 | Raakshasa
+424,117	LV	Bhrigu Bindu | 1 | 2 | Manushya
+424,117	LV	Kunda | 4 | 1 | Deva
+424,117	LV	Dhooma | 2 | 3 | Raakshasa
+424,117	LV	Vyatipata | 8 | 3 | Raakshasa
+424,117	LV	Parivesha | 8 | 3 | Raakshasa
+424,117	LV	Indra Chapa | 2 | 3 | Raakshasa
+424,117	LV	Upaketu | 7 | 2 | Manushya
+424,117	LV	Kaala | 2 | 2 | Manushya
+424,117	LV	Mrityu | 6 | 1 | Deva
+424,117	LV	Artha Prahara | 3 | 2 | Manushya
+424,117	LV	Yama Ghantaka | 2 | 2 | Manushya
+424,117	LV	Maandi | 7 | 2 | Manushya
+424,117	LV	Gulika | 4 | 2 | Manushya
+424,117	LV	Prana Sphuta | 8 | 3 | Raakshasa
+424,117	LV	Deha Sphuta | 6 | 3 | Raakshasa
+424,117	LV	Mrityu Sphuta | 4 | 1 | Deva
+424,117	LV	Sookshma TriSphuta | 8 | 1 | Deva
+424,117	LV	Tithi Sphuta | 6 | 3 | Raakshasa
+424,117	LV	Yoga Sphuta (Sun-Moon) | 9 | 2 | Manushya
+424,117	LV	Rahu Tithi Sphuta | 2 | 1 | Deva
+424,117	LV	Kshetra Sphuta | 5 | 3 | Raakshasa
+424,117	LV	Beeja Sphuta | 9 | 1 | Deva
+424,117	LV	TriSphuta | 2 | 3 | Raakshasa
+424,117	LV	ChatusSphuta | 8 | 2 | Manushya
+424,117	LV	PanchaSphuta | 6 | 2 | Manushya
+424,117	LV	Yoga Sphuta | 1 | 1 | Deva
+424,117	LV	Avayoga Sphuta | 3 | 3 | Raakshasa
+424,117	LV	Varnada Lagna | 5 | 3 | Raakshasa
+424,117	LV	V2 | 5 | 3 | Raakshasa
+424,117	LV	V3 | 5 | 1 | Deva
+424,117	LV	V4 | 5 | 1 | Deva
+424,117	LV	V5 | 5 | 2 | Manushya
+424,117	LV	V6 | 5 | 2 | Manushya
+424,117	LV	V7 | 5 | 3 | Raakshasa
+424,117	LV	V8 | 5 | 3 | Raakshasa
+424,117	LV	V9 | 5 | 1 | Deva
+424,117	LV	V10 | 5 | 1 | Deva
+424,117	LV	V11 | 5 | 2 | Manushya
+424,117	LV	V12 | 5 | 2 | Manushya
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

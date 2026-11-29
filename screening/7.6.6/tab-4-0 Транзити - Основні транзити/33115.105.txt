@@ -1,0 +1,119 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1d80347	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+434,127	Button#1000	Back to Natal Chart
+434,174	Button#1001	Show Transit Calculations
+480,239	ComboBox#1003	June
+585,238	Edit#100	15
+662,238	Edit#101	2026
+485,283	Edit#1004	12
+569,283	Edit#1005	0
+653,283	Edit#1006	0
+741,283	Edit#1020	5
+795,283	Edit#1021	30
+846,285	ComboBox#1079	East of GMT
+434,197	Static	Use the data below
+434,152	Static	Must click this at the end
+437,239	Static	Date:
+509,220	Static	Month
+603,221	Static	Date
+650,243	Static	,
+680,221	Static	Year
+437,286	Static	Time:
+501,267	Static	Hours
+557,288	Static	:
+581,267	Static	Minutes
+641,288	Static	:
+662,267	Static	Seconds
+795,251	Static	Time Zone:
+744,270	Static	Hour
+783,288	Static	:
+801,270	Static	Min
+426,326	LV	Planet | Tara | Murthi | House | Under vedha from | Causing vedha to
+426,326	LV	Sun | Parama Mitra (Good friend) | Taamra - copper | 12th | - | -
+426,326	LV	Moon | Janma (Birth) | - | 1st (Good) | - | -
+426,326	LV	Mars | Janma (Birth) | Swarna - golden | 1st | - | -
+426,326	LV	Mercury | Janma (Birth) | Taamra - copper | 1st | - | -
+426,326	LV	Jupiter | Naidhana (Death) | Swarna - golden | 8th | - | -
+426,326	LV	Venus | Pratyak (Obstacles) | Swarna - golden | 11th (Good) | - | -
+426,326	LV	Saturn | Vipat (Danger) | Rajata - silver | 1st | - | -
+426,326	LV	Rahu | Parama Mitra (Good friend) | Swarna - golden | 8th | - | -
+426,326	LV	Ketu | Pratyak (Obstacles) | Swarna - golden | 2nd | - | -
+426,326	LV	 |  |  |  |  | 
+426,326	LV	Reference: | Moon of natal D-1 |  |  |  | 
+914,605	LV	Body | NATAL Longitude | Nakshatra | Pada | Rasi | Navamsa
+914,605	LV	Lagna | 14 Vi 36' 18.75" | Hast | 2 | Vi | Ta
+914,605	LV	Sun - AmK | 20 Pi 31' 06.60" | Reva | 2 | Pi | Cp
+914,605	LV	Moon - MK | 8 Ar 17' 13.58" | Aswi | 3 | Ar | Ge
+914,605	LV	Mars - GK | 2 Ar 57' 59.72" | Aswi | 1 | Ar | Ar
+914,605	LV	Mercury - BK | 9 Ar 27' 01.12" | Aswi | 3 | Ar | Ge
+914,605	LV	Jupiter (R) - DK | 2 Sc 37' 28.39" | Visa | 4 | Sc | Cn
+914,605	LV	Venus - PK | 4 Aq 47' 41.70" | Dhan | 4 | Aq | Sc
+914,605	LV	Saturn - AK | 28 Ar 33' 26.14" | Krit | 1 | Ar | Sg
+914,605	LV	Rahu | 23 Sc 57' 55.36" | Jye | 3 | Sc | Aq
+914,605	LV	Ketu | 23 Ta 57' 55.36" | Mrig | 1 | Ta | Le
+914,605	LV	Uranus | 21 Ta 01' 26.26" | Rohi | 4 | Ta | Cn
+914,605	LV	Neptune | 16 Pi 41' 45.04" | Reva | 1 | Pi | Sg
+914,605	LV	Pluto | 17 Cp 27' 47.56" | Srav | 3 | Cp | Ge
+914,605	LV	Maandi | 22 Ta 48' 53.08" | Rohi | 4 | Ta | Cn
+914,605	LV	Gulika | 11 Ta 35' 03.01" | Rohi | 1 | Ta | Ar
+914,605	LV	Bhava Lagna | 17 Vi 11' 37.59" | Hast | 3 | Vi | Ge
+914,605	LV	Hora Lagna | 14 Pi 21' 14.95" | UBha | 4 | Pi | Sc
+914,605	LV	Ghati Lagna | 5 Vi 50' 07.02" | UPha | 3 | Vi | Aq
+914,605	LV	Vighati Lagna | 23 Cp 14' 27.37" | Srav | 4 | Cp | Cn
+914,605	LV	Varnada Lagna | 14 Le 36' 18.75" | PPha | 1 | Le | Sg
+914,605	LV	Sree Lagna | 28 Ar 21' 25.29" | Krit | 1 | Ar | Sg
+914,605	LV	Pranapada Lagna | 23 Ta 43' 33.73" | Mrig | 1 | Ta | Le
+914,605	LV	Indu Lagna | 8 Cp 17' 13.58" | USha | 4 | Cp | Pi
+914,605	LV	Bhrigu Bindu | 1 Aq 07' 34.47" | Dhan | 3 | Aq | Li
+914,605	LV	Dhooma | 3 Le 51' 06.60" | Magh | 2 | Le | Ta
+914,605	LV	Vyatipata | 26 Sc 08' 53.40" | Jye | 3 | Sc | Aq
+914,605	LV	Parivesha | 26 Ta 08' 53.40" | Mrig | 1 | Ta | Le
+914,605	LV	Indra Chapa | 3 Aq 51' 06.60" | Dhan | 4 | Aq | Sc
+914,605	LV	Upaketu | 20 Aq 31' 06.60" | PBha | 1 | Aq | Ar
+914,605	LV	Kaala | 4 Cn 41' 09.53" | Push | 1 | Cn | Le
+914,605	LV	Mrityu | 17 Le 16' 15.56" | PPha | 2 | Le | Vi
+914,605	LV	Artha Prahara | 9 Vi 26' 42.15" | UPha | 4 | Vi | Pi
+914,605	LV	Yama Ghantaka | 3 Ar 55' 45.64" | Aswi | 2 | Ar | Ta
+914,605	LV	Prana Sphuta | 24 Le 36' 36.76" | PPha | 4 | Le | Sc
+914,605	LV	Deha Sphuta | 17 Cn 52' 51.62" | Asre | 1 | Cn | Sg
+914,605	LV	Mrityu Sphuta | 11 Cp 36' 27.69" | Srav | 1 | Cp | Ar
+914,605	LV	Sookshma TriSphuta | 24 Vi 05' 56.07" | Chit | 1 | Vi | Le
+914,605	LV	Tithi Sphuta | 17 Ar 46' 06.97" | Bhar | 2 | Ar | Vi
+914,605	LV	Yoga Sphuta (Sun-Moon) | 28 Pi 48' 20.18" | Reva | 4 | Pi | Pi
+914,605	LV	Rahu Tithi Sphuta | 3 Sg 26' 48.76" | Mool | 2 | Sg | Ta
+914,605	LV	Kshetra Sphuta | 13 Sc 52' 41.69" | Anu | 4 | Sc | Sc
+914,605	LV	Beeja Sphuta | 27 Le 56' 16.69" | UPha | 1 | Le | Sg
+914,605	LV	TriSphuta | 4 Sc 28' 35.34" | Anu | 1 | Sc | Le
+914,605	LV	ChatusSphuta | 24 Li 59' 41.94" | Visa | 2 | Li | Ta
+914,605	LV	PanchaSphuta | 18 Ge 57' 37.30" | Ardr | 4 | Ge | Pi
+914,605	LV	V2 | 14 Sc 36' 18.75" | Anu | 4 | Sc | Pi
+914,605	LV	V3 | 14 Sg 36' 18.75" | PSha | 1 | Sg | Ar
+914,605	LV	V4 | 14 Pi 36' 18.75" | UBha | 4 | Pi | Cn
+914,605	LV	V5 | 14 Ar 36' 18.75" | Bhar | 1 | Ar | Le
+914,605	LV	V6 | 14 Cn 36' 18.75" | Push | 4 | Cn | Sc
+914,605	LV	V7 | 14 Le 36' 18.75" | PPha | 1 | Le | Sg
+914,605	LV	V8 | 14 Sc 36' 18.75" | Anu | 4 | Sc | Pi
+914,605	LV	V9 | 14 Sg 36' 18.75" | PSha | 1 | Sg | Ar
+914,605	LV	V10 | 14 Pi 36' 18.75" | UBha | 4 | Pi | Cn
+914,605	LV	V11 | 14 Ar 36' 18.75" | Bhar | 1 | Ar | Le
+914,605	LV	V12 | 14 Cn 36' 18.75" | Push | 4 | Cn | Sc
+914,605	LV	Kunda | 13 Ar 01' 18.76" | Aswi | 4 | Ar | Cn
+914,605	LV	Yoga Sphuta | 2 Cn 08' 20.18" | Puna | 4 | Cn | Cn
+914,605	LV	Avayoga Sphuta | 8 Cp 48' 20.18" | USha | 4 | Cp | Pi
+423,117	Static	Basic Transit Results
+423,117	Static	Transit Calendar
+423,117	Static	Special Search
+423,117	Static	Longitude Correlation
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

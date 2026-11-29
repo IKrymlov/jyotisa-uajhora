@@ -1,0 +1,102 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:73e0555	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+426,119	LV	Lagna | 14 Vi 36' 18.75" | Hast | 2 | Vi | Ta
+426,119	LV	Sun - AmK | 20 Pi 31' 06.60" | Reva | 2 | Pi | Cp
+426,119	LV	Moon - MK | 8 Ar 17' 13.58" | Aswi | 3 | Ar | Ge
+426,119	LV	Mars - GK | 2 Ar 57' 59.72" | Aswi | 1 | Ar | Ar
+426,119	LV	Mercury - BK | 9 Ar 27' 01.12" | Aswi | 3 | Ar | Ge
+426,119	LV	Jupiter (R) - DK | 2 Sc 37' 28.39" | Visa | 4 | Sc | Cn
+426,119	LV	Venus - PK | 4 Aq 47' 41.70" | Dhan | 4 | Aq | Sc
+426,119	LV	Saturn - AK | 28 Ar 33' 26.14" | Krit | 1 | Ar | Sg
+426,119	LV	Rahu | 23 Sc 57' 55.36" | Jye | 3 | Sc | Aq
+426,119	LV	Ketu | 23 Ta 57' 55.36" | Mrig | 1 | Ta | Le
+426,119	LV	Uranus | 21 Ta 01' 26.26" | Rohi | 4 | Ta | Cn
+426,119	LV	Neptune | 16 Pi 41' 45.04" | Reva | 1 | Pi | Sg
+426,119	LV	Pluto | 17 Cp 27' 47.56" | Srav | 3 | Cp | Ge
+426,119	LV	Maandi | 22 Ta 48' 53.08" | Rohi | 4 | Ta | Cn
+426,119	LV	Gulika | 11 Ta 35' 03.01" | Rohi | 1 | Ta | Ar
+426,119	LV	Bhava Lagna | 17 Vi 11' 37.59" | Hast | 3 | Vi | Ge
+426,119	LV	Hora Lagna | 14 Pi 21' 14.95" | UBha | 4 | Pi | Sc
+426,119	LV	Ghati Lagna | 5 Vi 50' 07.02" | UPha | 3 | Vi | Aq
+426,119	LV	Vighati Lagna | 23 Cp 14' 27.37" | Srav | 4 | Cp | Cn
+426,119	LV	Varnada Lagna | 14 Le 36' 18.75" | PPha | 1 | Le | Sg
+426,119	LV	Sree Lagna | 28 Ar 21' 25.29" | Krit | 1 | Ar | Sg
+426,119	LV	Pranapada Lagna | 23 Ta 43' 33.73" | Mrig | 1 | Ta | Le
+426,119	LV	Indu Lagna | 8 Cp 17' 13.58" | USha | 4 | Cp | Pi
+426,119	LV	Bhrigu Bindu | 1 Aq 07' 34.47" | Dhan | 3 | Aq | Li
+426,119	LV	Dhooma | 3 Le 51' 06.60" | Magh | 2 | Le | Ta
+426,119	LV	Vyatipata | 26 Sc 08' 53.40" | Jye | 3 | Sc | Aq
+426,119	LV	Parivesha | 26 Ta 08' 53.40" | Mrig | 1 | Ta | Le
+426,119	LV	Indra Chapa | 3 Aq 51' 06.60" | Dhan | 4 | Aq | Sc
+426,119	LV	Upaketu | 20 Aq 31' 06.60" | PBha | 1 | Aq | Ar
+426,119	LV	Kaala | 4 Cn 41' 09.53" | Push | 1 | Cn | Le
+426,119	LV	Mrityu | 17 Le 16' 15.56" | PPha | 2 | Le | Vi
+426,119	LV	Artha Prahara | 9 Vi 26' 42.15" | UPha | 4 | Vi | Pi
+426,119	LV	Yama Ghantaka | 3 Ar 55' 45.64" | Aswi | 2 | Ar | Ta
+426,119	LV	Prana Sphuta | 24 Le 36' 36.76" | PPha | 4 | Le | Sc
+426,119	LV	Deha Sphuta | 17 Cn 52' 51.62" | Asre | 1 | Cn | Sg
+426,119	LV	Mrityu Sphuta | 11 Cp 36' 27.69" | Srav | 1 | Cp | Ar
+426,119	LV	Sookshma TriSphuta | 24 Vi 05' 56.07" | Chit | 1 | Vi | Le
+426,119	LV	Tithi Sphuta | 17 Ar 46' 06.97" | Bhar | 2 | Ar | Vi
+426,119	LV	Yoga Sphuta (Sun-Moon) | 28 Pi 48' 20.18" | Reva | 4 | Pi | Pi
+426,119	LV	Rahu Tithi Sphuta | 3 Sg 26' 48.76" | Mool | 2 | Sg | Ta
+426,119	LV	Kshetra Sphuta | 13 Sc 52' 41.69" | Anu | 4 | Sc | Sc
+426,119	LV	Beeja Sphuta | 27 Le 56' 16.69" | UPha | 1 | Le | Sg
+426,119	LV	TriSphuta | 4 Sc 28' 35.34" | Anu | 1 | Sc | Le
+426,119	LV	ChatusSphuta | 24 Li 59' 41.94" | Visa | 2 | Li | Ta
+426,119	LV	PanchaSphuta | 18 Ge 57' 37.30" | Ardr | 4 | Ge | Pi
+426,119	LV	V2 | 14 Sc 36' 18.75" | Anu | 4 | Sc | Pi
+426,119	LV	V3 | 14 Sg 36' 18.75" | PSha | 1 | Sg | Ar
+426,119	LV	V4 | 14 Pi 36' 18.75" | UBha | 4 | Pi | Cn
+426,119	LV	V5 | 14 Ar 36' 18.75" | Bhar | 1 | Ar | Le
+426,119	LV	V6 | 14 Cn 36' 18.75" | Push | 4 | Cn | Sc
+426,119	LV	V7 | 14 Le 36' 18.75" | PPha | 1 | Le | Sg
+426,119	LV	V8 | 14 Sc 36' 18.75" | Anu | 4 | Sc | Pi
+426,119	LV	V9 | 14 Sg 36' 18.75" | PSha | 1 | Sg | Ar
+426,119	LV	V10 | 14 Pi 36' 18.75" | UBha | 4 | Pi | Cn
+426,119	LV	V11 | 14 Ar 36' 18.75" | Bhar | 1 | Ar | Le
+426,119	LV	V12 | 14 Cn 36' 18.75" | Push | 4 | Cn | Sc
+426,119	LV	Kunda | 13 Ar 01' 18.76" | Aswi | 4 | Ar | Cn
+426,119	LV	Yoga Sphuta | 2 Cn 08' 20.18" | Puna | 4 | Cn | Cn
+426,119	LV	Avayoga Sphuta | 8 Cp 48' 20.18" | USha | 4 | Cp | Pi
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Vaiseshikamsa Calculation Preferences
+# DIALOG CONTROLS
+0,0	#32770	Vaiseshikamsa Calculation Preferences
+104,99	ComboBox#1003	Ignore this special case
+54,221	Button#1001	[x] If the planet is combust
+167,479	Button#1	OK
+266,479	Button#2	Cancel
+3,37	Static	Parasara mentioned quadrants from "swarudha" as good placements when evaluating vaiseshikamsas.
+3,75	Static	What does swarudha mean here?
+3,140	Static	Parasara defined some overriding conditions for the above. Under these conditions, a good placement as found above becomes bad.
+3,184	Static	Select the overriding conditions you want to use for annulling the above.
+54,242	Button#1002	If the dispositior is combust
+54,263	Button#1004	[x] If the planet is defeated in a planetary war
+54,284	Button#1008	If the dispositor is defeated in a planetary war
+54,304	Button#1009	[x] If the planet is debilitated in division
+54,325	Button#1010	If the dispositior is debilitated in division
+300,213	Button#1018	Retrograde Mercury and direct Venus are not combust (Sanjay Rath).
+54,346	Button#1011	If the dispositior is debilitated in rasi
+54,408	Button#1016	[x] If the planet is in a bad sayanadi avastha
+54,429	Button#1017	If the dispositor is in a bad sayanadi avastha
+305,371	Static	Less than 50% vimsopaka bala in dasa varga makes a planet weak.
+54,367	Button#1014	[x] If the planet is in satru/adhisatru sthana
+54,388	Button#1015	If the dispositor is in satru/adhisatru sthana

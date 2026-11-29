@@ -1,0 +1,23 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:9009d	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+423,117	Static	Nakshatra dasas
+428,127	Button#3	<
+449,127	Button#4	|
+466,127	Button#5	>
+494,127	Button#2	Quick Info
+614,127	Button#1	Options
+423,117	Static	Rasi dasas
+423,117	Static	Other dasas
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

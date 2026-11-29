@@ -1,0 +1,54 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1aa02ef	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Change Date and Time
+# DIALOG CONTROLS
+0,0	#32770	Change Date and Time
+54,54	ComboBox#1003	June
+159,52	Edit#100	15
+236,52	Edit#101	2026
+59,98	Edit#1004	12
+143,98	Edit#1005	0
+227,98	Edit#1006	0
+80,145	Edit#1020	5
+134,145	Edit#1021	30
+185,146	ComboBox#1079	East of GMT
+56,205	Button#1	OK
+176,205	Button#2	Cancel
+11,54	Static	Date:
+83,34	Static	Month
+177,36	Static	Date
+224,57	Static	,
+254,36	Static	Year
+11,101	Static	Time:
+75,81	Static	Hours
+131,102	Static	:
+155,81	Static	Minutes
+215,102	Static	:
+236,81	Static	Seconds
+11,150	Static	Time Zone:
+83,132	Static	Hour
+122,150	Static	:
+140,132	Static	Min

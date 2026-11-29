@@ -1,0 +1,42 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:180036f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Body | Drekkana occupied
+426,119	LV	Sun | Sarpa (snake)
+426,119	LV	Moon | Ayudha (weapon), Kroora (cruel)
+426,119	LV	Mars | Ayudha (weapon), Kroora (cruel)
+426,119	LV	Mercury | Ayudha (weapon), Kroora (cruel)
+426,119	LV	Jupiter | Sarpa (snake), Kroora (cruel)
+426,119	LV	Venus | Pakshi (bird), Kroora (cruel)
+426,119	LV	Saturn | Ayudha (weapon), Misra (mixed)
+426,119	LV	Rahu | Chatushpada (quadruped), Kroora (cruel)
+426,119	LV	Ketu | -
+426,119	LV	Maandi | -
+426,119	LV	Lagna | -
+426,119	LV	2nd house | Pakshi (bird)
+426,119	LV	3rd house | Sarpa (snake), Kroora (cruel)
+426,119	LV	4th house | -
+426,119	LV	5th house | -
+426,119	LV	6th house | Agni (fire)
+426,119	LV	7th house | -
+426,119	LV	8th house | Mriga (animal), Subha (auspicious)
+426,119	LV	9th house | Mriga (animal)
+426,119	LV	10th house | Pakshi (bird)
+426,119	LV	11th house | Sarpa (snake)
+426,119	LV	12th house | Ayudha (weapon)
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

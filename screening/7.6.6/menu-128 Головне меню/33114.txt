@@ -1,0 +1,101 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:73e0555	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+426,119	LV	Lagna | 15 Vi 43' 25.88" | Hast | 2 | Vi | Ta
+426,119	LV	Sun - AmK | 21 Pi 38' 13.73" | Reva | 2 | Pi | Cp
+426,119	LV	Moon - MK/PK | 9 Ar 24' 20.71" | Aswi | 3 | Ar | Ge
+426,119	LV	Mars - GK | 4 Ar 05' 06.85" | Aswi | 2 | Ar | Ta
+426,119	LV	Mercury - BK | 10 Ar 34' 08.25" | Aswi | 4 | Ar | Cn
+426,119	LV	Jupiter (R) - DK | 3 Sc 44' 35.52" | Anu | 1 | Sc | Le
+426,119	LV	Venus - PiK | 5 Aq 54' 48.83" | Dhan | 4 | Aq | Sc
+426,119	LV	Saturn - AK | 29 Ar 40' 33.27" | Krit | 1 | Ar | Sg
+426,119	LV	Rahu | 25 Sc 05' 02.49" | Jye | 3 | Sc | Aq
+426,119	LV	Ketu | 25 Ta 05' 02.49" | Mrig | 1 | Ta | Le
+426,119	LV	Uranus | 22 Ta 08' 33.39" | Rohi | 4 | Ta | Cn
+426,119	LV	Neptune | 17 Pi 48' 52.18" | Reva | 1 | Pi | Sg
+426,119	LV	Pluto | 18 Cp 34' 54.69" | Srav | 3 | Cp | Ge
+426,119	LV	Maandi | 23 Ta 56' 00.21" | Mrig | 1 | Ta | Le
+426,119	LV	Gulika | 12 Ta 42' 10.15" | Rohi | 1 | Ta | Ar
+426,119	LV	Bhava Lagna | 18 Vi 47' 51.09" | Hast | 3 | Vi | Ge
+426,119	LV	Hora Lagna | 15 Pi 57' 28.45" | UBha | 4 | Pi | Sc
+426,119	LV	Ghati Lagna | 7 Vi 26' 20.52" | UPha | 4 | Vi | Pi
+426,119	LV	Vighati Lagna | 24 Cp 50' 40.87" | Dhan | 1 | Cp | Le
+426,119	LV	Varnada Lagna | 15 Le 43' 25.88" | PPha | 1 | Le | Le
+426,119	LV	Sree Lagna | 29 Ta 40' 45.01" | Mrig | 2 | Ta | Vi
+426,119	LV	Pranapada Lagna | 24 Ta 50' 40.87" | Mrig | 1 | Ta | Le
+426,119	LV	Indu Lagna | 9 Cp 24' 20.71" | USha | 4 | Cp | Pi
+426,119	LV	Bhrigu Bindu | 2 Aq 14' 41.60" | Dhan | 3 | Aq | Li
+426,119	LV	Dhooma | 4 Le 58' 13.73" | Magh | 2 | Le | Ta
+426,119	LV	Vyatipata | 25 Sc 01' 46.27" | Jye | 3 | Sc | Aq
+426,119	LV	Parivesha | 25 Ta 01' 46.27" | Mrig | 1 | Ta | Le
+426,119	LV	Indra Chapa | 4 Aq 58' 13.73" | Dhan | 4 | Aq | Sc
+426,119	LV	Upaketu | 21 Aq 38' 13.73" | PBha | 1 | Aq | Ar
+426,119	LV	Kaala | 5 Cn 48' 16.66" | Push | 1 | Cn | Le
+426,119	LV	Mrityu | 18 Le 23' 22.70" | PPha | 2 | Le | Vi
+426,119	LV	Artha Prahara | 10 Vi 33' 49.28" | Hast | 1 | Vi | Ar
+426,119	LV	Yama Ghantaka | 5 Ar 02' 52.77" | Aswi | 2 | Ar | Ta
+426,119	LV	Prana Sphuta | 1 Vi 19' 19.56" | UPha | 2 | Vi | Cp
+426,119	LV	Deha Sphuta | 27 Cn 56' 55.81" | Asre | 4 | Cn | Pi
+426,119	LV	Mrityu Sphuta | 20 Cp 33' 24.76" | Srav | 4 | Cp | Cn
+426,119	LV	Sookshma TriSphuta | 19 Li 49' 40.13" | Swat | 4 | Li | Pi
+426,119	LV	Tithi Sphuta | 17 Ar 46' 06.97" | Bhar | 2 | Ar | Vi
+426,119	LV	Yoga Sphuta (Sun-Moon) | 1 Ar 02' 34.44" | Aswi | 1 | Ar | Ar
+426,119	LV	Rahu Tithi Sphuta | 3 Sg 26' 48.76" | Mool | 2 | Sg | Ta
+426,119	LV	Kshetra Sphuta | 17 Sc 14' 03.08" | Jye | 1 | Sc | Sg
+426,119	LV	Beeja Sphuta | 1 Vi 17' 38.09" | UPha | 2 | Vi | Cp
+426,119	LV	TriSphuta | 7 Sc 49' 56.74" | Anu | 2 | Sc | Vi
+426,119	LV	ChatusSphuta | 29 Li 28' 10.47" | Visa | 3 | Li | Ge
+426,119	LV	PanchaSphuta | 24 Ge 33' 12.97" | Puna | 2 | Ge | Ta
+426,119	LV	AL | 5 Sc 24' 50.62" | Anu | 1 | Sc | Le
+426,119	LV	A2 | 26 Ta 06' 11.78" | Mrig | 1 | Ta | Le
+426,119	LV	A3 | 22 Le 26' 47.82" | PPha | 3 | Le | Li
+426,119	LV	A4 | 21 Vi 45' 45.16" | Hast | 4 | Vi | Cn
+426,119	LV	A5 | 13 Le 37' 40.65" | PPha | 1 | Le | Le
+426,119	LV	A6 | 13 Cn 37' 40.65" | Push | 4 | Cn | Sc
+426,119	LV	A7 | 21 Ge 45' 45.16" | Puna | 1 | Ge | Ar
+426,119	LV	A8 | 22 Pi 26' 47.82" | Reva | 2 | Pi | Cp
+426,119	LV	A9 | 26 Li 06' 11.78" | Visa | 2 | Li | Ta
+426,119	LV	A10 | 5 Aq 24' 50.62" | Dhan | 4 | Aq | Sc
+426,119	LV	A11 | 3 Li 05' 15.53" | Chit | 3 | Li | Li
+426,119	LV	UL | 27 Li 33' 01.59" | Visa | 3 | Li | Ge
+426,119	LV	V2 | 15 Sc 43' 25.88" | Anu | 4 | Sc | Sc
+426,119	LV	V3 | 15 Sg 43' 25.88" | PSha | 1 | Sg | Le
+426,119	LV	V4 | 15 Pi 43' 25.88" | UBha | 4 | Pi | Sc
+426,119	LV	V5 | 15 Ar 43' 25.88" | Bhar | 1 | Ar | Le
+426,119	LV	V6 | 15 Cn 43' 25.88" | Push | 4 | Cn | Sc
+426,119	LV	V7 | 15 Le 43' 25.88" | PPha | 1 | Le | Le
+426,119	LV	V8 | 15 Sc 43' 25.88" | Anu | 4 | Sc | Sc
+426,119	LV	V9 | 15 Sg 43' 25.88" | PSha | 1 | Sg | Le
+426,119	LV	V10 | 15 Pi 43' 25.88" | UBha | 4 | Pi | Sc
+426,119	LV	V11 | 15 Ar 43' 25.88" | Bhar | 1 | Ar | Le
+426,119	LV	V12 | 15 Cn 43' 25.88" | Push | 4 | Cn | Sc
+426,119	LV	Kunda | 13 Cn 37' 56.53" | Push | 4 | Cn | Sc
+426,119	LV	Yoga Sphuta | 4 Cn 22' 34.44" | Push | 1 | Cn | Le
+426,119	LV	Avayoga Sphuta | 11 Cp 02' 34.44" | Srav | 1 | Cp | Ar
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Multiple Chart Style Support
+# DIALOG CONTROLS
+0,0	#32770	Multiple Chart Style Support
+93,42	Button#1001	Use two chart styles
+3,83	Static	Choose the chart style of the first chart:
+48,102	ComboBox#1003	North Indian (diamond chart)
+3,154	Static	Choose the chart style of the second chart:
+48,172	ComboBox#1004	North Indian (diamond chart)
+71,223	Button#1	OK
+168,223	Button#2	Cancel

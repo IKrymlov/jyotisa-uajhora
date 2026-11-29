@@ -1,0 +1,29 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:5fa02b9	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+424,117	LV	Planet | Bodies occupying this planets's sookshma-sub (3rd level)
+424,117	LV	Su | 2nd house, 6th house
+424,117	LV	Mo | Venus, Pluto, 5th house, 9th house
+424,117	LV	Ma | 8th house, 12th house
+424,117	LV	Me | Saturn, Neptune
+424,117	LV	Ju | Lagna, 1st house
+424,117	LV	Ve | Jupiter, 7th house
+424,117	LV	Sa | Sun, Moon, Mars, Rahu, Ketu, Uranus, 10th house
+424,117	LV	Ra | 3rd house, 4th house, 11th house
+424,117	LV	Ke | Mercury
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

@@ -1,0 +1,29 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:180036f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Tara (Moon) | Meaning | Lord | Nakshatra 1 | Nakshatra 2 | Nakshatra 3
+426,119	LV	Janma | Birth | Ketu | Aswi | Magh | Mool
+426,119	LV	Sampat | Wealth | Venus | Bhar | PPha | PSha
+426,119	LV	Vipat | Danger | Sun | Krit | UPha | USha
+426,119	LV	Kshema | Well-being | Moon | Rohi | Hast | Srav
+426,119	LV	Pratyak | Obstacles | Mars | Mrig | Chit | Dhan
+426,119	LV	Saadhana | Achievement | Rahu | Ardr | Swat | Sata
+426,119	LV	Naidhana | Death | Jupiter | Puna | Visa | PBha
+426,119	LV	Mitra | Friend | Saturn | Push | Anu | UBha
+426,119	LV	Parama Mitra | Good friend | Mercury | Asre | Jye | Reva
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

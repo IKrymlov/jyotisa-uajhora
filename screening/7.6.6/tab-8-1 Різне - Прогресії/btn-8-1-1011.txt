@@ -1,0 +1,113 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:42e036d	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+423,117	Static	Angular Return
+618,127	Button#1001	Varga Based Progression
+432,127	Button#1000	Back to Natal Chart
+426,150	Static	Must click this at the end
+437,304	Static	Date:
+509,291	Static	Month
+480,304	ComboBox#1003	June
+603,290	Static	Date
+585,303	Edit#100	15
+650,308	Static	,
+680,290	Static	Year
+662,303	Edit#101	2026
+437,351	Static	Time:
+501,335	Static	Hours
+485,348	Edit#1004	12
+557,353	Static	:
+581,335	Static	Minutes
+569,348	Edit#1005	0
+641,353	Static	:
+662,335	Static	Seconds
+653,348	Edit#1006	0
+632,150	Static	Sun's progression per year is one unit in the following varga chart:
+638,197	ComboBox#1007	Rasi
+434,379	Button#1002	Show a BIG Mixed Progressed-Natal Chart!
+434,254	Button#1008	SC Dasa Progression
+432,171	Button#1009	Vimsottari Dasa Progression
+432,199	Button#1011	Yogini Dasa Progression
+432,226	Button#1010	Kalachakra Dasa Progression
+620,228	Button#1012	Bhrigu Pada Progression based on above varga
+953,119	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+953,119	LV	Lagna | 28 Cn 26' 59.21" | Asre | 4 | Cn | Pi
+953,119	LV	Sun - AK | 29 Cp 08' 12.91" | Dhan | 2 | Cp | Vi
+953,119	LV	Moon - MK | 13 Aq 40' 21.96" | Sata | 3 | Aq | Aq
+953,119	LV	Mars - GK | 7 Aq 17' 14.84" | Sata | 1 | Aq | Sg
+953,119	LV	Mercury - BK | 14 Aq 51' 14.78" | Sata | 3 | Aq | Aq
+953,119	LV	Jupiter - DK | 4 Vi 36' 57.39" | UPha | 3 | Vi | Aq
+953,119	LV	Venus - AmK | 28 Sc 39' 42.58" | Jye | 4 | Sc | Pi
+953,119	LV	Saturn - PK | 7 Pi 34' 54.63" | UBha | 2 | Pi | Vi
+953,119	LV	Rahu | 1 Li 05' 46.58" | Chit | 3 | Li | Li
+953,119	LV	Ketu | 6 Ar 56' 39.05" | Aswi | 3 | Ar | Ge
+953,119	LV	Uranus | 8 Ta 40' 09.39" | Krit | 4 | Ta | Pi
+953,119	LV	Neptune | 10 Pi 04' 24.56" | UBha | 3 | Pi | Li
+953,119	LV	Pluto (R) | 10 Cp 57' 06.81" | Srav | 1 | Cp | Ar
+953,119	LV	Maandi | 13 Ta 30' 45.28" | Rohi | 2 | Ta | Ta
+953,119	LV	Gulika | 21 Pi 15' 11.66" | Reva | 2 | Pi | Cp
+953,119	LV	Bhava Lagna | 5 Vi 26' 06.73" | UPha | 3 | Vi | Aq
+953,119	LV	Hora Lagna | 11 Sg 08' 16.05" | Mool | 4 | Sg | Cn
+953,119	LV	Ghati Lagna | 28 Vi 14' 44.03" | Chit | 2 | Vi | Vi
+953,119	LV	Vighati Lagna | 23 Vi 47' 03.89" | Chit | 1 | Vi | Le
+953,119	LV	Varnada Lagna | 28 Ar 26' 59.21" | Krit | 1 | Ar | Ge
+953,119	LV	Sree Lagna | 25 Ar 53' 25.61" | Bhar | 4 | Ar | Sc
+953,119	LV	Pranapada Lagna | 6 Ar 19' 25.85" | Aswi | 2 | Ar | Ta
+953,119	LV	Indu Lagna | 3 Cp 25' 47.12" | USha | 3 | Cp | Aq
+953,119	LV	Bhrigu Bindu | 28 Sc 12' 33.32" | Jye | 4 | Sc | Pi
+953,119	LV	Dhooma | 13 Li 19' 12.01" | Swat | 2 | Li | Cp
+953,119	LV	Vyatipata | 16 Vi 40' 47.99" | Hast | 3 | Vi | Ge
+953,119	LV	Parivesha | 16 Pi 40' 47.99" | Reva | 1 | Pi | Sg
+953,119	LV	Indra Chapa | 13 Ar 19' 12.01" | Aswi | 4 | Ar | Cn
+953,119	LV	Upaketu | 29 Ar 59' 12.01" | Krit | 1 | Ar | Sg
+953,119	LV	Kaala | 19 Sc 16' 15.90" | Jye | 1 | Sc | Sg
+953,119	LV	Mrityu | 2 Cn 49' 23.93" | Puna | 4 | Cn | Cn
+953,119	LV	Artha Prahara | 24 Cn 58' 53.67" | Asre | 3 | Cn | Aq
+953,119	LV	Yama Ghantaka | 17 Le 56' 32.43" | PPha | 2 | Le | Vi
+953,119	LV	Prana Sphuta | 14 Li 23' 21.92" | Swat | 3 | Li | Aq
+953,119	LV	Deha Sphuta | 10 Aq 17' 13.46" | Sata | 2 | Aq | Cp
+953,119	LV	Mrityu Sphuta | 12 Li 25' 06.97" | Swat | 2 | Li | Cp
+953,119	LV	Sookshma TriSphuta | 8 Le 36' 51.15" | Magh | 3 | Le | Ge
+953,119	LV	Tithi Sphuta | 2 Ar 08' 55.12" | Aswi | 1 | Ar | Ar
+953,119	LV	Yoga Sphuta (Sun-Moon) | 2 Le 07' 19.14" | Magh | 1 | Le | Ar
+953,119	LV	Rahu Tithi Sphuta | 8 Sg 02' 57.72" | Mool | 3 | Sg | Ge
+953,119	LV	Kshetra Sphuta | 0 Li 50' 22.76" | Chit | 3 | Li | Li
+953,119	LV	Beeja Sphuta | 10 Sg 34' 02.27" | Mool | 4 | Sg | Cn
+953,119	LV	TriSphuta | 23 Ar 34' 36.65" | Bhar | 4 | Ar | Sc
+953,119	LV	ChatusSphuta | 23 Ge 33' 48.66" | Puna | 2 | Ge | Ta
+953,119	LV	PanchaSphuta | 1 Ta 35' 58.39" | Krit | 2 | Ta | Cp
+953,119	LV	V2 | 28 Ta 26' 59.21" | Mrig | 2 | Ta | Vi
+953,119	LV	V3 | 28 Sg 26' 59.21" | USha | 1 | Sg | Li
+953,119	LV	V4 | 28 Vi 26' 59.21" | Chit | 2 | Vi | Cp
+953,119	LV	V5 | 28 Sg 26' 59.21" | USha | 1 | Sg | Aq
+953,119	LV	V6 | 28 Ta 26' 59.21" | Mrig | 2 | Ta | Ta
+953,119	LV	V7 | 28 Ar 26' 59.21" | Krit | 1 | Ar | Ge
+953,119	LV	V8 | 28 Ta 26' 59.21" | Mrig | 2 | Ta | Vi
+953,119	LV	V9 | 28 Sg 26' 59.21" | USha | 1 | Sg | Li
+953,119	LV	V10 | 28 Vi 26' 59.21" | Chit | 2 | Vi | Cp
+953,119	LV	V11 | 28 Sg 26' 59.21" | USha | 1 | Sg | Aq
+953,119	LV	V12 | 28 Ta 26' 59.21" | Mrig | 2 | Ta | Ta
+953,119	LV	Kunda | 7 Le 11' 40.99" | Magh | 3 | Le | Ge
+953,119	LV	Yoga Sphuta | 5 Sc 27' 19.14" | Anu | 1 | Sc | Le
+953,119	LV	Avayoga Sphuta | 12 Ta 07' 19.14" | Rohi | 1 | Ta | Ar
+423,117	Static	Progressions
+423,117	Static	Prasna (Horary)
+423,117	Static	Panchanga
+423,117	Static	Laghu Parasari
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Showing Yogini Dasa Based Progression
+# DIALOG CONTROLS
+0,0	#32770	Showing Yogini Dasa Based Progression
+324,198	Button#2	ОК
+14,49	Static	Please note that only the physical and divisional longitudes of lagna, 9 planets and other bodies available as Yogini dasa start options are accurate in this progression chart. Other mathematical points and various other calculations shown with the chart are fake and should be ignored. For the ease of programming, the progression data is represented as a standard chart accompanied by all standard calculations.

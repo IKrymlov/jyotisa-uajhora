@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-7 (Trd)
+424,117	LV	Lagna | 4 | 4 | Ghrita
+424,117	LV	Sun | 5 | 3 | Dadhi
+424,117	LV	Moon | 2 | 2 | Ksheera
+424,117	LV	Mars | 1 | 1 | Kshaara
+424,117	LV	Mercury | 3 | 3 | Dadhi
+424,117	LV	Jupiter (R) | 1 | 7 | Suddha Jala
+424,117	LV	Venus | 2 | 2 | Ksheera
+424,117	LV	Saturn | 7 | 7 | Suddha Jala
+424,117	LV	Rahu | 6 | 2 | Ksheera
+424,117	LV	Ketu | 6 | 2 | Ksheera
+424,117	LV	Uranus | 5 | 3 | Dadhi
+424,117	LV	Neptune | 4 | 4 | Ghrita
+424,117	LV	Pluto | 5 | 3 | Dadhi
+424,117	LV	Bhava Lagna | 5 | 3 | Dadhi
+424,117	LV	Hora Lagna | 4 | 4 | Ghrita
+424,117	LV	Ghati Lagna | 2 | 6 | Madya
+424,117	LV	Vighati Lagna | 6 | 2 | Ksheera
+424,117	LV	Pranapada Lagna | 6 | 2 | Ksheera
+424,117	LV	Sree Lagna | 7 | 7 | Suddha Jala
+424,117	LV	Indu Lagna | 2 | 6 | Madya
+424,117	LV	Bhrigu Bindu | 1 | 1 | Kshaara
+424,117	LV	Kunda | 4 | 4 | Ghrita
+424,117	LV	Dhooma | 1 | 1 | Kshaara
+424,117	LV	Vyatipata | 7 | 1 | Kshaara
+424,117	LV	Parivesha | 7 | 1 | Kshaara
+424,117	LV	Indra Chapa | 1 | 1 | Kshaara
+424,117	LV	Upaketu | 5 | 5 | Ikshu Rasa
+424,117	LV	Kaala | 2 | 6 | Madya
+424,117	LV	Mrityu | 5 | 5 | Ikshu Rasa
+424,117	LV	Artha Prahara | 3 | 5 | Ikshu Rasa
+424,117	LV	Yama Ghantaka | 1 | 1 | Kshaara
+424,117	LV	Maandi | 6 | 2 | Ksheera
+424,117	LV	Gulika | 3 | 5 | Ikshu Rasa
+424,117	LV	Prana Sphuta | 6 | 6 | Madya
+424,117	LV	Deha Sphuta | 5 | 3 | Dadhi
+424,117	LV	Mrityu Sphuta | 3 | 5 | Ikshu Rasa
+424,117	LV	Sookshma TriSphuta | 6 | 2 | Ksheera
+424,117	LV	Tithi Sphuta | 5 | 5 | Ikshu Rasa
+424,117	LV	Yoga Sphuta (Sun-Moon) | 7 | 1 | Kshaara
+424,117	LV	Rahu Tithi Sphuta | 1 | 1 | Kshaara
+424,117	LV	Kshetra Sphuta | 4 | 4 | Ghrita
+424,117	LV	Beeja Sphuta | 7 | 7 | Suddha Jala
+424,117	LV	TriSphuta | 2 | 6 | Madya
+424,117	LV	ChatusSphuta | 6 | 6 | Madya
+424,117	LV	PanchaSphuta | 5 | 5 | Ikshu Rasa
+424,117	LV	Yoga Sphuta | 1 | 7 | Suddha Jala
+424,117	LV	Avayoga Sphuta | 3 | 5 | Ikshu Rasa
+424,117	LV	Varnada Lagna | 4 | 4 | Ghrita
+424,117	LV	V2 | 4 | 4 | Ghrita
+424,117	LV	V3 | 4 | 4 | Ghrita
+424,117	LV	V4 | 4 | 4 | Ghrita
+424,117	LV	V5 | 4 | 4 | Ghrita
+424,117	LV	V6 | 4 | 4 | Ghrita
+424,117	LV	V7 | 4 | 4 | Ghrita
+424,117	LV	V8 | 4 | 4 | Ghrita
+424,117	LV	V9 | 4 | 4 | Ghrita
+424,117	LV	V10 | 4 | 4 | Ghrita
+424,117	LV	V11 | 4 | 4 | Ghrita
+424,117	LV	V12 | 4 | 4 | Ghrita
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

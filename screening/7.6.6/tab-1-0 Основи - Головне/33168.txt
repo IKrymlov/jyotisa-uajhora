@@ -1,0 +1,29 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:180036f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Planet | Wins? | Loses?
+426,119	LV	Sun | - | -
+426,119	LV	Moon | - | -
+426,119	LV	Mars | - | -
+426,119	LV	Mercury | - | -
+426,119	LV	Jupiter | - | -
+426,119	LV	Venus | - | -
+426,119	LV	Saturn | - | -
+426,119	LV	Rahu | - | -
+426,119	LV	Ketu | - | -
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

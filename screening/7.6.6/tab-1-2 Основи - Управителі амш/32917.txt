@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-3 (Trd)
+424,117	LV	Lagna | 2 | 1 | Naarada
+424,117	LV	Sun | 3 | 2 | Agastya
+424,117	LV	Moon | 1 | 1 | Naarada
+424,117	LV	Mars | 1 | 1 | Naarada
+424,117	LV	Mercury | 1 | 1 | Naarada
+424,117	LV	Jupiter (R) | 1 | 2 | Agastya
+424,117	LV	Venus | 1 | 2 | Agastya
+424,117	LV	Saturn | 3 | 3 | Durvaasa
+424,117	LV	Rahu | 3 | 1 | Naarada
+424,117	LV	Ketu | 3 | 1 | Naarada
+424,117	LV	Uranus | 3 | 1 | Naarada
+424,117	LV	Neptune | 2 | 1 | Naarada
+424,117	LV	Pluto | 2 | 2 | Agastya
+424,117	LV	Bhava Lagna | 2 | 1 | Naarada
+424,117	LV	Hora Lagna | 2 | 1 | Naarada
+424,117	LV	Ghati Lagna | 1 | 3 | Durvaasa
+424,117	LV	Vighati Lagna | 3 | 3 | Durvaasa
+424,117	LV	Pranapada Lagna | 3 | 1 | Naarada
+424,117	LV	Sree Lagna | 3 | 3 | Durvaasa
+424,117	LV	Indu Lagna | 1 | 1 | Naarada
+424,117	LV	Bhrigu Bindu | 1 | 2 | Agastya
+424,117	LV	Kunda | 2 | 2 | Agastya
+424,117	LV	Dhooma | 1 | 2 | Agastya
+424,117	LV	Vyatipata | 3 | 1 | Naarada
+424,117	LV	Parivesha | 3 | 1 | Naarada
+424,117	LV	Indra Chapa | 1 | 2 | Agastya
+424,117	LV	Upaketu | 3 | 1 | Naarada
+424,117	LV	Kaala | 1 | 1 | Naarada
+424,117	LV	Mrityu | 2 | 3 | Durvaasa
+424,117	LV	Artha Prahara | 1 | 3 | Durvaasa
+424,117	LV	Yama Ghantaka | 1 | 1 | Naarada
+424,117	LV	Maandi | 3 | 1 | Naarada
+424,117	LV	Gulika | 2 | 3 | Durvaasa
+424,117	LV	Prana Sphuta | 3 | 1 | Naarada
+424,117	LV	Deha Sphuta | 2 | 2 | Agastya
+424,117	LV	Mrityu Sphuta | 2 | 2 | Agastya
+424,117	LV	Sookshma TriSphuta | 3 | 2 | Agastya
+424,117	LV	Tithi Sphuta | 2 | 2 | Agastya
+424,117	LV	Yoga Sphuta (Sun-Moon) | 3 | 2 | Agastya
+424,117	LV	Rahu Tithi Sphuta | 1 | 3 | Durvaasa
+424,117	LV	Kshetra Sphuta | 2 | 3 | Durvaasa
+424,117	LV	Beeja Sphuta | 3 | 1 | Naarada
+424,117	LV	TriSphuta | 1 | 2 | Agastya
+424,117	LV	ChatusSphuta | 3 | 3 | Durvaasa
+424,117	LV	PanchaSphuta | 2 | 1 | Naarada
+424,117	LV	Yoga Sphuta | 1 | 1 | Naarada
+424,117	LV	Avayoga Sphuta | 1 | 1 | Naarada
+424,117	LV	Varnada Lagna | 2 | 3 | Durvaasa
+424,117	LV	V2 | 2 | 3 | Durvaasa
+424,117	LV	V3 | 2 | 1 | Naarada
+424,117	LV	V4 | 2 | 1 | Naarada
+424,117	LV	V5 | 2 | 2 | Agastya
+424,117	LV	V6 | 2 | 2 | Agastya
+424,117	LV	V7 | 2 | 3 | Durvaasa
+424,117	LV	V8 | 2 | 3 | Durvaasa
+424,117	LV	V9 | 2 | 1 | Naarada
+424,117	LV	V10 | 2 | 1 | Naarada
+424,117	LV	V11 | 2 | 2 | Agastya
+424,117	LV	V12 | 2 | 2 | Agastya
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

@@ -1,0 +1,31 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:180036f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Special tara (lagna) | Meaning | Nakshatra | Lord
+426,119	LV	Janma | Existence | Hast | Moon
+426,119	LV	Karma | Work | Abhi | Sun
+426,119	LV	Samudayika | Collective | Bhar | Venus
+426,119	LV	Sanghatika | Social | Reva | Mercury
+426,119	LV	Jaati | Family | Visa | Jupiter
+426,119	LV	Naidhana | Death | Mool | Ketu
+426,119	LV	Desa | Nation | Dhan | Mars
+426,119	LV	Abhisheka | Coronation | UPha | Sun
+426,119	LV	Aadhaana | Kindling | Krit | Sun
+426,119	LV	Vainasika | Destructive | Ardr | Rahu
+426,119	LV	Maanasa | Mental | Asre | Mercury
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:7af0219	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+426,119	LV	Lagna | 14 Vi 50' 50.17" | Hast | 2 | Vi | Ta
+426,119	LV	Sun - AmK | 20 Pi 31' 09.07" | Reva | 2 | Pi | Cp
+426,119	LV	Moon - MK | 8 Ar 17' 43.57" | Aswi | 3 | Ar | Ge
+426,119	LV	Mars - GK | 2 Ar 58' 01.59" | Aswi | 1 | Ar | Ar
+426,119	LV	Mercury - BK | 9 Ar 27' 03.49" | Aswi | 3 | Ar | Ge
+426,119	LV	Jupiter (R) - DK | 2 Sc 37' 28.22" | Visa | 4 | Sc | Cn
+426,119	LV	Venus - PK | 4 Aq 47' 44.39" | Dhan | 4 | Aq | Sc
+426,119	LV	Saturn - AK | 28 Ar 33' 26.41" | Krit | 1 | Ar | Sg
+426,119	LV	Rahu | 23 Sc 57' 54.99" | Jye | 3 | Sc | Aq
+426,119	LV	Ketu | 23 Ta 57' 54.99" | Mrig | 1 | Ta | Le
+426,119	LV	Uranus | 21 Ta 01' 26.35" | Rohi | 4 | Ta | Cn
+426,119	LV	Neptune | 16 Pi 41' 45.14" | Reva | 1 | Pi | Sg
+426,119	LV	Pluto | 17 Cp 27' 47.60" | Srav | 3 | Cp | Ge
+426,119	LV	Maandi | 22 Ta 48' 53.09" | Rohi | 4 | Ta | Cn
+426,119	LV	Gulika | 11 Ta 35' 03.03" | Rohi | 1 | Ta | Ar
+426,119	LV	Bhava Lagna | 17 Vi 26' 37.58" | Hast | 3 | Vi | Ge
+426,119	LV	Hora Lagna | 14 Pi 51' 14.92" | UBha | 4 | Pi | Sc
+426,119	LV	Ghati Lagna | 7 Vi 05' 06.95" | UPha | 4 | Vi | Pi
+426,119	LV	Vighati Lagna | 28 Cp 14' 27.09" | Dhan | 2 | Cp | Vi
+426,119	LV	Varnada Lagna | 14 Le 50' 50.17" | PPha | 1 | Le | Sg
+426,119	LV	Sree Lagna | 28 Ar 49' 26.62" | Krit | 1 | Ar | Sg
+426,119	LV	Pranapada Lagna | 28 Ta 43' 35.92" | Mrig | 2 | Ta | Vi
+426,119	LV	Indu Lagna | 8 Cp 17' 43.57" | USha | 4 | Cp | Pi
+426,119	LV	Bhrigu Bindu | 1 Aq 07' 49.28" | Dhan | 3 | Aq | Li
+426,119	LV	Dhooma | 3 Le 51' 09.07" | Magh | 2 | Le | Ta
+426,119	LV	Vyatipata | 26 Sc 08' 50.93" | Jye | 3 | Sc | Aq
+426,119	LV	Parivesha | 26 Ta 08' 50.93" | Mrig | 1 | Ta | Le
+426,119	LV	Indra Chapa | 3 Aq 51' 09.07" | Dhan | 4 | Aq | Sc
+426,119	LV	Upaketu | 20 Aq 31' 09.07" | PBha | 1 | Aq | Ar
+426,119	LV	Kaala | 4 Cn 41' 09.54" | Push | 1 | Cn | Le
+426,119	LV	Mrityu | 17 Le 16' 15.58" | PPha | 2 | Le | Vi
+426,119	LV	Artha Prahara | 9 Vi 26' 42.16" | UPha | 4 | Vi | Pi
+426,119	LV	Yama Ghantaka | 3 Ar 55' 45.65" | Aswi | 2 | Ar | Ta
+426,119	LV	Prana Sphuta | 25 Le 49' 13.86" | PPha | 4 | Le | Sc
+426,119	LV	Deha Sphuta | 17 Cn 56' 51.61" | Asre | 1 | Cn | Sg
+426,119	LV	Mrityu Sphuta | 11 Cp 36' 30.25" | Srav | 1 | Cp | Ar
+426,119	LV	Sookshma TriSphuta | 25 Vi 22' 35.72" | Chit | 1 | Vi | Le
+426,119	LV	Tithi Sphuta | 17 Ar 46' 34.51" | Bhar | 2 | Ar | Vi
+426,119	LV	Yoga Sphuta (Sun-Moon) | 28 Pi 48' 52.64" | Reva | 4 | Pi | Pi
+426,119	LV	Rahu Tithi Sphuta | 3 Sg 26' 45.92" | Mool | 2 | Sg | Ta
+426,119	LV	Kshetra Sphuta | 13 Sc 53' 13.39" | Anu | 4 | Sc | Sc
+426,119	LV	Beeja Sphuta | 27 Le 56' 21.68" | UPha | 1 | Le | Sg
+426,119	LV	TriSphuta | 4 Sc 43' 36.77" | Anu | 1 | Sc | Le
+426,119	LV	ChatusSphuta | 25 Li 14' 45.83" | Visa | 2 | Li | Ta
+426,119	LV	PanchaSphuta | 19 Ge 12' 40.82" | Ardr | 4 | Ge | Pi
+426,119	LV	V2 | 14 Sc 50' 50.17" | Anu | 4 | Sc | Pi
+426,119	LV	V3 | 14 Sg 50' 50.17" | PSha | 1 | Sg | Ar
+426,119	LV	V4 | 14 Pi 50' 50.17" | UBha | 4 | Pi | Cn
+426,119	LV	V5 | 14 Ar 50' 50.17" | Bhar | 1 | Ar | Le
+426,119	LV	V6 | 14 Cn 50' 50.17" | Push | 4 | Cn | Sc
+426,119	LV	V7 | 14 Le 50' 50.17" | PPha | 1 | Le | Sg
+426,119	LV	V8 | 14 Sc 50' 50.17" | Anu | 4 | Sc | Pi
+426,119	LV	V9 | 14 Sg 50' 50.17" | PSha | 1 | Sg | Ar
+426,119	LV	V10 | 14 Pi 50' 50.17" | UBha | 4 | Pi | Cn
+426,119	LV	V11 | 14 Ar 50' 50.17" | Bhar | 1 | Ar | Le
+426,119	LV	V12 | 14 Cn 50' 50.17" | Push | 4 | Cn | Sc
+426,119	LV	Kunda | 2 Ta 37' 43.50" | Krit | 2 | Ta | Cp
+426,119	LV	Yoga Sphuta | 2 Cn 08' 52.64" | Puna | 4 | Cn | Cn
+426,119	LV	Avayoga Sphuta | 8 Cp 48' 52.64" | USha | 4 | Cp | Pi
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

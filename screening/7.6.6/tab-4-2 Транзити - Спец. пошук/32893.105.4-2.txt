@@ -1,0 +1,110 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:28b0a99	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+423,117	Static	Basic Transit Results
+423,117	Static	Transit Calendar
+501,228	ComboBox#1007	Jupiter
+434,262	Edit#102	0
+509,262	Edit#103	0
+576,262	Edit#104	0
+659,260	ComboBox#1008	behind
+456,306	Button#201	Natal planet
+561,303	ComboBox#1009	Lagna
+456,330	Button#202	[x] Natal Saham
+561,327	ComboBox#1010	Punya Sahama (Fortune, good deeds)
+456,353	Button#203	The beginning of
+590,350	ComboBox#1011	Aries
+434,387	ComboBox#1012	before
+434,441	Static	Date:
+477,439	ComboBox#1003	June
+506,420	Static	Month
+582,438	Edit#100	15
+600,421	Static	Date
+647,442	Static	,
+659,438	Edit#101	2026
+677,421	Static	Year
+434,486	Static	Time:
+482,485	Edit#1004	12
+498,467	Static	Hours
+554,490	Static	:
+566,485	Edit#1005	0
+578,467	Static	Minutes
+638,490	Static	:
+650,485	Edit#1006	0
+659,467	Static	Seconds
+449,522	Static	Enter all the data and click the search button above!
+434,127	Button#1000	Back to Natal Chart
+434,174	Button#1001	Search for Transit
+434,197	Static	Use the data below
+434,152	Static	Must click this at the end
+434,233	Static	Find when
+599,233	Static	transited exactly
+479,265	Static	Deg
+554,265	Static	Min
+629,265	Static	Sec
+537,390	Static	the following date and time:
+704,304	Static	in
+719,303	ComboBox#1030	Rasi
+1175,119	LV	Special Tithi | Seed | Name | % left | Lord | Deity | Index | Index in paksha
+1175,119	LV	Janma tithi | 1 | Sukla Dwitiya | 52% | Moon | Bhaga Maalini | 2th | 2th in Brighter half
+1175,119	LV	Dhana tithi | 2 | Sukla Tritiya | 4% | Mars | Nitya Klinna | 3th | 3th in Brighter half
+1175,119	LV	Bhratri tithi | 3 | Sukla Panchami | 56% | Jupiter | Vahni Vaasini | 5th | 5th in Brighter half
+1175,119	LV	Matri tithi | 4 | Sukla Shashthi | 8% | Venus | Vajreswari | 6th | 6th in Brighter half
+1175,119	LV	Putra tithi | 5 | Sukla Ashtami | 60% | Rahu | Tvarita | 8th | 8th in Brighter half
+1175,119	LV	Satru tithi | 6 | Sukla Navami | 12% | Sun | Kula Sundari | 9th | 9th in Brighter half
+1175,119	LV	Kalatra tithi | 7 | Sukla Ekadasi | 63% | Mars | Neela Pataaka | 11th | 11th in Brighter half
+1175,119	LV	Mrityu tithi | 8 | Sukla Dwadasi | 15% | Mercury | Vijaya | 12th | 12th in Brighter half
+1175,119	LV	Bhagya tithi | 9 | Sukla Chaturdasi | 67% | Venus | Jwaalaa Maalini | 14th | 14th in Brighter half
+1175,119	LV	Karma tithi | 10 | Pournimasya | 19% | Saturn | Chitra | 15th | 15th in Brighter half
+1175,119	LV	Laabha tithi | 11 | Krishna Dwitiya | 71% | Moon | Bhaga Maalini | 17th | 2th in Darker half
+1175,119	LV	Vyaya tithi | 12 | Krishna Tritiya | 23% | Mars | Nitya Klinna | 18th | 3th in Darker half
+1175,119	LV	Janma tithi (cycle 2) | 13 | Krishna Panchami | 75% | Jupiter | Vahni Vaasini | 20th | 5th in Darker half
+1175,119	LV	Dhana tithi (cycle 2) | 14 | Krishna Shashthi | 27% | Venus | Vajreswari | 21th | 6th in Darker half
+1175,119	LV	Bhratri tithi (cycle 2) | 15 | Krishna Ashtami | 79% | Rahu | Tvarita | 23th | 8th in Darker half
+1175,119	LV	Matri tithi (cycle 2) | 16 | Krishna Navami | 31% | Sun | Kula Sundari | 24th | 9th in Darker half
+1175,119	LV	Putra tithi (cycle 2) | 17 | Krishna Ekadasi | 83% | Mars | Neela Pataaka | 26th | 11th in Darker half
+1175,119	LV	Satru tithi (cycle 2) | 18 | Krishna Dwadasi | 35% | Mercury | Vijaya | 27th | 12th in Darker half
+1175,119	LV	Kalatra tithi (cycle 2) | 19 | Krishna Chaturdasi | 87% | Venus | Jwaalaa Maalini | 29th | 14th in Darker half
+1175,119	LV	Mrityu tithi (cycle 2) | 20 | Amavasya | 39% | Rahu | Chitra | 30th | 15th in Darker half
+1175,119	LV	Bhagya tithi (cycle 2) | 21 | Sukla Dwitiya | 90% | Moon | Bhaga Maalini | 2th | 2th in Brighter half
+1175,119	LV	Karma tithi (cycle 2) | 22 | Sukla Tritiya | 42% | Mars | Nitya Klinna | 3th | 3th in Brighter half
+1175,119	LV	Laabha tithi (cycle 2) | 23 | Sukla Panchami | 94% | Jupiter | Vahni Vaasini | 5th | 5th in Brighter half
+1175,119	LV	Vyaya tithi (cycle 2) | 24 | Sukla Shashthi | 46% | Venus | Vajreswari | 6th | 6th in Brighter half
+1175,119	LV	Janma tithi (cycle 3) | 25 | Sukla Ashtami | 98% | Rahu | Tvarita | 8th | 8th in Brighter half
+1175,119	LV	Dhana tithi (cycle 3) | 26 | Sukla Navami | 50% | Sun | Kula Sundari | 9th | 9th in Brighter half
+1175,119	LV	Bhratri tithi (cycle 3) | 27 | Sukla Dasami | 2% | Moon | Nitya | 10th | 10th in Brighter half
+1175,119	LV	Matri tithi (cycle 3) | 28 | Sukla Dwadasi | 54% | Mercury | Vijaya | 12th | 12th in Brighter half
+1175,119	LV	Putra tithi (cycle 3) | 29 | Sukla Trayodasi | 6% | Jupiter | Sarva Mangala | 13th | 13th in Brighter half
+1175,119	LV	Satru tithi (cycle 3) | 30 | Pournimasya | 58% | Saturn | Chitra | 15th | 15th in Brighter half
+1175,119	LV	Kalatra tithi (cycle 3) | 3 | Krishna Pratipat | 10% | Sun | Kaameswari | 16th | 1th in Darker half
+1175,119	LV	Mrityu tithi (cycle 3) | 6 | Krishna Tritiya | 62% | Mars | Nitya Klinna | 18th | 3th in Darker half
+1175,119	LV	Bhagya tithi (cycle 3) | 4 | Krishna Chaturthi | 14% | Mercury | Bherunda | 19th | 4th in Darker half
+1175,119	LV	Karma tithi (cycle 3) | 2 | Krishna Shashthi | 66% | Venus | Vajreswari | 21th | 6th in Darker half
+1175,119	LV	Laabha tithi (cycle 3) | 1 | Krishna Sapthami | 17% | Saturn | Siva Dooti | 22th | 7th in Darker half
+1175,119	LV	Vyaya tithi (cycle 3) | 4 | Krishna Navami | 69% | Sun | Kula Sundari | 24th | 9th in Darker half
+1175,542	LV	Planet | Tara | Murthi | House | Under vedha from | Causing vedha to
+1175,542	LV	Sun | Parama Mitra (Good friend) | Taamra - copper | 12th | - | -
+1175,542	LV	Moon | Janma (Birth) | - | 1st (Good) | - | -
+1175,542	LV	Mars | Janma (Birth) | Swarna - golden | 1st | - | -
+1175,542	LV	Mercury | Janma (Birth) | Taamra - copper | 1st | - | -
+1175,542	LV	Jupiter | Naidhana (Death) | Swarna - golden | 8th | - | -
+1175,542	LV	Venus | Pratyak (Obstacles) | Swarna - golden | 11th (Good) | - | -
+1175,542	LV	Saturn | Vipat (Danger) | Rajata - silver | 1st | - | -
+1175,542	LV	Rahu | Parama Mitra (Good friend) | Swarna - golden | 8th | - | -
+1175,542	LV	Ketu | Pratyak (Obstacles) | Swarna - golden | 2nd | - | -
+1175,542	LV	 |  |  |  |  | 
+1175,542	LV	Reference: | Moon of natal D-1 |  |  |  | 
+423,117	Static	Special Search
+423,117	Static	Longitude Correlation
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

@@ -1,0 +1,72 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1d80347	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+434,127	Button#1000	Back to Natal Chart
+434,174	Button#1001	Show Transit Calculations
+480,239	ComboBox#1003	June
+585,238	Edit#100	15
+662,238	Edit#101	2026
+485,283	Edit#1004	12
+569,283	Edit#1005	0
+653,283	Edit#1006	0
+741,283	Edit#1020	5
+795,283	Edit#1021	30
+846,285	ComboBox#1079	East of GMT
+434,197	Static	Use the data below
+434,152	Static	Must click this at the end
+437,239	Static	Date:
+509,220	Static	Month
+603,221	Static	Date
+650,243	Static	,
+680,221	Static	Year
+437,286	Static	Time:
+501,267	Static	Hours
+557,288	Static	:
+581,267	Static	Minutes
+641,288	Static	:
+662,267	Static	Seconds
+795,251	Static	Time Zone:
+744,270	Static	Hour
+783,288	Static	:
+801,270	Static	Min
+426,326	LV	Planet | Tara | Murthi | House | Under vedha from | Causing vedha to
+426,326	LV	Sun | Parama Mitra (Good friend) | Taamra - copper | 12th | - | -
+426,326	LV	Moon | Janma (Birth) | - | 1st (Good) | - | -
+426,326	LV	Mars | Janma (Birth) | Swarna - golden | 1st | - | -
+426,326	LV	Mercury | Janma (Birth) | Taamra - copper | 1st | - | -
+426,326	LV	Jupiter | Naidhana (Death) | Swarna - golden | 8th | - | -
+426,326	LV	Venus | Pratyak (Obstacles) | Swarna - golden | 11th (Good) | - | -
+426,326	LV	Saturn | Vipat (Danger) | Rajata - silver | 1st | - | -
+426,326	LV	Rahu | Parama Mitra (Good friend) | Swarna - golden | 8th | - | -
+426,326	LV	Ketu | Pratyak (Obstacles) | Swarna - golden | 2nd | - | -
+426,326	LV	 |  |  |  |  | 
+426,326	LV	Reference: | Moon of natal D-1 |  |  |  | 
+914,605	LV	Malicious Division | Lord
+914,605	LV	The 64th navamsa | Sun
+914,605	LV	The 22nd Pararsara drekkana | Sun
+914,605	LV	The 22nd Parivritti traya drekkana | Venus
+914,605	LV	The 22nd Somanatha drekkana | Venus
+914,605	LV	The 22nd Uma-Shambhu drekkana | Venus
+914,605	LV	The 64th navamsa from Moon | Mercury
+914,605	LV	The 22nd Parasara drekkana from Moon | Mars
+914,605	LV	The 22nd Parivritti traya drekkana from Moon | Saturn
+914,605	LV	The 22nd Somanatha drekkana from Moon | Mercury
+914,605	LV	The 22nd Uma-Shambhu drekkana from Moon | Jupiter
+914,605	LV	The 22nd Jagannatha drekkana from Moon | Moon
+914,605	LV	The 22nd Jagannatha drekkana | Sun
+423,117	Static	Basic Transit Results
+423,117	Static	Transit Calendar
+423,117	Static	Special Search
+423,117	Static	Longitude Correlation
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

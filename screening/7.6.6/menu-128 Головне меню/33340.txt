@@ -1,0 +1,80 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:f042b	Jagannatha Hora - Untitled
+8,84	Static	Chakras
+426,119	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+426,119	LV	Lagna | 20 Le 55' 24.10" | PPha | 3 | Le | Li
+426,119	LV	Sun - DK | 0 Ge 05' 10.37" | Mrig | 3 | Ge | Li
+426,119	LV	Moon - PK | 3 Ge 43' 43.93" | Mrig | 4 | Ge | Sc
+426,119	LV	Mars - AK | 26 Ar 06' 53.66" | Bhar | 4 | Ar | Sc
+426,119	LV	Mercury - AmK | 24 Ge 34' 25.73" | Puna | 2 | Ge | Ta
+426,119	LV	Jupiter - GK | 2 Cn 41' 11.10" | Puna | 4 | Cn | Cn
+426,119	LV	Venus - MK | 8 Cn 02' 11.29" | Push | 2 | Cn | Vi
+426,119	LV	Saturn - BK | 19 Pi 07' 18.57" | Reva | 1 | Pi | Sg
+426,119	LV	Rahu | 8 Aq 01' 12.19" | Sata | 1 | Aq | Sg
+426,119	LV	Ketu | 8 Le 01' 12.19" | Magh | 3 | Le | Ge
+426,119	LV	Uranus | 8 Ta 40' 30.12" | Krit | 4 | Ta | Pi
+426,119	LV	Neptune | 10 Pi 04' 29.00" | UBha | 3 | Pi | Li
+426,119	LV	Pluto (R) | 10 Cp 57' 00.66" | Srav | 1 | Cp | Ar
+426,119	LV	Maandi | 3 Li 56' 30.46" | Chit | 4 | Li | Sc
+426,119	LV	Gulika | 23 Vi 07' 53.33" | Hast | 4 | Vi | Cn
+426,119	LV	Bhava Lagna | 16 Vi 37' 41.30" | Hast | 2 | Vi | Ta
+426,119	LV	Hora Lagna | 3 Cp 27' 13.11" | USha | 3 | Cp | Aq
+426,119	LV	Ghati Lagna | 23 Sc 55' 48.55" | Jye | 3 | Sc | Aq
+426,119	LV	Vighati Lagna | 6 Ta 18' 45.73" | Krit | 3 | Ta | Aq
+426,119	LV	Varnada Lagna | 20 Ta 55' 24.10" | Rohi | 4 | Ta | Vi
+426,119	LV	Sree Lagna | 1 Ge 36' 10.31" | Mrig | 3 | Ge | Li
+426,119	LV	Pranapada Lagna | 6 Vi 35' 46.61" | UPha | 3 | Vi | Aq
+426,119	LV	Indu Lagna | 3 Sg 43' 43.93" | Mool | 2 | Sg | Ta
+426,119	LV	Bhrigu Bindu | 5 Ar 52' 28.06" | Aswi | 2 | Ar | Ta
+426,119	LV	Dhooma | 13 Li 25' 10.37" | Swat | 3 | Li | Aq
+426,119	LV	Vyatipata | 16 Vi 34' 49.63" | Hast | 2 | Vi | Ta
+426,119	LV	Parivesha | 16 Pi 34' 49.63" | UBha | 4 | Pi | Sc
+426,119	LV	Indra Chapa | 13 Ar 25' 10.37" | Bhar | 1 | Ar | Le
+426,119	LV	Upaketu | 0 Ta 05' 10.37" | Krit | 2 | Ta | Cp
+426,119	LV	Kaala | 18 Sc 00' 04.83" | Jye | 1 | Sc | Sg
+426,119	LV	Mrityu | 7 Cn 11' 17.73" | Push | 2 | Cn | Vi
+426,119	LV	Artha Prahara | 28 Cn 55' 47.33" | Asre | 4 | Cn | Pi
+426,119	LV	Yama Ghantaka | 20 Le 31' 41.09" | PPha | 3 | Le | Li
+426,119	LV	Prana Sphuta | 7 Vi 44' 53.85" | UPha | 4 | Vi | Pi
+426,119	LV	Deha Sphuta | 22 Aq 57' 44.80" | PBha | 1 | Aq | Ar
+426,119	LV	Mrityu Sphuta | 12 Li 00' 23.70" | Swat | 2 | Li | Cp
+426,119	LV	Sookshma TriSphuta | 12 Aq 43' 02.35" | Sata | 2 | Aq | Cp
+426,119	LV	Tithi Sphuta | 3 Ar 38' 33.56" | Aswi | 2 | Ar | Ta
+426,119	LV	Yoga Sphuta (Sun-Moon) | 3 Le 48' 54.31" | Magh | 2 | Le | Ta
+426,119	LV	Rahu Tithi Sphuta | 7 Sg 56' 01.82" | Mool | 3 | Sg | Ge
+426,119	LV	Kshetra Sphuta | 2 Li 31' 48.69" | Chit | 3 | Li | Li
+426,119	LV	Beeja Sphuta | 10 Sg 48' 32.76" | Mool | 4 | Sg | Cn
+426,119	LV	TriSphuta | 17 Ar 47' 01.37" | Bhar | 2 | Ar | Vi
+426,119	LV	ChatusSphuta | 17 Ge 52' 11.74" | Ardr | 4 | Ge | Pi
+426,119	LV	PanchaSphuta | 25 Ar 53' 23.93" | Bhar | 4 | Ar | Sc
+426,119	LV	V2 | 20 Sg 55' 24.10" | PSha | 3 | Sg | Li
+426,119	LV	V3 | 20 Vi 55' 24.10" | Hast | 4 | Vi | Cp
+426,119	LV	V4 | 20 Sg 55' 24.10" | PSha | 3 | Sg | Aq
+426,119	LV	V5 | 20 Ta 55' 24.10" | Rohi | 4 | Ta | Ta
+426,119	LV	V6 | 20 Ar 55' 24.10" | Bhar | 3 | Ar | Ge
+426,119	LV	V7 | 20 Ta 55' 24.10" | Rohi | 4 | Ta | Vi
+426,119	LV	V8 | 20 Sg 55' 24.10" | PSha | 3 | Sg | Li
+426,119	LV	V9 | 20 Vi 55' 24.10" | Hast | 4 | Vi | Cp
+426,119	LV	V10 | 20 Sg 55' 24.10" | PSha | 3 | Sg | Aq
+426,119	LV	V11 | 20 Ta 55' 24.10" | Rohi | 4 | Ta | Ta
+426,119	LV	V12 | 20 Ar 55' 24.10" | Bhar | 3 | Ar | Ge
+426,119	LV	Kunda | 14 Sg 47' 32.30" | PSha | 1 | Sg | Le
+426,119	LV	Yoga Sphuta | 7 Sc 08' 54.31" | Anu | 2 | Sc | Vi
+426,119	LV	Avayoga Sphuta | 13 Ta 48' 54.31" | Rohi | 2 | Ta | Ta
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Export preferences to [файловий діалог: вміст теки не знімається]

@@ -1,0 +1,87 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:2e302ab	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+453,163	Button#1015	Swearing-in Chart Mode
+465,122	Button#1016	Back to Natal Chart
+453,146	Static	Must click this at the end
+890,141	Static	Compressed dasas can be found in the dasa view. Some links:
+896,172	Button#1014	Vimsottari dasa
+441,231	Static	Years (of 365.24219 days):
+527,229	Edit#100	1
+441,262	Static	Plus days:
+527,254	Edit#101	0
+438,185	Static	Treat the current chart as a mundane chart with the following time period of effect (edit the data and click the button)
+896,197	Button#1017	Narayana dasa
+890,367	Button#1018	Planetary Transit Mode
+885,393	Static	Find when the following planet changed a zodiacal division (rasi, nakshatra, navamsa etc) before/after the current date (edit and click the button)
+879,450	ComboBox#1003	Sun
+960,450	ComboBox#1004	Rasi
+1047,450	ComboBox#1005	Before
+441,297	Button#1019	Solar New Year (Ar)
+576,301	ComboBox#1006	Previous
+441,345	Button#1020	Solar New Month
+576,346	ComboBox#1007	Previous
+884,242	Button#1021	Conjunction/Opposition Mode
+879,267	Static	Find when the following planets conjoined/opposed before/after the current date (edit and click the button)
+990,307	ComboBox#1012	Saturn
+879,307	ComboBox#1009	Jupiter
+1026,332	ComboBox#1010	Before
+666,145	Button#1022	Lunar New Year
+801,146	ComboBox#1029	Previous
+666,169	Button#1023	Lunar New Month
+801,169	ComboBox#1011	Previous
+881,124	Button	Dasas
+669,332	Button#1024	Annual Full Moon
+804,333	ComboBox#1030	Previous
+669,356	Button#1025	Monthly Full Moon
+804,356	ComboBox#1013	Previous
+666,193	Button#1026	New Lunar Day
+801,193	ComboBox#1027	Previous
+440,445	Button#1028	Eclipse Mode
+426,478	Static	Find the
+471,471	ComboBox#1031	Previous
+552,471	ComboBox#1032	Lunar
+426,501	Static	eclipse. Make a chart at
+666,224	Button#1033	Financial New Year
+801,224	ComboBox#1034	Previous
+441,322	Button#1035	Solar New Year (Cp)
+576,323	ComboBox#1008	Previous
+876,332	ComboBox#1036	Conjunction (yuti)
+552,497	ComboBox#1037	Start
+441,413	Button#1038	Ardra Pravesha
+576,414	ComboBox#1039	Previous
+666,254	Button#1040	Custom Lunar New Year using sign
+801,270	ComboBox#1041	Previous
+801,249	ComboBox#1042	Ar
+666,297	Button#1043	Fortnight Chart
+801,299	ComboBox#1044	Previous
+657,127	Button	Lunar Charts
+434,281	Button	Solar Charts
+441,372	Button#1045	Custom Solar New Year using sign
+575,390	ComboBox#1046	Previous
+575,369	ComboBox#1047	Ar
+660,395	Button#1052	Stationary Transit Mode
+654,421	Static	Find when the following planet changed retrogression status (i.e. retrograde/direct) before/after the current date (edit and click the button)
+677,478	ComboBox#1053	Jupiter
+774,478	ComboBox#1055	Before
+911,588	LV	Planet | Longitude | Lon Speed | Latitude | Lat Speed | Distance | Dist Speed
+911,588	LV	Sun | 350.519 deg | 0.986 deg/day | 0.000 deg | -0.000 deg/day | 1.0001 AU | 0.000285 AU/day
+911,588	LV	Moon | 8.287 deg | 11.999 deg/day | 3.626 deg | -0.740 deg/day | 0.0027 AU | 0.000012 AU/day
+911,588	LV	Mars | 2.967 deg | 0.749 deg/day | -0.268 deg | 0.011 deg/day | 2.4018 AU | 0.002905 AU/day
+911,588	LV	Mercury | 9.450 deg | 0.950 deg/day | 2.648 deg | 0.131 deg/day | 0.8799 AU | -0.025786 AU/day
+911,588	LV	Jupiter | 212.625 deg | -0.066 deg/day | 1.184 deg | 0.001 deg/day | 4.6204 AU | -0.011052 AU/day
+911,588	LV	Venus | 304.795 deg | 1.077 deg/day | 0.457 deg | -0.087 deg/day | 0.8145 AU | 0.007764 AU/day
+911,588	LV	Saturn | 28.557 deg | 0.111 deg/day | -1.929 deg | 0.003 deg/day | 9.8722 AU | 0.010246 AU/day
+911,588	LV	Rahu | 233.965 deg | -0.149 deg/day | 0.000 deg | 0.000 deg/day | 0.0025 AU | -0.000014 AU/day
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

@@ -1,0 +1,64 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:2a30a99	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+437,275	Static	Year:
+488,271	Edit#100	2026
+437,306	Static	Month:
+488,302	ComboBox#1003	None
+437,335	Static	Sixty-hour Period:
+527,330	ComboBox#1004	None
+437,362	Static	Five-hour Period:
+527,358	ComboBox#1005	None
+437,390	Static	25-min period:
+527,385	ComboBox#1006	None
+437,418	Static	2-min period:
+527,413	ComboBox#1007	None
+435,179	Button#1000	Find Tajaka Chart
+435,202	Static	Use the data below
+435,125	Button#1001	Back to Natal Chart
+423,150	Static	Must click this at the end
+611,314	Button#1002	Patyayini dasa
+603,128	Static	You can go to other views and see dasas, strengths etc of this Tajaka chart. For convenience, some links are given below.
+611,340	Button#1008	Mudda dasa
+611,288	Button#1017	Narayana dasa
+611,198	Button#1010	Pancha-vargeeya Bala
+611,223	Button#1011	Dwadasa-vargeeya Bala (12)
+611,249	Button#1015	Harsha Bala
+611,377	Button#1012	Show Mixed Tajaka-Natal Chart!
+435,221	Button#1014	Find Tajaka Sunrise Chart
+435,244	Static	Use the data below
+1015,548	LV	Body | Drekkana occupied
+1015,548	LV	Sun | Sarpa (snake)
+1015,548	LV	Moon | Ayudha (weapon), Kroora (cruel)
+1015,548	LV	Mars | Ayudha (weapon), Kroora (cruel)
+1015,548	LV	Mercury | Ayudha (weapon), Kroora (cruel)
+1015,548	LV	Jupiter | Sarpa (snake), Kroora (cruel)
+1015,548	LV	Venus | Pakshi (bird), Kroora (cruel)
+1015,548	LV	Saturn | Ayudha (weapon), Misra (mixed)
+1015,548	LV	Rahu | Chatushpada (quadruped), Kroora (cruel)
+1015,548	LV	Ketu | -
+1015,548	LV	Maandi | -
+1015,548	LV	Lagna | -
+1015,548	LV	2nd house | Pakshi (bird)
+1015,548	LV	3rd house | Sarpa (snake), Kroora (cruel)
+1015,548	LV	4th house | -
+1015,548	LV	5th house | -
+1015,548	LV	6th house | Agni (fire)
+1015,548	LV	7th house | -
+1015,548	LV	8th house | Mriga (animal), Subha (auspicious)
+1015,548	LV	9th house | Mriga (animal)
+1015,548	LV	10th house | Pakshi (bird)
+1015,548	LV	11th house | Sarpa (snake)
+1015,548	LV	12th house | Ayudha (weapon)
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

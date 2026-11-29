@@ -1,0 +1,102 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:23602a7	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+435,125	Button#1001	Back to Natal Chart
+453,172	Button#1000	Find Tithi Pravesha Chart
+488,219	Edit#100	2026
+488,250	ComboBox#1003	None
+509,276	Edit#101	0
+453,328	Button#1004	Find Tithi Pravesha Chart
+446,377	ComboBox#1005	Annual chart
+566,377	ComboBox#1006	before
+476,426	ComboBox#1007	June
+552,424	Edit#102	15
+600,424	Edit#103	2026
+479,466	Edit#1008	12
+539,466	Edit#1009	0
+600,466	Edit#1010	0
+500,509	Edit#1020	5
+554,509	Edit#1021	30
+605,510	ComboBox#1079	East of GMT
+620,254	Button#1018	Tithi Ashtottari dasa
+620,325	Button#1017	Narayana dasa
+620,348	Button#1019	Mixed TP-Natal Chart
+437,223	Static	Year:
+435,254	Static	Month:
+453,195	Static	Use the data below
+423,150	Static	Must click this at the end
+620,197	Static	You can go to other views and see dasas, strengths etc of this TP chart. For convenience, some links are given below.
+431,271	Button#1002	Daily chart: Enter 1-30
+612,176	Button	Links
+498,309	Static	OR
+453,353	Static	Edit data and click
+429,176	Static	(1)
+429,332	Static	(2)
+588,429	Static	,
+483,413	Static	Month
+554,411	Static	Date
+603,410	Static	Year
+431,470	Static	Time:
+527,470	Static	:
+588,470	Static	:
+431,514	Static	Time Zone:
+503,496	Static	Hour
+542,514	Static	:
+560,496	Static	Min
+431,427	Static	Date:
+483,452	Static	Hour
+543,452	Static	Min
+605,452	Static	Sec
+627,151	ComboBox#1011	Tithi Pravesha
+630,120	Static	Select which Pravesha chart you want.
+620,302	Button#1023	Yoga Vimsottari dasa
+620,278	Button#1014	Vimsottari dasa
+1015,548	LV	Sahama name | NATAL Position | Nakshatra | Meaning of sahama
+1015,548	LV	Punya Sahama | 2 Sc 22' 25.72" | Visa | Fortune, good deeds
+1015,548	LV	Vidya Sahama | 26 Le 50' 11.78" | UPha | Learning
+1015,548	LV	Yasas Sahama | 14 Li 51' 21.42" | Swat | Fame
+1015,548	LV	Mitra Sahama | 5 Pi 02' 44.36" | UBha | Friend
+1015,548	LV	Mahatmya Sahama | 14 Ar 00' 44.75" | Bhar | Greatness
+1015,548	LV	Asha Sahama | 10 Sc 11' 45.16" | Anu | Hopes, desires
+1015,548	LV	Samartha Sahama | 8 Vi 07' 17.35" | UPha | Enterprise
+1015,548	LV	Bhratru Sahama | 18 Pi 40' 21.00" | Reva | Brother
+1015,548	LV	Gaurava Sahama | 14 Li 51' 21.42" | Swat | Respect
+1015,548	LV	Pitru Sahama | 22 Sc 38' 38.28" | Jye | Father
+1015,548	LV	Rajya Sahama | 22 Sc 38' 38.28" | Jye | Kingdom
+1015,548	LV	Matru Sahama | 18 Sg 05' 50.63" | PSha | Mother
+1015,548	LV	Putra Sahama | 8 Ar 56' 33.56" | Aswi | Children
+1015,548	LV	Jeeva Sahama | 10 Ar 32' 16.50" | Aswi | Life
+1015,548	LV	Karma Sahama | 8 Vi 07' 17.35" | UPha | Activities (profession)
+1015,548	LV	Roga Sahama | 20 Aq 55' 23.92" | PBha | Diseases
+1015,548	LV	Kali Sahama | 14 Ar 15' 47.42" | Bhar | Misfortune
+1015,548	LV	Sastra Sahama | 13 Li 31' 03.37" | Swat | Sciences
+1015,548	LV	Bandhu Sahama | 15 Li 46' 06.29" | Swat | Relatives
+1015,548	LV	Mrityu Sahama | 20 Li 55' 23.92" | Visa | Death
+1015,548	LV	Paradesa Sahama | 24 Cp 24' 55.80" | Dhan | Foreign countries
+1015,548	LV	Artha Sahama | 24 Ta 24' 55.80" | Mrig | Wealth
+1015,548	LV	Paradara Sahama | 28 Cn 52' 53.85" | Asre | Adultery
+1015,548	LV	Vanik Sahama | 13 Vi 26' 31.21" | Hast | Trade
+1015,548	LV	Karyasiddhi Sahama | 10 Cp 39' 47.92" | Srav | Fructification of projects
+1015,548	LV	Vivaha Sahama | 20 Ge 50' 34.31" | Puna | Marriage
+1015,548	LV	Santapa Sahama | 4 Ar 52' 31.31" | Aswi | Sadness
+1015,548	LV	Sraddha Sahama | 16 Cn 26' 00.73" | Push | Dedication
+1015,548	LV	Preeti Sahama | 25 Le 44' 56.40" | PPha | Love, affection
+1015,548	LV	Jadya Sahama | 13 Pi 51' 34.71" | UBha | Sluggishness
+1015,548	LV	Vyapara Sahama | 19 Le 00' 52.34" | PPha | Business
+1015,548	LV	Satru Sahama | 19 Le 00' 52.34" | PPha | Enemies
+1015,548	LV	Jalapatana Sahama | 1 Cp 02' 52.61" | USha | Crossing ocean
+1015,548	LV	Bandhana Sahama | 18 Pi 25' 18.34" | Reva | Imprisonment
+1015,548	LV	Apamrityu Sahama | 26 Li 14' 37.78" | Visa | Untimely death (bad death)
+1015,548	LV	Labha Sahama | 20 Cp 55' 23.92" | Srav | Gains
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

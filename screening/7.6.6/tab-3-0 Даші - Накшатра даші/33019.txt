@@ -1,0 +1,35 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1f201c5	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+428,127	Button#3	<
+449,127	Button#4	|
+466,127	Button#5	>
+494,127	Button#2	Quick Info
+614,127	Button#1	Options
+423,117	Static	Nakshatra dasas
+423,117	Static	Rasi dasas
+423,117	Static	Other dasas
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Dasa Seed Settings for Tajaka
+# DIALOG CONTROLS
+0,0	#32770	Dasa Seed Settings for Tajaka
+63,42	Button#1001	[x] Use dasa seed (nakshatra/lagna) from natal chart
+63,67	Static	If this is checked, Moon's nakshatra or lagna from the natal chart is used when computing dasas in Tajaka charts.
+63,107	Static	If this is unchecked, Moon's nakshatra or lagna in the Tajaka chart itself is used when computing dasas in Tajaka charts.
+63,154	Button#1002	[x] Progress dasa seed of natal chart by one nakshatra/rasi per year
+63,179	Static	This option is relevant only if the above option is checked. If the above option is unchecked, this option is ignored.
+3,237	Static	Apply these settings to
+108,254	ComboBox#1003	The current dasa
+116,319	Button#1	OK
+228,319	Button#2	Cancel

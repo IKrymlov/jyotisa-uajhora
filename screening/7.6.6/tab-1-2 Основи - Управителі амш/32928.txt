@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-45
+424,117	LV	Lagna | 22 | 2 | Shiva
+424,117	LV	Sun | 31 | 2 | Shiva
+424,117	LV	Moon | 13 | 1 | Brahma
+424,117	LV	Mars | 5 | 2 | Shiva
+424,117	LV	Mercury | 15 | 3 | Vishnu
+424,117	LV	Jupiter (R) | 4 | 1 | Brahma
+424,117	LV	Venus | 8 | 3 | Vishnu
+424,117	LV	Saturn | 43 | 1 | Brahma
+424,117	LV	Rahu | 36 | 2 | Shiva
+424,117	LV	Ketu | 36 | 2 | Shiva
+424,117	LV	Uranus | 32 | 3 | Vishnu
+424,117	LV	Neptune | 26 | 1 | Brahma
+424,117	LV	Pluto | 27 | 1 | Brahma
+424,117	LV	Bhava Lagna | 26 | 1 | Brahma
+424,117	LV	Hora Lagna | 22 | 2 | Shiva
+424,117	LV	Ghati Lagna | 9 | 3 | Vishnu
+424,117	LV	Vighati Lagna | 35 | 2 | Shiva
+424,117	LV	Pranapada Lagna | 36 | 2 | Shiva
+424,117	LV	Sree Lagna | 43 | 1 | Brahma
+424,117	LV	Indu Lagna | 13 | 3 | Vishnu
+424,117	LV	Bhrigu Bindu | 2 | 3 | Vishnu
+424,117	LV	Kunda | 20 | 2 | Shiva
+424,117	LV	Dhooma | 6 | 1 | Brahma
+424,117	LV	Vyatipata | 40 | 1 | Brahma
+424,117	LV	Parivesha | 40 | 1 | Brahma
+424,117	LV	Indra Chapa | 6 | 1 | Brahma
+424,117	LV	Upaketu | 31 | 2 | Shiva
+424,117	LV	Kaala | 8 | 2 | Shiva
+424,117	LV	Mrityu | 26 | 3 | Vishnu
+424,117	LV	Artha Prahara | 15 | 3 | Vishnu
+424,117	LV	Yama Ghantaka | 6 | 3 | Vishnu
+424,117	LV	Maandi | 35 | 3 | Vishnu
+424,117	LV	Gulika | 18 | 2 | Shiva
+424,117	LV	Prana Sphuta | 37 | 2 | Shiva
+424,117	LV	Deha Sphuta | 27 | 1 | Brahma
+424,117	LV	Mrityu Sphuta | 18 | 1 | Brahma
+424,117	LV	Sookshma TriSphuta | 37 | 2 | Shiva
+424,117	LV	Tithi Sphuta | 27 | 3 | Vishnu
+424,117	LV	Yoga Sphuta (Sun-Moon) | 44 | 1 | Brahma
+424,117	LV	Rahu Tithi Sphuta | 6 | 2 | Shiva
+424,117	LV	Kshetra Sphuta | 21 | 2 | Shiva
+424,117	LV	Beeja Sphuta | 42 | 1 | Brahma
+424,117	LV	TriSphuta | 7 | 1 | Brahma
+424,117	LV	ChatusSphuta | 38 | 2 | Shiva
+424,117	LV	PanchaSphuta | 29 | 1 | Brahma
+424,117	LV	Yoga Sphuta | 4 | 3 | Vishnu
+424,117	LV	Avayoga Sphuta | 14 | 2 | Shiva
+424,117	LV	Varnada Lagna | 22 | 2 | Shiva
+424,117	LV	V2 | 22 | 1 | Brahma
+424,117	LV	V3 | 22 | 3 | Vishnu
+424,117	LV	V4 | 22 | 2 | Shiva
+424,117	LV	V5 | 22 | 1 | Brahma
+424,117	LV	V6 | 22 | 3 | Vishnu
+424,117	LV	V7 | 22 | 2 | Shiva
+424,117	LV	V8 | 22 | 1 | Brahma
+424,117	LV	V9 | 22 | 3 | Vishnu
+424,117	LV	V10 | 22 | 2 | Shiva
+424,117	LV	V11 | 22 | 1 | Brahma
+424,117	LV	V12 | 22 | 3 | Vishnu
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

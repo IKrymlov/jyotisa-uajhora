@@ -1,0 +1,64 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:2a30a99	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+437,275	Static	Year:
+488,271	Edit#100	2026
+437,306	Static	Month:
+488,302	ComboBox#1003	None
+437,335	Static	Sixty-hour Period:
+527,330	ComboBox#1004	None
+437,362	Static	Five-hour Period:
+527,358	ComboBox#1005	None
+437,390	Static	25-min period:
+527,385	ComboBox#1006	None
+437,418	Static	2-min period:
+527,413	ComboBox#1007	None
+435,179	Button#1000	Find Tajaka Chart
+435,202	Static	Use the data below
+435,125	Button#1001	Back to Natal Chart
+423,150	Static	Must click this at the end
+611,314	Button#1002	Patyayini dasa
+603,128	Static	You can go to other views and see dasas, strengths etc of this Tajaka chart. For convenience, some links are given below.
+611,340	Button#1008	Mudda dasa
+611,288	Button#1017	Narayana dasa
+611,198	Button#1010	Pancha-vargeeya Bala
+611,223	Button#1011	Dwadasa-vargeeya Bala (12)
+611,249	Button#1015	Harsha Bala
+611,377	Button#1012	Show Mixed Tajaka-Natal Chart!
+435,221	Button#1014	Find Tajaka Sunrise Chart
+435,244	Static	Use the data below
+1015,548	LV	Body | From Mrityu Bhaga Center | Within the Trimsamsa (degree)?
+1015,548	LV	Sun | 1.9815 deg | -
+1015,548	LV	Moon | 17.2129 deg | -
+1015,548	LV	Mars | 15.5334 deg | -
+1015,548	LV	Mercury | 5.0497 deg | -
+1015,548	LV	Jupiter | 6.8754 deg | -
+1015,548	LV	Venus | 23.7051 deg | -
+1015,548	LV	Saturn | 19.0573 deg | -
+1015,548	LV	Rahu | 3.4654 deg | -
+1015,548	LV	Ketu | 6.4654 deg | -
+1015,548	LV	Maandi | 0.6853 deg | -
+1015,548	LV	Lagna | 13.1052 deg | -
+1015,548	LV	2nd house | 10.9566 deg | -
+1015,548	LV	3rd house | 8.1920 deg | -
+1015,548	LV	4th house | 3.3406 deg | -
+1015,548	LV	5th house | 5.1920 deg | -
+1015,548	LV	6th house | 9.0434 deg | -
+1015,548	LV	7th house | 5.1052 deg | -
+1015,548	LV	8th house | 13.9566 deg | -
+1015,548	LV	9th house | 5.8080 deg | -
+1015,548	LV	10th house | 7.3406 deg | -
+1015,548	LV	11th house | 7.1920 deg | -
+1015,548	LV	12th house | 10.0434 deg | -
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

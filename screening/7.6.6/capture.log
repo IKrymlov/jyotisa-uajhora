@@ -1,0 +1,1061 @@
+[     7] старт: f:\Screening\JHora_7.6.6.0\bin\jhora.exe (ini: None)
+[     8] вкладки…
+[     9] вкладок 9: ? | ? | ? | ? | ? | ? | ? | ? | ?
+[    10]   вкладок 10: ? | ? | ? | ? | ? | ? | ? | ? | ? | ?
+[    14]   вкладок 4: ? | ? | ? | ?
+[    16]   вкладок 3: ? | ? | ?
+[    18]   вкладок 3: ? | ? | ?
+[    22]   вкладок 4: ? | ? | ? | ?
+[    26]   вкладок 5: ? | ? | ? | ? | ?
+[    63] екранів: 32
+[    67] == головне меню: File (12)
+[    69]    57600                    main  File / New
+[    72]    57601                    main  File / Open...  [діалог: Open]
+[    75]    57604                    main  File / Save As...  [діалог: Save As]
+[    78]    57607                    main  File / Print...  [діалог: Печать]
+[    82]    57609                    main  File / Print Preview  [діалог: Enter the chart title]
+[    85]    57606                    main  File / Print Setup...  [діалог: Настройка печати]
+[    88]    33338                    main  File / Import preferences (.ini file)  [діалог: Import preferences from]
+[    91]    33340                    main  File / Export preferences (.ini file)  [діалог: Export preferences to]
+[    91] == головне меню: Edit (7)
+[    99]    32776                    main  Edit / Birthdata  [діалог: Enter Birthdata]
+[   102]    33200                    main  Edit / Change timezone  [діалог: Enter the time zone to be used]
+[   104]    33199                    main  Edit / User defined special point  [діалог: User defined special point]
+[   107]    33252                    main  Edit / Planetary Special Lagnas (research)  [діалог: Special Lagna Research]
+[   110]    32982                    main  Edit / Copy basic calculations  [діалог: Successfully Copied!]
+[   114]    32983                    main  Edit / Copy complete calculations  [діалог: Successfully Copied!]
+[   114] == головне меню: Modes (10)
+[   121]    32772                    main  Modes / Reset to Natal Mode
+[   122]    32774                    main  Modes / Go to Tajaka Mode Screen
+[   124]    32888                    main  Modes / Go to Tithi Pravesha Mode Screen
+[   126]    32895                    main  Modes / Go to Transit Mode Screen
+[   127]    32896                    main  Modes / Go to Progressions Mode Screen
+[   129]    33082                    main  Modes / Go to Prasna/Horary Mode Screen
+[   130]    32775                    main  Modes / Go to Mundane Mode Screen
+[   132]    33291                    main  Modes / Go to Nisheka/Aadhana Chakra
+[   135]    33070                    main  Modes / Go to the next lifecycle  [діалог: Sorry, cannot do now]
+[   138]    33069                    main  Modes / Go to the previous lifecycle  [діалог: Sorry, cannot do now]
+[   138] == головне меню: View (13)
+[   144]    33104                    main  View / Navigate Backward
+[   146]    33105                    main  View / Navigate Forward
+[   148]    32889                    main  View / Key Information
+[   149]    32947                    main  View / Two Vargas Together
+[   151]    32957                    main  View / Sarvatobhadra Chakra
+[   152]    33090                    main  View / Kalachakra
+[   154]    33021                    main  View / Kota Chakra
+[   155]    33026                    main  View / Yogas
+[   161]    33379                    main  View / Aspect Table with Relationships  [діалог: Aspect Table with Relationships]
+[   164]    33320                    main  View / Horoscope Matching Score  [діалог: Horoscope Matching for Marriage]
+[   166]    59392                    main  View / Toolbar
+[   168]    59393                    main  View / Status Bar
+[   168] == головне меню: Preferences (32)
+[   175]    33374                    main  Preferences / Related to Calculations / Siddhanta (Planetary  [діалог: Siddhanta (Planetary Model)]
+[   178]    32993                    main  Preferences / Related to Calculations / Ayanamsa  [діалог: Select Ayanamsa]
+[   181]    32937                    main  Preferences / Related to Calculations / Planet Calculation O  [діалог: Planet Calculation Options]
+[   184]    32936                    main  Preferences / Related to Calculations / Upagraha Calculation  [діалог: Upagraha Calculation Options]
+[   187]    32935                    main  Preferences / Related to Calculations / Divisional Chart Cal  [діалог: Divisional Chart Calculation Options]
+[   190]    33391                    main  Preferences / Related to Calculations / Nodal Exaltation  De  [діалог: Exaltation & Debilitation of Nodes]
+[   193]    33162                    main  Preferences / Related to Calculations / Chara karaka scheme   [діалог: Chara Karaka Definition]
+[   196]    33074                    main  Preferences / Related to Calculations / Sunrise, sunset  spe  [діалог: Sunrise definition selection]
+[   199]    33078                    main  Preferences / Related to Calculations / Hora, Kaala  Weekday  [діалог: Hora, Kaala & Weekday Start Options]
+[   202]    33157                    main  Preferences / Related to Calculations / Ashtakavarga Calcula  [діалог: Ashtakavarga Calculation Preferences]
+[   204]    33166                    main  Preferences / Related to Calculations / Vaiseshikamsa Calcul  [діалог: Vaiseshikamsa Calculation Preferences]
+[   207]    33124                    main  Preferences / Related to Calculations / Tajaka Calculation O  [діалог: Tajaka Calculation Options]
+[   210]    33282                    main  Preferences / Related to Calculations / Tithi Pravesha Calcu  [діалог: Tithi Pravesha Calculation]
+[   213]    33079                    main  Preferences / Related to Calculations / Mrityu Bhaga Options  [діалог: Mrityu Bhaga Preferences]
+[   216]    33392                    main  Preferences / Related to Calculations / Pushkara Bhaga Defin  [діалог: Pushkara Bhaga Definition]
+[   219]    33245                    main  Preferences / Related to Calculations / Arudha Pada Calculat  [діалог: Arudha Pada Calculation]
+[   222]    33073                    main  Preferences / Related to Calculations / Life cycle length fo  [діалог: Lifecycle length for casting a new chart]
+[   224]    32938                    main  Preferences / Related to Calculations / Restore Default Calc
+[   226]    33328                    main  Preferences / Related to Calculations / Set Calculation Opti
+[   229]    32887                    main  Preferences / Related to Display / Chart Style and Language  [діалог: Language & Chart Style]
+[   232]    33114                    main  Preferences / Related to Display / Use of 2 chart styles  [діалог: Multiple Chart Style Support]
+[   233]    33121                    main  Preferences / Related to Display / Font size adjustment / Us
+[   235]    33122                    main  Preferences / Related to Display / Font size adjustment / Us
+[   238]    33118                    main  Preferences / Related to Display / Font size adjustment / Ad  [діалог: Size of the fonts used]
+[   241]    33049                    main  Preferences / Related to Display / Colors to be used  [діалог: Choose colors]
+[   244]    32994                    main  Preferences / Related to Display / Pages to include in print  [діалог: Printing Page Selection]
+[   247]    33075                    main  Preferences / Related to Display / Astrologer's name and add  [діалог: Enter your name and address]
+[   249]    33289                    main  Preferences / Related to Display / Save current window sizes
+[   258]    32934                    main  Preferences / Set Current Location as Default  [діалог: Default location was set]
+[   260]    32900                    main  Preferences / Save Preferences
+[   260] == головне меню: Websites (16)
+[   265] == головне меню: MoreMenus (1)
+[   272]    32828                    main  MoreMenus  [діалог: How to get more menus!]
+[   272] == головне меню: Help (4)
+[   280]    57664                    main  Help / About Jagannatha Hora  [діалог: About Jagannatha Hora]
+[   300] == ? / ?: вид 0 AfxFrameOrView42s vt=547800, меню 138 (84 команд)
+[   306]    32914                    ctx   Show chart from this house
+[   310]    33076                    ctx   When will lagna change sign in D-7  [діалог: When will Lagna change in this D-7 chart?]
+[   313]    33187                    ctx   Change birthtime to move lagna to / The previous sign
+[   315]    33186                    ctx   Change birthtime to move lagna to / The next sign
+[   318]    33188                    ctx   Change birthtime to move lagna to / Undo the latest change
+[   321]    33189                    ctx   Change birthtime to move lagna to / Undo all changes
+[   324]    32827                    ctx   Show ashtakavarga of this chart
+[   327]    32777                    ctx   Rasi chakra
+[   328]    +1 нових пунктів у меню
+[   329]    32787                    ctx   Saptamsa (D-7)
+[   332]    33009                    ctx   Bhava/chalit chakra (based on D-1)
+[   333]    +24 нових пунктів у меню
+[   335]    33330                    ctx   Bhava chakra or Chalit chakra / Based on rasi (D-1)
+[   338]    33332                    ctx   Bhava chakra or Chalit chakra / Based on navamsa (D-9)
+[   341]    33333                    ctx   Bhava chakra or Chalit chakra / Based on hora (D-2)
+[   343]    33334                    ctx   Bhava chakra or Chalit chakra / Based on drekkana (D-3)
+[   346]    33335                    ctx   Bhava chakra or Chalit chakra / Based on chaturthamsa (D-4)
+[   349]    33336                    ctx   Bhava chakra or Chalit chakra / Based on panchamsa (D-5)
+[   352]    33337                    ctx   Bhava chakra or Chalit chakra / Based on shashthamsa (D-6)
+[   355]    33339                    ctx   Bhava chakra or Chalit chakra / Based on saptamsa (D-7)
+[   358]    33341                    ctx   Bhava chakra or Chalit chakra / Based on ashtamsa (D-8)
+[   360]    33344                    ctx   Bhava chakra or Chalit chakra / Based on dasamsa (D-10)
+[   363]    33346                    ctx   Bhava chakra or Chalit chakra / Based on rudramsa (D-11)
+[   366]    33348                    ctx   Bhava chakra or Chalit chakra / Based on dwadasamsa (D-12)
+[   369]    33350                    ctx   Bhava chakra or Chalit chakra / Based on shodasamsa (D-16)
+[   372]    33352                    ctx   Bhava chakra or Chalit chakra / Based on vimsamsa (D-20)
+[   375]    33354                    ctx   Bhava chakra or Chalit chakra / Based on siddhamsa (D-24)
+[   378]    33355                    ctx   Bhava chakra or Chalit chakra / Based on nakshatramsa (D-27)
+[   380]    33356                    ctx   Bhava chakra or Chalit chakra / Based on trimsamsa (D-30)
+[   383]    33357                    ctx   Bhava chakra or Chalit chakra / Based on khavedamsa (D-40)
+[   386]    33358                    ctx   Bhava chakra or Chalit chakra / Based on akshavedamsa (D-45)
+[   389]    33359                    ctx   Bhava chakra or Chalit chakra / Based on shashtyamsa (D-60)
+[   392]    33360                    ctx   Bhava chakra or Chalit chakra / Based on nava-navamsa (D-81)
+[   394]    33361                    ctx   Bhava chakra or Chalit chakra / Based on ashtottaramsa (D-10
+[   397]    33362                    ctx   Bhava chakra or Chalit chakra / Based on dwadasa-dwadasamsa 
+[   401]    33353                    ctx   Bhava chakra or Chalit chakra / Choose reference used for bh  [діалог: Choose the Reference for Bhava/Chalit Chakra]
+[   403]    32778                    ctx   Navamsa (D-9)
+[   404]    +4 нових пунктів у меню
+[   406]    33237                    ctx   Choose navamsa (D-9) / Parasara's navamsa
+[   409]    33319                    ctx   Choose navamsa (D-9) / Parasara navamsa with even sign rever
+[   412]    33238                    ctx   Choose navamsa (D-9) / Kalachakra navamsa
+[   415]    33285                    ctx   Choose navamsa (D-9) / Rangacharya's Krishna mishra navamsa 
+[   417]    32782                    ctx   Hora (D-2)
+[   418]    +12 нових пунктів у меню
+[   420]    33258                    ctx   Choose hora (D-2) / Parasara hora with parivritti  even sign
+[   423]    33152                    ctx   Choose hora (D-2) / Traditional Parasara hora (only Cn  Le)
+[   426]    33151                    ctx   Choose hora (D-2) / Jagannatha hora (1st/7th, day/night)
+[   429]    33156                    ctx   Choose hora (D-2) / Parivritti-dwaya (bicyclical) hora
+[   431]    33153                    ctx   Choose hora (D-2) / Samasaptaka hora (rasi and 7th)
+[   434]    33154                    ctx   Choose hora (D-2) / Mandooka hora (rasi and 3rd)
+[   437]    33155                    ctx   Choose hora (D-2) / Kashinatha hora (ownership, day/night)
+[   440]    33257                    ctx   Choose hora (D-2) / Labha Mandooka hora (rasi and 11th)
+[   443]    33256                    ctx   Choose hora (D-2) / Raman hora (1st/11th, day/night)
+[   446]    33261                    ctx   Choose hora (D-2) / Raman hora (SJC modified)
+[   449]    33259                    ctx   Choose hora (D-2) / Niranjan hora (3rd/8th, 2nd/7th, day/nig
+[   451]    33260                    ctx   Choose hora (D-2) / Niranjan hora (SJC modified)
+[   454]    32783                    ctx   Drekkana (D-3)
+[   455]    +5 нових пунктів у меню
+[   457]    33395                    ctx   Choose drekkana (D-3) / Parasara drekkana with parivritti  e
+[   460]    33147                    ctx   Choose drekkana (D-3) / Traditional Parasara drekkana
+[   462]    33144                    ctx   Choose drekkana (D-3) / Parivritti-traya drekkana
+[   465]    33145                    ctx   Choose drekkana (D-3) / Somanatha drekkana
+[   468]    33146                    ctx   Choose drekkana (D-3) / Jagannatha drekkana
+[   471]    32784                    ctx   Chaturthamsa (D-4)
+[   471]    +2 нових пунктів у меню
+[   474]    33180                    ctx   Choose chaturthamsa (D-4) / Traditional Parasara chaturthams
+[   476]    33176                    ctx   Choose chaturthamsa (D-4) / Parivritti chaturthamsa (cyclica
+[   479]    32785                    ctx   Panchamsa (D-5)
+[   480]    +2 нових пунктів у меню
+[   482]    33181                    ctx   Choose panchamsa (D-5) / Standard panchamsa
+[   485]    33177                    ctx   Choose panchamsa (D-5) / Parivritti panchamsa (cyclical, H-5
+[   487]    32786                    ctx   Shashthamsa (D-6)
+[   492]    32788                    ctx   Ashtamsa (D-8)
+[   493]    +2 нових пунктів у меню
+[   495]    33182                    ctx   Choose ashtamsa (D-8) / Continuous/regular ashtamsa
+[   498]    33178                    ctx   Choose ashtamsa (D-8) / Dr. Raman's ashtamsa (tattva based)
+[   500]    32789                    ctx   Dasamsa (D-10)
+[   501]    +5 нових пунктів у меню
+[   503]    33263                    ctx   Choose dasamsa (D-10) / Traditional Parasara dasamsa (Even: 
+[   506]    33398                    ctx   Choose dasamsa (D-10) / Pararsara dasamsa with even sign rev
+[   509]    33399                    ctx   Choose dasamsa (D-10) / Pararsara dasamsa with even sign rev
+[   511]    33400                    ctx   Choose dasamsa (D-10) / Pararsara dasamsa with even sign rev
+[   514]    33264                    ctx   Choose dasamsa (D-10) / Parivritti dasamsa (Ojha)
+[   517]    32790                    ctx   Rudramsa (D-11)
+[   517]    +2 нових пунктів у меню
+[   519]    33183                    ctx   Choose D-11 / Rudramsa (regular, Pt. Rath)
+[   522]    33179                    ctx   Choose D-11 / Ekadasamsa (anti-zodiacal, Dr. Raman)
+[   525]    32791                    ctx   Dwadasamsa (D-12)
+[   526]    +2 нових пунктів у меню
+[   527]    33411                    ctx   Choose dwadasamsa (D-12) / Traditional Parasara dwadasamsa
+[   530]    33412                    ctx   Choose dwadasamsa (D-12) / Parasara dwadasamsa with even sig
+[   533]    32792                    ctx   Shodasamsa (D-16)
+[   534]    +2 нових пунктів у меню
+[   535]    33407                    ctx   Choose shodasamsa (D-16) / Traditional Parasara shodasamsa
+[   538]    33408                    ctx   Choose shodasamsa (D-16) / Parasara shodasamsa with even sig
+[   540]    32793                    ctx   Vimsamsa (D-20)
+[   541]    +2 нових пунктів у меню
+[   543]    33413                    ctx   Choose vimsamsa (D-20) / Traditional Parasara vimsamsa
+[   546]    33414                    ctx   Choose vimsamsa (D-20) / Parasara vimsamsa with even sign re
+[   548]    32794                    ctx   Siddhamsa (D-24)
+[   549]    +3 нових пунктів у меню
+[   551]    33396                    ctx   Choose siddhamsa (D-24) / Parasara siddhamsa with even sign 
+[   553]    33397                    ctx   Choose siddhamsa (D-24) / Traditional Parasara siddhamsa (Od
+[   556]    33409                    ctx   Choose siddhamsa (D-24) / Parasara siddhamsa with even sign 
+[   559]    32795                    ctx   Nakshatramsa (D-27)
+[   560]    +2 нових пунктів у меню
+[   561]    33415                    ctx   Choose nakshatramsa (D-27) / Traditional Parasara nakshatram
+[   564]    33416                    ctx   Choose nakshatramsa (D-27) / Parasara nakshatramsa with even
+[   566]    32796                    ctx   Trimsamsa (D-30)
+[   567]    +3 нових пунктів у меню
+[   569]    33150                    ctx   Choose trimsamsa (D-30) / Parasara trimsamsa
+[   572]    33149                    ctx   Choose trimsamsa (D-30) / Parivritti (cyclical) trimsamsa
+[   575]    33148                    ctx   Choose trimsamsa (D-30) / Shashtyamsa like trimsamsa
+[   578]    32797                    ctx   Higher divisions / Khavedamsa (D-40)
+[   580]    32798                    ctx   Higher divisions / Akshavedamsa (D-45)
+[   583]    32799                    ctx   Higher divisions / Shashtyamsa (D-60)
+[   584]    +4 нових пунктів у меню
+[   585]    33405                    ctx   Higher divisions / Choose shashtyamsa (D-60) / Traditional P
+[   588]    33417                    ctx   Higher divisions / Choose shashtyamsa (D-60) / Parasara shas
+[   591]    33406                    ctx   Higher divisions / Choose shashtyamsa (D-60) / Parasara shas
+[   593]    33410                    ctx   Higher divisions / Choose shashtyamsa (D-60) / Parasara shas
+[   596]    33239                    ctx   Higher divisions / Navanavamsa (D-81)
+[   597]    +2 нових пунктів у меню
+[   599]    33240                    ctx   Higher divisions / Choose nava-navmsa (D-81) / Parasara's na
+[   602]    33241                    ctx   Higher divisions / Choose nava-navmsa (D-81) / Kalachakra na
+[   604]    32800                    ctx   Higher divisions / Ashtottaramsa (D-108)
+[   607]    33063                    ctx   Higher divisions / Dwadasamsa-Dwadasamsa (D-144)
+[   609]    33375                    ctx   Custom divisional chart for research (cyclical or non-cyclic
+[   612]    33368                    ctx   Sub-divisional chart for research (D-mxn, i.e. D-n of D-m)
+[   614]    33160                    ctx   When will this planet change sign in this chart?
+[   618]    33113                    ctx   Planets in marana karaka sthana  [діалог: Planets in Marana Karaka Sthana]
+[   621]    32944                    ctx   Relationships / Permanent relationships of this planet
+[   623]    32945                    ctx   Relationships / Temporary relationships of this planet
+[   626]    32946                    ctx   Relationships / Compound relationships of this planet
+[   629]    33109                    ctx   Relationships / Pachakadi relationships of this planet
+[   632]    33110                    ctx   Relationships / Pachakadi relationships of this rasi  [діалог: Gemini: Pachakadi Relationships]
+[   635]    32811                    ctx   Highlight rasi(s) / having argala on this rasi
+[   638]    32812                    ctx   Highlight rasi(s) / having virodhargala on this rasi
+[   640]    32808                    ctx   Highlight rasi(s) / aspected by this planet (graha drishti)
+[   643]    32819                    ctx   Highlight rasi(s) / aspected by this planet (rasi drishti)
+[   645]    32809                    ctx   Highlight rasi(s) / aspected by this rasi (rasi drishti)
+[   648]    32810                    ctx   Highlight rasi(s) / owned by this planet
+[   651]    32815                    ctx   Highlight rasi(s) / which is moolatrikona of this planet
+[   653]    32816                    ctx   Highlight rasi(s) / where this planet is exalted
+[   656]    32817                    ctx   Highlight rasi(s) / where this planet is debilitated
+[   658]    33387                    ctx   Aspect table with relationships
+[   661]    32985                    ctx   Copy chart / as text to clipboard (current chart style)
+[   664]    32992                    ctx   Copy chart / as text to clipboard (south-north-east styles)
+[   668]    32986                    ctx   Copy chart / as bitmap (as it is on the screen now)  [діалог: Save bitmap as]
+[   673]    32987                    ctx   Copy chart / as bitmap (south-north styles)  [діалог: Enter the chart title | Save bitmap as]
+[   678]    33284                    ctx   Copy chart / as bitmap (Rasi-Navamsa)  [діалог: Enter the chart title | Save bitmap as]
+[   682]    33041                    ctx   Copy chart / as a 300 dpi bitmap (as it is on the screen now  [діалог: Save bitmap as]
+[   687]    33042                    ctx   Copy chart / as a 300 dpi bitmap for books (south-north styl  [діалог: Enter the chart title | Save bitmap as]
+[   692]    33283                    ctx   Copy chart / as a 300 dpi bitmap for books (Rasi-Navamsa)  [діалог: Enter the chart title | Save bitmap as]
+[   694]    32803                    ctx   Choose a view (which bodies to show) / Standard view
+[   697]    33211                    ctx   Choose a view (which bodies to show) / Standard view with gr
+[   700]    32805                    ctx   Choose a view (which bodies to show) / Upagraha view
+[   702]    32806                    ctx   Choose a view (which bodies to show) / Graha arudha view
+[   705]    33081                    ctx   Choose a view (which bodies to show) / Dual graha arudha vie
+[   707]    33107                    ctx   Choose a view (which bodies to show) / Chandra arudha view (
+[   710]    33108                    ctx   Choose a view (which bodies to show) / Surya arudha view (fr
+[   713]    32807                    ctx   Choose a view (which bodies to show) / Varnada view
+[   715]    32894                    ctx   Choose a view (which bodies to show) / Chara Karaka view
+[   718]    33052                    ctx   Choose a view (which bodies to show) / Special lagna view
+[   720]    33053                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   723]    33054                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   726]    33055                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   728]    33056                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   731]    33057                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   733]    33058                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   736]    33059                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   739]    33268                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   741]    33270                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   744]    33060                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   746]    33061                    ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   749]    32801                    ctx   Chart display mode / Automatic (Natal, Tajaka etc)
+[   752]    32802                    ctx   Chart display mode / Natal chart only
+[   776] == ? / ?: вид 0 AfxFrameOrView42s vt=54aad8, меню 153 (66 команд)
+[   782]    32914.153                ctx   Show chart from this house
+[   787]    33076.153                ctx   When will lagna change sign in Rasi  [діалог: When will Lagna change in this Rasi chart?]
+[   790]    32827.153                ctx   Show ashtakavarga of this chart
+[   793]    32777.153                ctx   Rasi chakra
+[   796]    33009.153                ctx   Bhava chakra or Chalit chakra
+[   799]    32778.153                ctx   Navamsa chakra
+[   802]    32782.153                ctx   Hora (D-2)
+[   805]    32783.153                ctx   Drekkana (D-3)
+[   807]    32784.153                ctx   Chaturthamsa (D-4)
+[   810]    32785.153                ctx   Panchamsa (D-5)
+[   813]    32786.153                ctx   Shashthamsa (D-6)
+[   816]    32787.153                ctx   Saptamsa (D-7)
+[   819]    32788.153                ctx   Ashtamsa (D-8)
+[   822]    32789.153                ctx   Dasamsa (D-10)
+[   825]    32790.153                ctx   Rudramsa (D-11)
+[   828]    32791.153                ctx   Dwadasamsa (D-12)
+[   831]    32792.153                ctx   Shodasamsa (D-16)
+[   834]    32793.153                ctx   Vimsamsa (D-20)
+[   837]    32794.153                ctx   Siddhamsa (D-24)
+[   840]    32795.153                ctx   Nakshatramsa (D-27)
+[   843]    32796.153                ctx   Trimsamsa (D-30)
+[   846]    32797.153                ctx   Higher divisions / Khavedamsa (D-40)
+[   849]    32798.153                ctx   Higher divisions / Akshavedamsa (D-45)
+[   852]    32799.153                ctx   Higher divisions / Shashtyamsa (D-60)
+[   855]    33239.153                ctx   Higher divisions / Navanavamsa (D-81)
+[   858]    32800.153                ctx   Higher divisions / Ashtottaramsa (D-108)
+[   861]    33063.153                ctx   Higher divisions / Dwadasamsa-Dwadasamsa (D-144)
+[   865]    33113.153                ctx   Planets in marana karaka sthana  [діалог: Planets in Marana Karaka Sthana]
+[   868]    32944.153                ctx   Relationships / Permanent relationships of this planet
+[   871]    32945.153                ctx   Relationships / Temporary relationships of this planet
+[   874]    32946.153                ctx   Relationships / Compound relationships of this planet
+[   877]    32811.153                ctx   Highlight rasi(s) / having argala on this rasi
+[   880]    32812.153                ctx   Highlight rasi(s) / having virodhargala on this rasi
+[   883]    32808.153                ctx   Highlight rasi(s) / aspected by this planet (graha drishti)
+[   886]    32819.153                ctx   Highlight rasi(s) / aspected by this planet (rasi drishti)
+[   889]    32809.153                ctx   Highlight rasi(s) / aspected by this rasi (rasi drishti)
+[   892]    32810.153                ctx   Highlight rasi(s) / owned by this planet
+[   895]    32815.153                ctx   Highlight rasi(s) / which is moolatrikona of this planet
+[   898]    32816.153                ctx   Highlight rasi(s) / where this planet is exalted
+[   901]    32817.153                ctx   Highlight rasi(s) / where this planet is debilitated
+[   904]    32985.153                ctx   Copy chart / as text to clipboard (current chart style)
+[   907]    32992.153                ctx   Copy chart / as text to clipboard (south-north-east styles)
+[   911]    32986.153                ctx   Copy chart / as bitmap (as it is on the screen now)  [діалог: Save bitmap as]
+[   917]    32987.153                ctx   Copy chart / as bitmap (south-north styles)  [діалог: Enter the chart title | Save bitmap as]
+[   921]    33041.153                ctx   Copy chart / as a 300 dpi bitmap (as it is on the screen now  [діалог: Save bitmap as]
+[   926]    33042.153                ctx   Copy chart / as a 300 dpi bitmap for books (south-north styl  [діалог: Enter the chart title | Save bitmap as]
+[   929]    32803.153                ctx   Choose a view (which bodies to show) / Standard view
+[   932]    32805.153                ctx   Choose a view (which bodies to show) / Upagraha view
+[   935]    32806.153                ctx   Choose a view (which bodies to show) / Graha arudha view
+[   938]    33081.153                ctx   Choose a view (which bodies to show) / Dual graha arudha vie
+[   941]    33107.153                ctx   Choose a view (which bodies to show) / Chandra arudha view (
+[   944]    33108.153                ctx   Choose a view (which bodies to show) / Surya arudha view (fr
+[   947]    32807.153                ctx   Choose a view (which bodies to show) / Varnada view
+[   950]    32894.153                ctx   Choose a view (which bodies to show) / Chara Karaka view
+[   953]    33052.153                ctx   Choose a view (which bodies to show) / Special lagna view
+[   956]    33053.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   959]    33054.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   962]    33055.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   965]    33056.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   968]    33057.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   971]    33058.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   974]    33059.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   977]    33060.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   980]    33061.153                ctx   Choose a view (which bodies to show) / Optional bodies in st
+[   983]    32801.153                ctx   Chart display mode / Automatic (Natal, Tajaka etc)
+[   986]    32802.153                ctx   Chart display mode / Natal chart only
+[   986] == ? / ?: вид 1 AfxFrameOrView42s vt=0, меню 106 (18 команд)
+[   994]    32840                    ctx   Show AV of this divisional chart  [діалог: Select a divisional chart]
+[   998]    33117                    ctx   Use natal chart or derived chart (Tajaka/TP)?  [діалог: Natal Chart or Derived Chart?]
+[  1001]    32839                    ctx   Highlight the rasi containing planet
+[  1005]    32841                    ctx   Highlight rasis occupied in this divisional chart  [діалог: Select a divisional chart]
+[  1010]    32973                    ctx   Recompute taking another sign as lagna  [діалог: Select the reference]
+[  1013]    33097                    ctx   Go back to the actual lagna
+[  1016]    32829                    ctx   Show BAVs and SAV
+[  1019]    32830                    ctx   Show SoAV - sodhita (reduced) ashtakavargas
+[  1022]    32831                    ctx   Show PAV of Sun
+[  1025]    32832                    ctx   Show PAV of Moon
+[  1027]    32833                    ctx   Show PAV of Mars
+[  1030]    32834                    ctx   Show PAV of Mercury
+[  1033]    32835                    ctx   Show PAV of Jupiter
+[  1036]    32836                    ctx   Show PAV of Venus
+[  1039]    32837                    ctx   Show PAV of Saturn
+[  1042]    32838                    ctx   Show PAV of Lagna
+[  1045]    32842                    ctx   Show sodhya pindas
+[  1048]    32843                    ctx   Show nakshatras  rasis from sodhya pindas
+[  1062] == ? / ?: вид 0 AfxFrameOrView42s vt=549e98, меню 152 (9 команд)
+[  1068]    33091                    ctx   Show Planets
+[  1071]    33094                    ctx   Show Yogini and Mrityu
+[  1074]    33092                    ctx   Show Trisphuta etc
+[  1077]    33095                    ctx   Show Upagrahas
+[  1080]    33096                    ctx   Show Special Lagnas
+[  1083]    33093                    ctx   Show Sahamas
+[  1087]    33255                    ctx   Base planet and division  [діалог: Select a planet as base]
+[  1091]    33254                    ctx   Divisional chart to be used for planets  [діалог: Select a divisional chart]
+[  1095]    33126                    ctx   Fully customize base nakshatra  [діалог: Choose the base nakshatra]
+[  1123] == ? / ?: вид 0 AfxFrameOrView42s vt=54be10, меню 109 (17 команд)
+[  1130]    33253                    ctx   Highlight vedhas, aspects and lattas on this star (if any)
+[  1133]    32961                    ctx   Highlight aspects (vedhas) FROM this star
+[  1136]    32963                    ctx   Highlight aspects (vedhas) ON this box
+[  1139]    33249                    ctx   Highlight fixed graha drishti on this star (if any)
+[  1142]    33250                    ctx   Highlight lattas on this star (if any)
+[  1146]    32964                    ctx   Set a special nakshatra (natal) as a special point  [діалог: Select a special nakshatra]
+[  1150]    32965                    ctx   Set a natal tara as a special point (nava-tara scheme)  [діалог: Select a tara under nava-tara scheme]
+[  1154]    32966                    ctx   Set a special tithi (natal) as a special point  [діалог: Select a special tithi]
+[  1159]    32967                    ctx   Set a house in natal chart as a special point  [діалог: Select a house]
+[  1163]    33243                    ctx   Set the natal nakshatra of a planet as a special point  [діалог: Select a planet]
+[  1166]    32960                    ctx   Set this box as a special point
+[  1169]    33023                    ctx   Set a special nakshatra from here as a special point
+[  1172]    33022                    ctx   Set a tara from here as a special point
+[  1175]    32962                    ctx   Reset this special point box
+[  1177]    32959                    ctx   Reset all special points
+[  1182]    33244                    ctx   Divisional chart used for transit positions  [діалог: Select a divisional chart]
+[  1186]    32968                    ctx   View transits on this date  [діалог: Change Date and Time]
+[  1200] == ? / ?: вид 0 AfxFrameOrView42s vt=54a050, меню 147 (2 команд)
+[  1207]    33020                    ctx   View transits on this date  [діалог: Change Date and Time]
+[  1211]    33127                    ctx   Change the base nakshatra  [діалог: Choose the base nakshatra]
+[  1225] == ? / ?: вид 0 AfxFrameOrView42s vt=54c5d0, меню 152 (9 команд)
+[  1232]    33091.152                ctx   Show Planets
+[  1234]    33094.152                ctx   Show Yogini and Mrityu
+[  1237]    33092.152                ctx   Show Trisphuta etc
+[  1240]    33095.152                ctx   Show Upagrahas
+[  1243]    33096.152                ctx   Show Special Lagnas
+[  1246]    33093.152                ctx   Show Sahamas
+[  1250]    33255.152                ctx   Base planet and division  [діалог: Select a planet as base]
+[  1254]    33254.152                ctx   Divisional chart to be used for planets  [діалог: Select a divisional chart]
+[  1259]    33126.152                ctx   Fully customize base nakshatra  [діалог: Choose the base nakshatra]
+[  1272] == ? / ?: вид 0 AfxFrameOrView42s vt=547af8, меню 152 (9 команд)
+[  1279]    33091.152.0-6            ctx   Show Planets
+[  1282]    33094.152.0-6            ctx   Show Yogini and Mrityu
+[  1284]    33092.152.0-6            ctx   Show Trisphuta etc
+[  1287]    33095.152.0-6            ctx   Show Upagrahas
+[  1290]    33096.152.0-6            ctx   Show Special Lagnas
+[  1293]    33093.152.0-6            ctx   Show Sahamas
+[  1297]    33255.152.0-6            ctx   Base planet and division  [діалог: Select a planet as base]
+[  1302]    33254.152.0-6            ctx   Divisional chart to be used for planets  [діалог: Select a divisional chart]
+[  1306]    33126.152.0-6            ctx   Fully customize base nakshatra  [діалог: Choose the base nakshatra]
+[  1319] == ? / ?: вид 0 AfxFrameOrView42s vt=54cdd0, меню 152 (9 команд)
+[  1326]    33091.152.0-7            ctx   Show Planets
+[  1329]    33094.152.0-7            ctx   Show Yogini and Mrityu
+[  1332]    33092.152.0-7            ctx   Show Trisphuta etc
+[  1335]    33095.152.0-7            ctx   Show Upagrahas
+[  1338]    33096.152.0-7            ctx   Show Special Lagnas
+[  1340]    33093.152.0-7            ctx   Show Sahamas
+[  1343]    33255.152.0-7            ctx   Base planet and division
+[  1348]    33254.152.0-7            ctx   Divisional chart to be used for planets  [діалог: Select a divisional chart]
+[  1350]    33126.152.0-7            ctx   Fully customize base nakshatra
+[  1364] == ? / ?: вид 0 AfxFrameOrView42s vt=54c370, меню 152 (9 команд)
+[  1371]    33091.152.0-8            ctx   Show Planets
+[  1374]    33094.152.0-8            ctx   Show Yogini and Mrityu
+[  1376]    33092.152.0-8            ctx   Show Trisphuta etc
+[  1379]    33095.152.0-8            ctx   Show Upagrahas
+[  1382]    33096.152.0-8            ctx   Show Special Lagnas
+[  1385]    33093.152.0-8            ctx   Show Sahamas
+[  1389]    33255.152.0-8            ctx   Base planet and division  [діалог: Select a planet as base]
+[  1393]    33254.152.0-8            ctx   Divisional chart to be used for planets  [діалог: Select a divisional chart]
+[  1398]    33126.152.0-8            ctx   Fully customize base nakshatra  [діалог: Choose the base nakshatra]
+[  1411] == ? / ?: вид 0 AfxFrameOrView42s vt=54e7b0, меню 152 (9 команд)
+[  1418]    33091.152.0-9            ctx   Show Planets
+[  1421]    33094.152.0-9            ctx   Show Yogini and Mrityu
+[  1424]    33092.152.0-9            ctx   Show Trisphuta etc
+[  1426]    33095.152.0-9            ctx   Show Upagrahas
+[  1429]    33096.152.0-9            ctx   Show Special Lagnas
+[  1432]    33093.152.0-9            ctx   Show Sahamas
+[  1436]    33255.152.0-9            ctx   Base planet and division  [діалог: Select a planet as base]
+[  1441]    33254.152.0-9            ctx   Divisional chart to be used for planets  [діалог: Select a divisional chart]
+[  1444]    33126.152.0-9            ctx   Fully customize base nakshatra
+[  1478] == ? / ?: вид 1 SysListView32 vt=0, меню 105 (27 команд)
+[  1486]    32821                    ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  1489]    32822                    ctx   Longitudes  Basic Info
+[  1493]    33242                    ctx   Choose the divisional chart for longitudes  [діалог: Choose a divisional chart]
+[  1497]    33296                    ctx   Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  1502]    33297                    ctx   Options for Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  1505]    33071                    ctx   Latitudes, speeds etc (co-ordinates)
+[  1508]    33265                    ctx   All Divisional Longitudes
+[  1511]    32823                    ctx   Rasis occupied in all vargas
+[  1514]    32902                    ctx   Nava Taras (from Moon)
+[  1517]    33197                    ctx   Nava Taras (from lagna)
+[  1520]    32903                    ctx   Special Taras/Nakshatras (from Moon)
+[  1523]    33198                    ctx   Special Taras/Nakshatras (from lagna)
+[  1526]    32824                    ctx   Nakshatra Aspects  Latta
+[  1529]    33286                    ctx   Yogi, Sahayogi and Avayogi Planets
+[  1532]    33393                    ctx   Pushkaramsas and Pushkara Bhagas
+[  1535]    32893                    ctx   Special Tithis
+[  1538]    32825                    ctx   Chara Karakas
+[  1541]    33167                    ctx   Combustion
+[  1544]    33168                    ctx   Graha Yuddha (planetary war)
+[  1547]    33039                    ctx   Brahma, Rudra, Maheswara
+[  1550]    33072                    ctx   Distances from Mrityu Bhaga
+[  1553]    33158                    ctx   Planetary drekkanas (ayudha drekkana etc)
+[  1556]    33159                    ctx   Lords of 64th navamsa and 22nd drekkana
+[  1559]    32901                    ctx   Sahamas (sahams)
+[  1562]    33115                    ctx   Natal Longitudes
+[  1565]    33116                    ctx   Natal Sahamas (sahams)
+[  1568]    32975                    ctx   Copy to clipboard
+[  1568] == ? / ?: вид 2 AfxFrameOrView42s vt=547cf8, меню 110 (1 команд)
+[  1575]    32974                    ctx   Copy to clipboard
+[  1576] == ? / ?: вид 3 AfxFrameOrView42s vt=0, меню 106 (18 команд)
+[  1584]    32840.106                ctx   Show AV of this divisional chart  [діалог: Select a divisional chart]
+[  1588]    33117.106                ctx   Use natal chart or derived chart (Tajaka/TP)?  [діалог: Natal Chart or Derived Chart?]
+[  1591]    32839.106                ctx   Highlight the rasi containing planet
+[  1595]    32841.106                ctx   Highlight rasis occupied in this divisional chart  [діалог: Select a divisional chart]
+[  1599]    32973.106                ctx   Recompute taking another sign as lagna  [діалог: Select the reference]
+[  1602]    33097.106                ctx   Go back to the actual lagna
+[  1605]    32829.106                ctx   Show BAVs and SAV
+[  1608]    32830.106                ctx   Show SoAV - sodhita (reduced) ashtakavargas
+[  1611]    32831.106                ctx   Show PAV of Sun
+[  1614]    32832.106                ctx   Show PAV of Moon
+[  1617]    32833.106                ctx   Show PAV of Mars
+[  1620]    32834.106                ctx   Show PAV of Mercury
+[  1623]    32835.106                ctx   Show PAV of Jupiter
+[  1626]    32836.106                ctx   Show PAV of Venus
+[  1629]    32837.106                ctx   Show PAV of Saturn
+[  1632]    32838.106                ctx   Show PAV of Lagna
+[  1635]    32842.106                ctx   Show sodhya pindas
+[  1638]    32843.106                ctx   Show nakshatras  rasis from sodhya pindas
+[  1667] == ? / ?: вид 1 SysListView32 vt=549c28, меню 145 (16 команд)
+[  1673]    32995                    ctx   Each rasi is a house
+[  1676]    33001                    ctx   Equal houses (30 deg each)
+[  1679]    33129                    ctx   Equal houses based on nakshatra padas (9 padas each)
+[  1682]    33388                    ctx   SSS house system (Sri Surya Siddhanta)  [діалог: SSS house system not available with drik siddhanta]
+[  1685]    32998                    ctx   Porphyry houses (Sripathi)
+[  1688]    32997                    ctx   Placidus houses (KP/Krishnamoorthy)
+[  1691]    32996                    ctx   Koch houses
+[  1693]    32999                    ctx   Regiomontanus houses
+[  1696]    33000                    ctx   Campanus houses
+[  1699]    33005                    ctx   Axial rotation system houses
+[  1702]    33007                    ctx   Polich/Page (topocentric system) houses
+[  1704]    33008                    ctx   Alcabitus houses
+[  1708]    33248                    ctx   Choose the reference longitude for finding houses (lagna or   [діалог: Choose the reference for houses]
+[  1711]    33003                    ctx   Ascendant (or the chosen reference) is the middle of first h
+[  1714]    33004                    ctx   Ascendant (or the chosen reference) is the start of first ho
+[  1716]    33010                    ctx   Copy to clipboard
+[  1745] == ? / ?: вид 1 SysListView32 vt=54ecc8, меню 141 (18 команд)
+[  1752]    32930                    ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  1755]    32915                    ctx   Navamsa
+[  1758]    32916                    ctx   Hora (D-2)
+[  1761]    32917                    ctx   Drekkana (D-3)
+[  1764]    32918                    ctx   Chaturthamsa (D-4)
+[  1767]    32919                    ctx   Saptamsa (D-7)
+[  1770]    32920                    ctx   Dasamsa (D-10)
+[  1773]    32921                    ctx   Dwadasamsa (D-12)
+[  1776]    32922                    ctx   Shodasamsa (D-16)
+[  1779]    32923                    ctx   Vimsamsa (D-20)
+[  1782]    32924                    ctx   Siddhamsa (D-24)
+[  1785]    32925                    ctx   Nakshatramsa (D-27)
+[  1788]    32926                    ctx   Trimsamsa (D-30)
+[  1791]    32927                    ctx   Khavedamsa (D-40)
+[  1794]    32928                    ctx   Akshavedamsa (D-45)
+[  1797]    32929                    ctx   Shashtyamsa (D-60)
+[  1800]    33064                    ctx   Nadyamsa (D-150)
+[  1803]    32976                    ctx   Copy to clipboard
+[  1832] == ? / ?: вид 1 SysListView32 vt=54a388, меню 146 (8 команд)
+[  1838]    33011                    ctx   Nakshatra and sub lords of each planet (upto 5 levels of sub
+[  1840]    33012                    ctx   Planets occupying each planet's nakshatra
+[  1843]    33014                    ctx   Planets occupying each planet's sub
+[  1845]    33015                    ctx   Planets occupying each planet's prati-sub (2nd level)
+[  1848]    33016                    ctx   Planets occupying each planet's sookshma-sub (3rd level)
+[  1851]    33017                    ctx   Planets occupying each planet's praana-sub (4th level)
+[  1853]    33018                    ctx   Planets occupying each planet's deha-sub (5th level)
+[  1856]    33013                    ctx   Copy to clipboard
+[  1884] == ? / ?: вид 1 AfxFrameOrView42s vt=0, меню 106 (18 команд)
+[  1892]    32840.106.2-0            ctx   Show AV of this divisional chart  [діалог: Select a divisional chart]
+[  1896]    33117.106.2-0            ctx   Use natal chart or derived chart (Tajaka/TP)?  [діалог: Natal Chart or Derived Chart?]
+[  1899]    32839.106.2-0            ctx   Highlight the rasi containing planet
+[  1903]    32841.106.2-0            ctx   Highlight rasis occupied in this divisional chart  [діалог: Select a divisional chart]
+[  1907]    32973.106.2-0            ctx   Recompute taking another sign as lagna  [діалог: Select the reference]
+[  1910]    33097.106.2-0            ctx   Go back to the actual lagna
+[  1913]    32829.106.2-0            ctx   Show BAVs and SAV
+[  1916]    32830.106.2-0            ctx   Show SoAV - sodhita (reduced) ashtakavargas
+[  1919]    32831.106.2-0            ctx   Show PAV of Sun
+[  1922]    32832.106.2-0            ctx   Show PAV of Moon
+[  1925]    32833.106.2-0            ctx   Show PAV of Mars
+[  1928]    32834.106.2-0            ctx   Show PAV of Mercury
+[  1931]    32835.106.2-0            ctx   Show PAV of Jupiter
+[  1934]    32836.106.2-0            ctx   Show PAV of Venus
+[  1937]    32837.106.2-0            ctx   Show PAV of Saturn
+[  1940]    32838.106.2-0            ctx   Show PAV of Lagna
+[  1943]    32842.106.2-0            ctx   Show sodhya pindas
+[  1946]    32843.106.2-0            ctx   Show nakshatras  rasis from sodhya pindas
+[  1980] == ? / ?: вид 1 SysListView32 vt=54c100, меню 140 (12 команд)
+[  1987]    32904                    ctx   Shadbala Summary
+[  1989]    32913                    ctx   Shadbala Break-up
+[  1992]    32907                    ctx   Sthana Bala
+[  1994]    32908                    ctx   Kaala Bala
+[  1997]    32909                    ctx   DigBala
+[  2000]    32910                    ctx   Cheshta Bala
+[  2002]    32911                    ctx   DrigBala
+[  2005]    32912                    ctx   Naisargika Bala
+[  2008]    32905                    ctx   Bhava balas
+[  2010]    32906                    ctx   Ishta-Kashta Phala
+[  2013]    33317                    ctx   Rashmis  Ishta-Kashta Phala of Parasara
+[  2016]    32977                    ctx   Copy to clipboard
+[  2016] == ? / ?: вид 2 SysListView32 vt=54cbc0, меню 129 (13 команд)
+[  2023]    33062                    ctx   Vimsopaka Balas (6, 7, 10, 16 groups)
+[  2025]    32844                    ctx   Amsa Balas or Vaiseshikamsas (6, 7, 10, 16 groups)
+[  2028]    32897                    ctx   Basic Avasthas (age, alertness, mood)
+[  2031]    32898                    ctx   Sayanadi Avasthas (activity)
+[  2033]    32932                    ctx   Pancha-vargeeya Bala (Tajaka)
+[  2036]    32933                    ctx   Dwadasa-vargeeya Bala (Tajaka)
+[  2038]    32931                    ctx   Harsha Bala (Tajaka)
+[  2042]    33046                    ctx   Change varga for avasthas related to alertness and mood  [діалог: Choose a divisional chart]
+[  2045]    33044                    ctx   Relationships to be used in avasthas / Permanent
+[  2048]    33045                    ctx   Relationships to be used in avasthas / Compound
+[  2050]    33047                    ctx   Relationships in avasthas/vimsopaka are based on / Rasi char
+[  2053]    33048                    ctx   Relationships in avasthas/vimsopaka are based on / Relevant 
+[  2056]    32978                    ctx   Copy to clipboard
+[  2056] == ? / ?: вид 3 SysListView32 vt=54f590, меню 149 (14 команд)
+[  2064]    33037                    ctx   Select a varga (divisional chart)  [діалог: Choose a divisional chart]
+[  2067]    33027                    ctx   All yogas
+[  2069]    33028                    ctx   Pancha maha purusha yogas
+[  2072]    33029                    ctx   Solar yogas
+[  2074]    33030                    ctx   Lunar yogas
+[  2077]    33031                    ctx   Naabhasa yogas
+[  2080]    33032                    ctx   Raja yogas
+[  2082]    33033                    ctx   Raja sambandha yogas
+[  2085]    33036                    ctx   Dhana yogas
+[  2087]    33034                    ctx   Daridra yogas
+[  2090]    33035                    ctx   Parivraja yogas
+[  2092]    33038                    ctx   Other popular yogas
+[  2095]    33077                    ctx   Just show a list of supported of yogas (toggle)
+[  2098]    32975.149                ctx   Copy to clipboard
+[  2127] == ? / ?: вид 1 AfxFrameOrView42s vt=54c8b0, меню 156 (7 команд)
+[  2134]    33169                    ctx   Show All Graha Balas
+[  2137]    33170                    ctx   Show Bhava Balas
+[  2140]    33172                    ctx   Show Shadbala breakup
+[  2143]    33175                    ctx   Show Vimsopaka Bala in four varga schemes
+[  2146]    33174                    ctx   Show Vaiseshikamsas in four varga schemes
+[  2149]    33318                    ctx   Show Rashmis and Ishta phala of Parasara
+[  2153]    33171                    ctx   Change the varga used in ashtakavarga  [діалог: Select a divisional chart]
+[  2181] == ? / ?: вид 1 AfxFrameOrView42s vt=548f98, меню 108 (32 команд)
+[  2188]    32892                    ctx   Entry chart of this period
+[  2192]    33125                    ctx   Locate an event  [діалог: Locate an event]
+[  2196]    33196                    ctx   Shift dasa dates  [діалог: Enter the dasa shift amount]
+[  2199]    33269                    ctx   Dasa-Transit Correlation
+[  2204]    32882                    ctx   Definition of year in dasas / Mean tropical solar year (365.  [діалог: Dasa year preference]
+[  2208]    33419                    ctx   Definition of year in dasas / True tropical solar year (Sun   [діалог: Dasa year preference]
+[  2212]    33418                    ctx   Definition of year in dasas / Mean sidereal solar year (365.  [діалог: Dasa year preference]
+[  2216]    32885                    ctx   Definition of year in dasas / True sidereal solar year (Sun   [діалог: Dasa year preference]
+[  2220]    32883                    ctx   Definition of year in dasas / Savana year (360 days)  [діалог: Dasa year preference]
+[  2225]    32886                    ctx   Definition of year in dasas / Year with 360 tithis  [діалог: Dasa year preference]
+[  2229]    32884                    ctx   Definition of year in dasas / User defined year (n days)  [діалог: User defined year]
+[  2233]    33019                    ctx   Preferences related to dasas / Dasa seed settings for Tajaka  [діалог: Dasa Seed Settings for Tajaka]
+[  2236]    33043                    ctx   Preferences related to dasas / Use dasa sesham in compressed
+[  2239]    32971                    ctx   Use Tribhagi variation
+[  2242]    32846                    ctx   Vimsottari dasa
+[  2246]    32854                    ctx   Ashtottari dasa
+[  2249]    32847                    ctx   Kalachakra dasa
+[  2252]    32848                    ctx   Yogini dasa
+[  2255]    32855                    ctx   Dwisaptati sama dasa
+[  2258]    32856                    ctx   Shattrimsa sama dasa
+[  2261]    32857                    ctx   Dwadasottari dasa
+[  2264]    32858                    ctx   Chaturaseeti sama dasa
+[  2268]    32859                    ctx   Sataabdika dasa
+[  2271]    32860                    ctx   Shodasottari dasa
+[  2274]    32861                    ctx   Panchottari dasa
+[  2277]    32862                    ctx   Shashtihayani dasa
+[  2280]    33329                    ctx   Saptarshi nakshatra dasa (Pt Rath)
+[  2287]    33130                    ctx   Vimsottari seed strength comparison help  [діалог: Vimsottari Seed Strength Comparison Help]
+[  2290]    32972                    ctx   Copy to clipboard
+[  2294]    33236                    ctx   Copy to clipboard (only dates)
+[  2298]    32991                    ctx   Print this window  [діалог: Печать]
+[  2302]    33389                    ctx   Sum of longitudes of planets upto this level  [діалог: Sum of Longitudes]
+[  2331] == ? / ?: вид 1 AfxFrameOrView42s vt=548f98, меню 108 (21 команд)
+[  2338]    32849                    ctx   Narayana dasa (rasi  vargas)
+[  2341]    33201                    ctx   Lagnamsaka dasa
+[  2344]    33202                    ctx   Padanaathaamsa dasa
+[  2347]    32850                    ctx   Sudasa
+[  2350]    32851                    ctx   Drigdasa
+[  2353]    32868                    ctx   Lagna Kendradi Rasi dasa
+[  2357]    32869                    ctx   AK Kendradi Rasi dasa
+[  2360]    32870                    ctx   Trikona dasa
+[  2363]    32871                    ctx   Chara dasa (Parasara)
+[  2366]    33024                    ctx   Chara dasa (K.N. Rao)
+[  2369]    33165                    ctx   Chara dasa (Rangacharya)
+[  2372]    32872                    ctx   Yogardha dasa
+[  2375]    32873                    ctx   Paryaaya dasas (3 types)
+[  2379]    32876                    ctx   Shoola dasa (of all houses)
+[  2382]    32877                    ctx   Niryaana shoola dasa
+[  2385]    32878                    ctx   Brahma dasa
+[  2388]    32879                    ctx   Sthira dasa
+[  2391]    32880                    ctx   Mandooka dasa of D-11 (Rath)
+[  2394]    33251                    ctx   Mandooka dasa (K.N. Rao)
+[  2397]    32881                    ctx   Navamsa dasa
+[  2400]    32867                    ctx   Varnada dasa
+[  2463] == ? / ?: вид 2 SysListView32 vt=54e558, меню 143 (14 команд)
+[  2469]    32948                    ctx   Standard (tara, murthi, vedha)
+[  2473]    33111                    ctx   Natal reference to use  [діалог: Select a divisional chart]
+[  2476]    32950                    ctx   Ashtakavarga related
+[  2481]    32954                    ctx   Natal varga for ashtakavarga  [діалог: Select a divisional chart]
+[  2485]    32955                    ctx   Transit varga for ashtakavarga  [діалог: Select a divisional chart]
+[  2488]    32953                    ctx   Aspects on special nakshatras
+[  2491]    33213                    ctx   Aspects on special nakshatras (lagna)
+[  2494]    32951                    ctx   Transits in special nakshatras
+[  2497]    33212                    ctx   Transits in special nakshatras (lagna)
+[  2500]    32952                    ctx   Latta (planetary kick)
+[  2503]    33214                    ctx   Anga graha transits
+[  2506]    32949                    ctx   Houses from lagna  Moon
+[  2510]    32956                    ctx   Change the transit date  time  [діалог: Change Date and Time]
+[  2513]    32979                    ctx   Copy to clipboard
+[  2514] == ? / ?: вид 4 SysListView32 vt=0, меню 105 (27 команд)
+[  2522]    32821.105                ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  2525]    32822.105                ctx   Longitudes  Basic Info
+[  2529]    33242.105                ctx   Choose the divisional chart for longitudes  [діалог: Choose a divisional chart]
+[  2533]    33296.105                ctx   Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  2538]    33297.105                ctx   Options for Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  2541]    33071.105                ctx   Latitudes, speeds etc (co-ordinates)
+[  2544]    33265.105                ctx   All Divisional Longitudes
+[  2547]    32823.105                ctx   Rasis occupied in all vargas
+[  2550]    32902.105                ctx   Nava Taras (from Moon)
+[  2553]    33197.105                ctx   Nava Taras (from lagna)
+[  2556]    32903.105                ctx   Special Taras/Nakshatras (from Moon)
+[  2559]    33198.105                ctx   Special Taras/Nakshatras (from lagna)
+[  2562]    32824.105                ctx   Nakshatra Aspects  Latta
+[  2565]    33286.105                ctx   Yogi, Sahayogi and Avayogi Planets
+[  2568]    33393.105                ctx   Pushkaramsas and Pushkara Bhagas
+[  2571]    32893.105                ctx   Special Tithis
+[  2574]    32825.105                ctx   Chara Karakas
+[  2577]    33167.105                ctx   Combustion
+[  2580]    33168.105                ctx   Graha Yuddha (planetary war)
+[  2583]    33039.105                ctx   Brahma, Rudra, Maheswara
+[  2586]    33072.105                ctx   Distances from Mrityu Bhaga
+[  2589]    33158.105                ctx   Planetary drekkanas (ayudha drekkana etc)
+[  2592]    33159.105                ctx   Lords of 64th navamsa and 22nd drekkana
+[  2595]    32901.105                ctx   Sahamas (sahams)
+[  2598]    33115.105                ctx   Natal Longitudes
+[  2601]    33116.105                ctx   Natal Sahamas (sahams)
+[  2604]    32975.105                ctx   Copy to clipboard
+[  2609] == ? / ?: кнопки форм (2)
+[  2611]    btn-4-0-1000             btn   Back to Natal Chart
+[  2618]    btn-4-0-1001             btn   Show Transit Calculations
+[  2642] == ? / ?: кнопки форм (1)
+[  2648]    btn-4-1-1000             btn   Show Transit Calendar  [діалог: Transit Calendar]
+[  2676] == ? / ?: вид 2 SysListView32 vt=0, меню 105 (27 команд)
+[  2684]    32821.105.4-2            ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  2687]    32822.105.4-2            ctx   Longitudes  Basic Info
+[  2692]    33242.105.4-2            ctx   Choose the divisional chart for longitudes  [діалог: Choose a divisional chart]
+[  2696]    33296.105.4-2            ctx   Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  2700]    33297.105.4-2            ctx   Options for Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  2703]    33071.105.4-2            ctx   Latitudes, speeds etc (co-ordinates)
+[  2706]    33265.105.4-2            ctx   All Divisional Longitudes
+[  2710]    32823.105.4-2            ctx   Rasis occupied in all vargas
+[  2713]    32902.105.4-2            ctx   Nava Taras (from Moon)
+[  2716]    33197.105.4-2            ctx   Nava Taras (from lagna)
+[  2719]    32903.105.4-2            ctx   Special Taras/Nakshatras (from Moon)
+[  2722]    33198.105.4-2            ctx   Special Taras/Nakshatras (from lagna)
+[  2725]    32824.105.4-2            ctx   Nakshatra Aspects  Latta
+[  2728]    33286.105.4-2            ctx   Yogi, Sahayogi and Avayogi Planets
+[  2731]    33393.105.4-2            ctx   Pushkaramsas and Pushkara Bhagas
+[  2734]    32893.105.4-2            ctx   Special Tithis
+[  2737]    32825.105.4-2            ctx   Chara Karakas
+[  2740]    33167.105.4-2            ctx   Combustion
+[  2742]    33168.105.4-2            ctx   Graha Yuddha (planetary war)
+[  2745]    33039.105.4-2            ctx   Brahma, Rudra, Maheswara
+[  2748]    33072.105.4-2            ctx   Distances from Mrityu Bhaga
+[  2751]    33158.105.4-2            ctx   Planetary drekkanas (ayudha drekkana etc)
+[  2754]    33159.105.4-2            ctx   Lords of 64th navamsa and 22nd drekkana
+[  2757]    32901.105.4-2            ctx   Sahamas (sahams)
+[  2760]    33115.105.4-2            ctx   Natal Longitudes
+[  2763]    33116.105.4-2            ctx   Natal Sahamas (sahams)
+[  2766]    32975.105.4-2            ctx   Copy to clipboard
+[  2772] == ? / ?: кнопки форм (2)
+[  2774]    btn-4-2-1000             btn   Back to Natal Chart
+[  2781]    btn-4-2-1001             btn   Search for Transit
+[  2804] == ? / ?: вид 2 SysListView32 vt=54d958, меню 162 (1 команд)
+[  2811]    33366                    ctx   Copy to clipboard
+[  2817] == ? / ?: кнопки форм (4)
+[  2819]    btn-4-3-1000             btn   Show Natal Points Aspected in Transit
+[  2828]    btn-4-3-1008             btn   Show some relevant research articles  [діалог: Some Relevant Research Articles on Transit Longitude Correlations]
+[  2835]    btn-4-3-1001             btn   <<
+[  2842]    btn-4-3-1007             btn   >>
+[  2871] == ?: вид 2 AfxFrameOrView42s vt=0, меню 106 (18 команд)
+[  2879]    32840.106.5              ctx   Show AV of this divisional chart  [діалог: Select a divisional chart]
+[  2883]    33117.106.5              ctx   Use natal chart or derived chart (Tajaka/TP)?  [діалог: Natal Chart or Derived Chart?]
+[  2886]    32839.106.5              ctx   Highlight the rasi containing planet
+[  2891]    32841.106.5              ctx   Highlight rasis occupied in this divisional chart  [діалог: Select a divisional chart]
+[  2895]    32973.106.5              ctx   Recompute taking another sign as lagna  [діалог: Select the reference]
+[  2898]    33097.106.5              ctx   Go back to the actual lagna
+[  2901]    32829.106.5              ctx   Show BAVs and SAV
+[  2904]    32830.106.5              ctx   Show SoAV - sodhita (reduced) ashtakavargas
+[  2907]    32831.106.5              ctx   Show PAV of Sun
+[  2910]    32832.106.5              ctx   Show PAV of Moon
+[  2913]    32833.106.5              ctx   Show PAV of Mars
+[  2916]    32834.106.5              ctx   Show PAV of Mercury
+[  2919]    32835.106.5              ctx   Show PAV of Jupiter
+[  2922]    32836.106.5              ctx   Show PAV of Venus
+[  2925]    32837.106.5              ctx   Show PAV of Saturn
+[  2928]    32838.106.5              ctx   Show PAV of Lagna
+[  2931]    32842.106.5              ctx   Show sodhya pindas
+[  2934]    32843.106.5              ctx   Show nakshatras  rasis from sodhya pindas
+[  2935] == ?: вид 4 SysListView32 vt=0, меню 105 (27 команд)
+[  2943]    32821.105.5              ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  2946]    32822.105.5              ctx   Longitudes  Basic Info
+[  2950]    33242.105.5              ctx   Choose the divisional chart for longitudes  [діалог: Choose a divisional chart]
+[  2954]    33296.105.5              ctx   Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  2959]    33297.105.5              ctx   Options for Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  2962]    33071.105.5              ctx   Latitudes, speeds etc (co-ordinates)
+[  2965]    33265.105.5              ctx   All Divisional Longitudes
+[  2968]    32823.105.5              ctx   Rasis occupied in all vargas
+[  2971]    32902.105.5              ctx   Nava Taras (from Moon)
+[  2974]    33197.105.5              ctx   Nava Taras (from lagna)
+[  2977]    32903.105.5              ctx   Special Taras/Nakshatras (from Moon)
+[  2980]    33198.105.5              ctx   Special Taras/Nakshatras (from lagna)
+[  2983]    32824.105.5              ctx   Nakshatra Aspects  Latta
+[  2986]    33286.105.5              ctx   Yogi, Sahayogi and Avayogi Planets
+[  2989]    33393.105.5              ctx   Pushkaramsas and Pushkara Bhagas
+[  2992]    32893.105.5              ctx   Special Tithis
+[  2995]    32825.105.5              ctx   Chara Karakas
+[  2998]    33167.105.5              ctx   Combustion
+[  3001]    33168.105.5              ctx   Graha Yuddha (planetary war)
+[  3004]    33039.105.5              ctx   Brahma, Rudra, Maheswara
+[  3007]    33072.105.5              ctx   Distances from Mrityu Bhaga
+[  3010]    33158.105.5              ctx   Planetary drekkanas (ayudha drekkana etc)
+[  3013]    33159.105.5              ctx   Lords of 64th navamsa and 22nd drekkana
+[  3016]    32901.105.5              ctx   Sahamas (sahams)
+[  3019]    33115.105.5              ctx   Natal Longitudes
+[  3022]    33116.105.5              ctx   Natal Sahamas (sahams)
+[  3025]    32975.105.5              ctx   Copy to clipboard
+[  3031] == ?: кнопки форм (10)
+[  3032]    btn-5-1001               btn   Back to Natal Chart
+[  3039]    btn-5-1000               btn   Find Tajaka Chart
+[  3041]    btn-5-1000.dasa-1017     btn   Narayana dasa
+[  3043]    btn-5-1000.dasa-1002     btn   Patyayini dasa
+[  3045]    btn-5-1000.dasa-1008     btn   Mudda dasa
+[  3051]    btn-5-1010               btn   Pancha-vargeeya Bala
+[  3057]    btn-5-1014               btn   Find Tajaka Sunrise Chart
+[  3059]    btn-5-1014.dasa-1017     btn   Narayana dasa
+[  3061]    btn-5-1014.dasa-1002     btn   Patyayini dasa
+[  3063]    btn-5-1014.dasa-1008     btn   Mudda dasa
+[  3069]    btn-5-1011               btn   Dwadasa-vargeeya Bala (12)
+[  3075]    btn-5-1015               btn   Harsha Bala
+[  3082]    btn-5-1017               btn   Narayana dasa
+[  3089]    btn-5-1002               btn   Patyayini dasa
+[  3095]    btn-5-1008               btn   Mudda dasa
+[  3102]    btn-5-1012               btn   Show Mixed Tajaka-Natal Chart!
+[  3130] == ?: вид 2 AfxFrameOrView42s vt=0, меню 106 (18 команд)
+[  3138]    32840.106.6              ctx   Show AV of this divisional chart  [діалог: Select a divisional chart]
+[  3142]    33117.106.6              ctx   Use natal chart or derived chart (Tajaka/TP)?  [діалог: Natal Chart or Derived Chart?]
+[  3145]    32839.106.6              ctx   Highlight the rasi containing planet
+[  3150]    32841.106.6              ctx   Highlight rasis occupied in this divisional chart  [діалог: Select a divisional chart]
+[  3154]    32973.106.6              ctx   Recompute taking another sign as lagna  [діалог: Select the reference]
+[  3157]    33097.106.6              ctx   Go back to the actual lagna
+[  3160]    32829.106.6              ctx   Show BAVs and SAV
+[  3163]    32830.106.6              ctx   Show SoAV - sodhita (reduced) ashtakavargas
+[  3166]    32831.106.6              ctx   Show PAV of Sun
+[  3169]    32832.106.6              ctx   Show PAV of Moon
+[  3172]    32833.106.6              ctx   Show PAV of Mars
+[  3175]    32834.106.6              ctx   Show PAV of Mercury
+[  3178]    32835.106.6              ctx   Show PAV of Jupiter
+[  3181]    32836.106.6              ctx   Show PAV of Venus
+[  3184]    32837.106.6              ctx   Show PAV of Saturn
+[  3187]    32838.106.6              ctx   Show PAV of Lagna
+[  3190]    32842.106.6              ctx   Show sodhya pindas
+[  3193]    32843.106.6              ctx   Show nakshatras  rasis from sodhya pindas
+[  3194] == ?: вид 4 SysListView32 vt=0, меню 105 (27 команд)
+[  3202]    32821.105.6              ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  3205]    32822.105.6              ctx   Longitudes  Basic Info
+[  3209]    33242.105.6              ctx   Choose the divisional chart for longitudes  [діалог: Choose a divisional chart]
+[  3214]    33296.105.6              ctx   Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  3218]    33297.105.6              ctx   Options for Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  3221]    33071.105.6              ctx   Latitudes, speeds etc (co-ordinates)
+[  3224]    33265.105.6              ctx   All Divisional Longitudes
+[  3227]    32823.105.6              ctx   Rasis occupied in all vargas
+[  3230]    32902.105.6              ctx   Nava Taras (from Moon)
+[  3233]    33197.105.6              ctx   Nava Taras (from lagna)
+[  3236]    32903.105.6              ctx   Special Taras/Nakshatras (from Moon)
+[  3239]    33198.105.6              ctx   Special Taras/Nakshatras (from lagna)
+[  3242]    32824.105.6              ctx   Nakshatra Aspects  Latta
+[  3245]    33286.105.6              ctx   Yogi, Sahayogi and Avayogi Planets
+[  3248]    33393.105.6              ctx   Pushkaramsas and Pushkara Bhagas
+[  3251]    32893.105.6              ctx   Special Tithis
+[  3254]    32825.105.6              ctx   Chara Karakas
+[  3257]    33167.105.6              ctx   Combustion
+[  3260]    33168.105.6              ctx   Graha Yuddha (planetary war)
+[  3263]    33039.105.6              ctx   Brahma, Rudra, Maheswara
+[  3266]    33072.105.6              ctx   Distances from Mrityu Bhaga
+[  3269]    33158.105.6              ctx   Planetary drekkanas (ayudha drekkana etc)
+[  3272]    33159.105.6              ctx   Lords of 64th navamsa and 22nd drekkana
+[  3275]    32901.105.6              ctx   Sahamas (sahams)
+[  3278]    33115.105.6              ctx   Natal Longitudes
+[  3281]    33116.105.6              ctx   Natal Sahamas (sahams)
+[  3284]    32975.105.6              ctx   Copy to clipboard
+[  3290] == ?: кнопки форм (8)
+[  3292]    btn-6-1001               btn   Back to Natal Chart
+[  3299]    btn-6-1000               btn   Find Tithi Pravesha Chart
+[  3300]    btn-6-1000.dasa-1014     btn   Vimsottari dasa
+[  3302]    btn-6-1000.dasa-1018     btn   Tithi Ashtottari dasa
+[  3304]    btn-6-1000.dasa-1023     btn   Yoga Vimsottari dasa
+[  3306]    btn-6-1000.dasa-1017     btn   Narayana dasa
+[  3313]    btn-6-1018               btn   Tithi Ashtottari dasa
+[  3319]    btn-6-1014               btn   Vimsottari dasa
+[  3326]    btn-6-1023               btn   Yoga Vimsottari dasa
+[  3332]    btn-6-1017               btn   Narayana dasa
+[  3339]    btn-6-1004               btn   Find Tithi Pravesha Chart
+[  3341]    btn-6-1004.dasa-1014     btn   Vimsottari dasa
+[  3343]    btn-6-1004.dasa-1018     btn   Tithi Ashtottari dasa
+[  3345]    btn-6-1004.dasa-1023     btn   Yoga Vimsottari dasa
+[  3347]    btn-6-1004.dasa-1017     btn   Narayana dasa
+[  3353]    btn-6-1019               btn   Mixed TP-Natal Chart
+[  3379] == ?: вид 3 SysListView32 vt=0, меню 105 (27 команд)
+[  3387]    32821.105.7              ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  3390]    32822.105.7              ctx   Longitudes  Basic Info
+[  3394]    33242.105.7              ctx   Choose the divisional chart for longitudes  [діалог: Choose a divisional chart]
+[  3398]    33296.105.7              ctx   Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  3403]    33297.105.7              ctx   Options for Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  3406]    33071.105.7              ctx   Latitudes, speeds etc (co-ordinates)
+[  3409]    33265.105.7              ctx   All Divisional Longitudes
+[  3412]    32823.105.7              ctx   Rasis occupied in all vargas
+[  3415]    32902.105.7              ctx   Nava Taras (from Moon)
+[  3418]    33197.105.7              ctx   Nava Taras (from lagna)
+[  3421]    32903.105.7              ctx   Special Taras/Nakshatras (from Moon)
+[  3424]    33198.105.7              ctx   Special Taras/Nakshatras (from lagna)
+[  3427]    32824.105.7              ctx   Nakshatra Aspects  Latta
+[  3430]    33286.105.7              ctx   Yogi, Sahayogi and Avayogi Planets
+[  3433]    33393.105.7              ctx   Pushkaramsas and Pushkara Bhagas
+[  3436]    32893.105.7              ctx   Special Tithis
+[  3439]    32825.105.7              ctx   Chara Karakas
+[  3442]    33167.105.7              ctx   Combustion
+[  3445]    33168.105.7              ctx   Graha Yuddha (planetary war)
+[  3448]    33039.105.7              ctx   Brahma, Rudra, Maheswara
+[  3451]    33072.105.7              ctx   Distances from Mrityu Bhaga
+[  3454]    33158.105.7              ctx   Planetary drekkanas (ayudha drekkana etc)
+[  3457]    33159.105.7              ctx   Lords of 64th navamsa and 22nd drekkana
+[  3460]    32901.105.7              ctx   Sahamas (sahams)
+[  3463]    33115.105.7              ctx   Natal Longitudes
+[  3466]    33116.105.7              ctx   Natal Sahamas (sahams)
+[  3469]    32975.105.7              ctx   Copy to clipboard
+[  3475] == ?: кнопки форм (21)
+[  3476]    btn-7-1016               btn   Back to Natal Chart
+[  3484]    btn-7-1022               btn   Lunar New Year
+[  3485]    btn-7-1022.dasa-1014     btn   Vimsottari dasa
+[  3492]    btn-7-1015               btn   Swearing-in Chart Mode
+[  3493]    btn-7-1015.dasa-1014     btn   Vimsottari dasa
+[  3500]    btn-7-1023               btn   Lunar New Month
+[  3501]    btn-7-1023.dasa-1014     btn   Vimsottari dasa
+[  3508]    btn-7-1014               btn   Vimsottari dasa
+[  3515]    btn-7-1026               btn   New Lunar Day
+[  3516]    btn-7-1026.dasa-1014     btn   Vimsottari dasa
+[  3523]    btn-7-1017               btn   Narayana dasa
+[  3530]    btn-7-1033               btn   Financial New Year
+[  3537]    btn-7-1021               btn   Conjunction/Opposition Mode
+[  3538]    btn-7-1021.dasa-1014     btn   Vimsottari dasa
+[  3545]    btn-7-1040               btn   Custom Lunar New Year using sign
+[  3552]    btn-7-1019               btn   Solar New Year (Ar)
+[  3553]    btn-7-1019.dasa-1014     btn   Vimsottari dasa
+[  3560]    btn-7-1043               btn   Fortnight Chart
+[  3562]    btn-7-1043.dasa-1014     btn   Vimsottari dasa
+[  3568]    btn-7-1035               btn   Solar New Year (Cp)
+[  3576]    btn-7-1024               btn   Annual Full Moon
+[  3582]    btn-7-1020               btn   Solar New Month
+[  3584]    btn-7-1020.dasa-1014     btn   Vimsottari dasa
+[  3590]    btn-7-1025               btn   Monthly Full Moon
+[  3597]    btn-7-1018               btn   Planetary Transit Mode
+[  3599]    btn-7-1018.dasa-1014     btn   Vimsottari dasa
+[  3605]    btn-7-1045               btn   Custom Solar New Year using sign
+[  3612]    btn-7-1052               btn   Stationary Transit Mode
+[  3614]    btn-7-1052.dasa-1014     btn   Vimsottari dasa
+[  3620]    btn-7-1038               btn   Ardra Pravesha
+[  3622]    btn-7-1038.dasa-1014     btn   Vimsottari dasa
+[  3630]    btn-7-1028               btn   Eclipse Mode  [діалог: Tot Lun Ecli: Contact Times]
+[  3631]    btn-7-1028.dasa-1014     btn   Vimsottari dasa
+[  3660] == ? / ?: вид 2 AfxFrameOrView42s vt=0, меню 106 (18 команд)
+[  3668]    32840.106.8-0            ctx   Show AV of this divisional chart  [діалог: Select a divisional chart]
+[  3672]    33117.106.8-0            ctx   Use natal chart or derived chart (Tajaka/TP)?  [діалог: Natal Chart or Derived Chart?]
+[  3675]    32839.106.8-0            ctx   Highlight the rasi containing planet
+[  3679]    32841.106.8-0            ctx   Highlight rasis occupied in this divisional chart  [діалог: Select a divisional chart]
+[  3684]    32973.106.8-0            ctx   Recompute taking another sign as lagna  [діалог: Select the reference]
+[  3687]    33097.106.8-0            ctx   Go back to the actual lagna
+[  3690]    32829.106.8-0            ctx   Show BAVs and SAV
+[  3693]    32830.106.8-0            ctx   Show SoAV - sodhita (reduced) ashtakavargas
+[  3696]    32831.106.8-0            ctx   Show PAV of Sun
+[  3699]    32832.106.8-0            ctx   Show PAV of Moon
+[  3702]    32833.106.8-0            ctx   Show PAV of Mars
+[  3705]    32834.106.8-0            ctx   Show PAV of Mercury
+[  3708]    32835.106.8-0            ctx   Show PAV of Jupiter
+[  3711]    32836.106.8-0            ctx   Show PAV of Venus
+[  3714]    32837.106.8-0            ctx   Show PAV of Saturn
+[  3717]    32838.106.8-0            ctx   Show PAV of Lagna
+[  3720]    32842.106.8-0            ctx   Show sodhya pindas
+[  3723]    32843.106.8-0            ctx   Show nakshatras  rasis from sodhya pindas
+[  3724] == ? / ?: вид 4 SysListView32 vt=0, меню 105 (27 команд)
+[  3732]    32821.105.8-0            ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  3735]    32822.105.8-0            ctx   Longitudes  Basic Info
+[  3739]    33242.105.8-0            ctx   Choose the divisional chart for longitudes  [діалог: Choose a divisional chart]
+[  3743]    33296.105.8-0            ctx   Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  3748]    33297.105.8-0            ctx   Options for Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  3751]    33071.105.8-0            ctx   Latitudes, speeds etc (co-ordinates)
+[  3754]    33265.105.8-0            ctx   All Divisional Longitudes
+[  3757]    32823.105.8-0            ctx   Rasis occupied in all vargas
+[  3760]    32902.105.8-0            ctx   Nava Taras (from Moon)
+[  3763]    33197.105.8-0            ctx   Nava Taras (from lagna)
+[  3766]    32903.105.8-0            ctx   Special Taras/Nakshatras (from Moon)
+[  3769]    33198.105.8-0            ctx   Special Taras/Nakshatras (from lagna)
+[  3772]    32824.105.8-0            ctx   Nakshatra Aspects  Latta
+[  3775]    33286.105.8-0            ctx   Yogi, Sahayogi and Avayogi Planets
+[  3778]    33393.105.8-0            ctx   Pushkaramsas and Pushkara Bhagas
+[  3781]    32893.105.8-0            ctx   Special Tithis
+[  3784]    32825.105.8-0            ctx   Chara Karakas
+[  3787]    33167.105.8-0            ctx   Combustion
+[  3790]    33168.105.8-0            ctx   Graha Yuddha (planetary war)
+[  3793]    33039.105.8-0            ctx   Brahma, Rudra, Maheswara
+[  3796]    33072.105.8-0            ctx   Distances from Mrityu Bhaga
+[  3799]    33158.105.8-0            ctx   Planetary drekkanas (ayudha drekkana etc)
+[  3802]    33159.105.8-0            ctx   Lords of 64th navamsa and 22nd drekkana
+[  3805]    32901.105.8-0            ctx   Sahamas (sahams)
+[  3808]    33115.105.8-0            ctx   Natal Longitudes
+[  3811]    33116.105.8-0            ctx   Natal Sahamas (sahams)
+[  3814]    32975.105.8-0            ctx   Copy to clipboard
+[  3820] == ? / ?: кнопки форм (7)
+[  3822]    btn-8-0-1001             btn   Back to Natal Chart
+[  3830]    btn-8-0-1004             btn   Find Angular Return Chart  [діалог: Error]
+[  3836]    btn-8-0-1018             btn   Tithi Ashtottari dasa
+[  3843]    btn-8-0-1014             btn   Vimsottari dasa
+[  3850]    btn-8-0-1023             btn   Yoga Vimsottari dasa
+[  3856]    btn-8-0-1017             btn   Narayana dasa
+[  3863]    btn-8-0-1019             btn   Mixed TP-Natal Chart
+[  3895] == ? / ?: вид 2 SysListView32 vt=0, меню 105 (27 команд)
+[  3903]    32821.105.8-1            ctx   Select bodies to be shown  [діалог: Select the bodies to show]
+[  3906]    32822.105.8-1            ctx   Longitudes  Basic Info
+[  3910]    33242.105.8-1            ctx   Choose the divisional chart for longitudes  [діалог: Choose a divisional chart]
+[  3915]    33296.105.8-1            ctx   Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  3919]    33297.105.8-1            ctx   Options for Planetary Aspect Evaluation  [діалог: Planetary Aspect Evaluation Options]
+[  3922]    33071.105.8-1            ctx   Latitudes, speeds etc (co-ordinates)
+[  3925]    33265.105.8-1            ctx   All Divisional Longitudes
+[  3928]    32823.105.8-1            ctx   Rasis occupied in all vargas
+[  3931]    32902.105.8-1            ctx   Nava Taras (from Moon)
+[  3934]    33197.105.8-1            ctx   Nava Taras (from lagna)
+[  3937]    32903.105.8-1            ctx   Special Taras/Nakshatras (from Moon)
+[  3940]    33198.105.8-1            ctx   Special Taras/Nakshatras (from lagna)
+[  3943]    32824.105.8-1            ctx   Nakshatra Aspects  Latta
+[  3946]    33286.105.8-1            ctx   Yogi, Sahayogi and Avayogi Planets
+[  3949]    33393.105.8-1            ctx   Pushkaramsas and Pushkara Bhagas
+[  3952]    32893.105.8-1            ctx   Special Tithis
+[  3955]    32825.105.8-1            ctx   Chara Karakas
+[  3958]    33167.105.8-1            ctx   Combustion
+[  3961]    33168.105.8-1            ctx   Graha Yuddha (planetary war)
+[  3964]    33039.105.8-1            ctx   Brahma, Rudra, Maheswara
+[  3967]    33072.105.8-1            ctx   Distances from Mrityu Bhaga
+[  3970]    33158.105.8-1            ctx   Planetary drekkanas (ayudha drekkana etc)
+[  3973]    33159.105.8-1            ctx   Lords of 64th navamsa and 22nd drekkana
+[  3976]    32901.105.8-1            ctx   Sahamas (sahams)
+[  3979]    33115.105.8-1            ctx   Natal Longitudes
+[  3982]    33116.105.8-1            ctx   Natal Sahamas (sahams)
+[  3985]    32975.105.8-1            ctx   Copy to clipboard
+[  3991] == ? / ?: кнопки форм (8)
+[  3993]    btn-8-1-1000             btn   Back to Natal Chart
+[  4000]    btn-8-1-1001             btn   Varga Based Progression
+[  4008]    btn-8-1-1009             btn   Vimsottari Dasa Progression  [діалог: Showing Vimsottari Dasa Based Progression]
+[  4017]    btn-8-1-1011             btn   Yogini Dasa Progression  [діалог: Showing Yogini Dasa Based Progression]
+[  4026]    btn-8-1-1010             btn   Kalachakra Dasa Progression  [діалог: Showing Kalachakra Dasa Based Progression]
+[  4034]    btn-8-1-1012             btn   Bhrigu Pada Progression based on above varga  [діалог: Showing Bhrigu Pada Progression]
+[  4042]    btn-8-1-1008             btn   SC Dasa Progression  [діалог: Showing Sudarsana Chakra Dasa Based Progression]
+[  4048]    btn-8-1-1002             btn   Show a BIG Mixed Progressed-Natal Chart!
+[  4073] == ? / ?: кнопки форм (4)
+[  4074]    btn-8-2-1000             btn   Back to Natal Chart
+[  4080]    btn-8-2-1001             btn   Prasna-108 Mode
+[  4086]    btn-8-2-1004             btn   Prasna-249 Mode (KP)
+[  4093]    btn-8-2-1012             btn   Nadi Prasna Mode
+[  4115] == ? / ?: вид 1 AfxFrameOrView42s vt=54b2f8, меню 150 (4 команд)
+[  4126]    33087                    ctx   Copy monthly ephemeris in JD format (5:30 am)  [діалог: Copied in plain text format!]
+[  4131]    33088                    ctx   Copy monthly planetary movements (in JD format)  [діалог: Copied in plain text format!]
+[  4135]    33085                    ctx   Copy monthly panchanga  [діалог: Copied in plain text format!]
+[  4139]    33084                    ctx   Print window  [діалог: Печать]
+[  4168] == ? / ?: вид 1 SysListView32 vt=54a938, меню 159 (21 команд)
+[  4174]    33215                    ctx   Consider 1 planet (including upagrahas)
+[  4177]    33230                    ctx   Consider 2 planets (no upagrahas)
+[  4180]    33216                    ctx   Consider 2 planets (including upagrahas)
+[  4184]    33231                    ctx   Consider 3 planets (no upagrahas)
+[  4187]    33232                    ctx   Consider 4 planets (no upagrahas)
+[  4190]    33233                    ctx   Consider 5 planets (no upagrahas)
+[  4194]    33217                    ctx   Add this lagna to planet(s) / None
+[  4197]    33218                    ctx   Add this lagna to planet(s) / Normal lagna
+[  4200]    33219                    ctx   Add this lagna to planet(s) / Hora lagna
+[  4204]    33220                    ctx   Add this lagna to planet(s) / Ghati lagna
+[  4207]    33221                    ctx   Add this lagna to planet(s) / Bhava lagna
+[  4210]    33222                    ctx   Add this lagna to planet(s) / Sree lagna
+[  4214]    33226                    ctx   Add this lagna to planet(s) / Indu lagna
+[  4217]    33223                    ctx   Add this lagna to planet(s) / Pranapada lagna
+[  4220]    33224                    ctx   Add this lagna to planet(s) / Vighati lagna
+[  4225]    33225                    ctx   Varga to be used  [діалог: Choose a divisional chart]
+[  4228]    33228                    ctx   Method used in vargas / Find longitudes in divisions
+[  4231]    33229                    ctx   Method used in vargas / Count signs in divisions
+[  4235]    33234                    ctx   Use only one cycle in compressed/annual charts
+[  4239]    33246                    ctx   What is all this?  [діалог: What's all this?]
+[  4242]    33227                    ctx   Copy to clipboard
+[  4252] == панель інструментів поза меню: [33369, 33371, 33372, 33370, 33298, 33300, 33301, 33299, 33194, 33195]
+[  4258]    tb-33369                 tb    панель
+[  4265]    tb-33371                 tb    панель
+[  4271]    tb-33372                 tb    панель
+[  4277]    tb-33370                 tb    панель
+[  4283]    tb-33298                 tb    панель
+[  4289]    tb-33300                 tb    панель
+[  4295]    tb-33301                 tb    панель
+[  4302]    tb-33299                 tb    панель
+[  4308]    tb-33194                 tb    панель
+[  4314]    tb-33195                 tb    панель
+[  4315] готово: {'ok': 1007, 'skip': 26, 'exit-after-dialog': 2, 'absent': 3}

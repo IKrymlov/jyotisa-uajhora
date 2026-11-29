@@ -1,0 +1,37 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:61406cf	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Choose the Reference for Bhava/Chalit Chakra
+# DIALOG CONTROLS
+0,0	#32770	Choose the Reference for Bhava/Chalit Chakra
+125,154	ComboBox#1003	Lagna
+24,180	Button#1001	[x] Lagna is in the middle of the first house. (Leave it unchecked if you want lagna at the beginning of the first house.)
+24,241	Button#1002	[x] Bhavas from Rahu and Ketu are reckoned anti-zodiacally.
+95,333	ComboBox#1004	Shashtyamsa (D-60)
+116,385	Button#1	OK
+236,385	Button#2	Cancel
+14,34	Static	Choose the reference for bhava/chalit chakra. House systems such as Sripathi method etc will be used only if lagna is chosen as the reference in rasi (D-1) chart.
+14,93	Static	If a body other than lagna is chosen as the reference in bhava/chali chakra based on D-1 or if bhava/chalit chakra is based on a divisional chart, then equal 30 deg houses are forced.
+14,296	Static	Choose the divisional chart based on which bhava/chalit chakra should be calculated:

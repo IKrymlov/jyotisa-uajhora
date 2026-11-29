@@ -1,0 +1,60 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:33e033f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+423,117	Static	Angular Return
+618,127	Button#1001	Varga Based Progression
+432,127	Button#1000	Back to Natal Chart
+426,150	Static	Must click this at the end
+437,304	Static	Date:
+509,291	Static	Month
+480,304	ComboBox#1003	June
+603,290	Static	Date
+585,303	Edit#100	15
+650,308	Static	,
+680,290	Static	Year
+662,303	Edit#101	2026
+437,351	Static	Time:
+501,335	Static	Hours
+485,348	Edit#1004	12
+557,353	Static	:
+581,335	Static	Minutes
+569,348	Edit#1005	0
+641,353	Static	:
+662,335	Static	Seconds
+653,348	Edit#1006	0
+632,150	Static	Sun's progression per year is one unit in the following varga chart:
+638,197	ComboBox#1007	Rasi
+434,379	Button#1002	Show a BIG Mixed Progressed-Natal Chart!
+434,254	Button#1008	SC Dasa Progression
+432,171	Button#1009	Vimsottari Dasa Progression
+432,199	Button#1011	Yogini Dasa Progression
+432,226	Button#1010	Kalachakra Dasa Progression
+620,228	Button#1012	Bhrigu Pada Progression based on above varga
+953,119	LV	Special tara (lagna) | Meaning | Nakshatra | Lord
+953,119	LV	Janma | Existence | Hast | Moon
+953,119	LV	Karma | Work | Abhi | Sun
+953,119	LV	Samudayika | Collective | Bhar | Venus
+953,119	LV	Sanghatika | Social | Reva | Mercury
+953,119	LV	Jaati | Family | Visa | Jupiter
+953,119	LV	Naidhana | Death | Mool | Ketu
+953,119	LV	Desa | Nation | Dhan | Mars
+953,119	LV	Abhisheka | Coronation | UPha | Sun
+953,119	LV	Aadhaana | Kindling | Krit | Sun
+953,119	LV	Vainasika | Destructive | Ardr | Rahu
+953,119	LV	Maanasa | Mental | Asre | Mercury
+423,117	Static	Progressions
+423,117	Static	Prasna (Horary)
+423,117	Static	Panchanga
+423,117	Static	Laghu Parasari
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

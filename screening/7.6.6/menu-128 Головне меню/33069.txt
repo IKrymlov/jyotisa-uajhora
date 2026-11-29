@@ -1,0 +1,84 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d02a7	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+426,119	LV	Lagna | 7 Cn 22' 07.21" | Push | 2 | Cn | Vi
+426,119	LV	Sun - BK | 22 Ge 53' 25.53" | Puna | 1 | Ge | Ar
+426,119	LV	Moon - PK | 21 Ta 48' 44.84" | Rohi | 4 | Ta | Cn
+426,119	LV	Mars - DK | 19 Vi 36' 41.64" | Hast | 3 | Vi | Ge
+426,119	LV	Mercury - MK | 21 Ge 55' 57.78" | Puna | 1 | Ge | Ar
+426,119	LV	Jupiter - AmK | 24 Vi 10' 36.87" | Chit | 1 | Vi | Le
+426,119	LV	Venus - GK | 20 Cn 45' 19.21" | Asre | 2 | Cn | Cp
+426,119	LV	Saturn - AK | 27 Ar 50' 49.64" | Krit | 1 | Ar | Sg
+426,119	LV	Rahu | 10 Sg 28' 07.94" | Mool | 4 | Sg | Cn
+426,119	LV	Ketu | 10 Ge 28' 07.94" | Ardr | 2 | Ge | Cp
+426,119	LV	Uranus | 22 Ta 01' 57.78" | Rohi | 4 | Ta | Cn
+426,119	LV	Neptune | 16 Pi 52' 34.61" | Reva | 1 | Pi | Sg
+426,119	LV	Pluto (R) | 15 Cp 29' 55.61" | Srav | 2 | Cp | Ta
+426,119	LV	Maandi | 27 Li 52' 24.44" | Visa | 3 | Li | Ge
+426,119	LV	Gulika | 16 Li 45' 12.15" | Swat | 4 | Li | Pi
+426,119	LV	Bhava Lagna | 8 Cn 58' 57.73" | Push | 2 | Cn | Vi
+426,119	LV	Hora Lagna | 25 Cn 07' 03.82" | Asre | 3 | Cn | Aq
+426,119	LV	Ghati Lagna | 13 Vi 31' 22.08" | Hast | 2 | Vi | Ta
+426,119	LV	Vighati Lagna | 15 Ta 32' 53.38" | Rohi | 2 | Ta | Ta
+426,119	LV	Varnada Lagna | 7 Li 22' 07.21" | Swat | 1 | Li | Sg
+426,119	LV	Sree Lagna | 26 Ta 18' 17.86" | Mrig | 1 | Ta | Le
+426,119	LV	Pranapada Lagna | 15 Vi 35' 27.27" | Hast | 2 | Vi | Ta
+426,119	LV	Indu Lagna | 21 Pi 48' 44.84" | Reva | 2 | Pi | Cp
+426,119	LV	Bhrigu Bindu | 1 Pi 08' 26.39" | PBha | 4 | Pi | Cn
+426,119	LV	Dhooma | 6 Sc 13' 25.53" | Anu | 1 | Sc | Le
+426,119	LV	Vyatipata | 23 Le 46' 34.47" | PPha | 4 | Le | Sc
+426,119	LV	Parivesha | 23 Aq 46' 34.47" | PBha | 2 | Aq | Ta
+426,119	LV	Indra Chapa | 6 Ta 13' 25.53" | Krit | 3 | Ta | Aq
+426,119	LV	Upaketu | 22 Ta 53' 25.53" | Rohi | 4 | Ta | Cn
+426,119	LV	Kaala | 11 Sg 48' 07.48" | Mool | 4 | Sg | Cn
+426,119	LV	Mrityu | 25 Cn 50' 18.57" | Asre | 3 | Cn | Aq
+426,119	LV	Artha Prahara | 18 Le 44' 51.10" | PPha | 2 | Le | Vi
+426,119	LV	Yama Ghantaka | 12 Vi 11' 40.21" | Hast | 1 | Vi | Ar
+426,119	LV	Prana Sphuta | 23 Aq 35' 48.18" | PBha | 2 | Aq | Ta
+426,119	LV	Deha Sphuta | 11 Sg 15' 10.86" | Mool | 4 | Sg | Cn
+426,119	LV	Mrityu Sphuta | 20 Ar 09' 50.59" | Bhar | 3 | Ar | Li
+426,119	LV	Sookshma TriSphuta | 25 Sc 00' 49.63" | Jye | 3 | Sc | Aq
+426,119	LV	Tithi Sphuta | 28 Aq 55' 19.31" | PBha | 3 | Aq | Ge
+426,119	LV	Yoga Sphuta (Sun-Moon) | 14 Le 42' 10.37" | PPha | 1 | Le | Le
+426,119	LV	Rahu Tithi Sphuta | 17 Vi 34' 42.41" | Hast | 3 | Vi | Ge
+426,119	LV	Kshetra Sphuta | 5 Ta 36' 03.35" | Krit | 3 | Ta | Aq
+426,119	LV	Beeja Sphuta | 7 Ar 49' 21.61" | Aswi | 3 | Ar | Ge
+426,119	LV	TriSphuta | 15 Pi 56' 04.20" | UBha | 4 | Pi | Sc
+426,119	LV	ChatusSphuta | 8 Ge 49' 29.72" | Ardr | 1 | Ge | Sg
+426,119	LV	PanchaSphuta | 19 Aq 17' 37.66" | Sata | 4 | Aq | Pi
+426,119	LV	V2 | 7 Cp 22' 07.21" | USha | 4 | Cp | Vi
+426,119	LV	V3 | 7 Aq 22' 07.21" | Sata | 1 | Aq | Sg
+426,119	LV	V4 | 7 Ta 22' 07.21" | Krit | 4 | Ta | Ta
+426,119	LV	V5 | 7 Ge 22' 07.21" | Ardr | 1 | Ge | Ar
+426,119	LV	V6 | 7 Vi 22' 07.21" | UPha | 4 | Vi | Ta
+426,119	LV	V7 | 7 Li 22' 07.21" | Swat | 1 | Li | Sg
+426,119	LV	V8 | 7 Cp 22' 07.21" | USha | 4 | Cp | Vi
+426,119	LV	V9 | 7 Aq 22' 07.21" | Sata | 1 | Aq | Sg
+426,119	LV	V10 | 7 Ta 22' 07.21" | Krit | 4 | Ta | Ta
+426,119	LV	V11 | 7 Ge 22' 07.21" | Ardr | 1 | Ge | Ar
+426,119	LV	V12 | 7 Vi 22' 07.21" | UPha | 4 | Vi | Ta
+426,119	LV	Kunda | 26 Aq 51' 43.61" | PBha | 3 | Aq | Ge
+426,119	LV	Yoga Sphuta | 18 Sc 02' 10.37" | Jye | 1 | Sc | Sg
+426,119	LV	Avayoga Sphuta | 24 Ta 42' 10.37" | Mrig | 1 | Ta | Le
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Sorry, cannot do now
+# DIALOG CONTROLS
+0,0	#32770	Sorry, cannot do now
+318,107	Button#2	ОК
+14,49	Static	Previous/next lifecycle chart is cast only when we are in the natal chart mode. Return to the natal chart mode and try again.

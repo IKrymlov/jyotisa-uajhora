@@ -1,0 +1,94 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:31c0f49	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+423,117	Static	Ashtakavarga
+426,119	LV	Planet | Shadbala | In rupas | % Strength | IshtaPhala | KashtaPhala
+426,119	LV	Sun | 455.64 | 7.59 | 151.88 | 42.97 | 12.87
+426,119	LV	Moon | 411.26 | 6.85 | 114.24 | 17.51 | 21.11
+426,119	LV	Mars | 524.70 | 8.74 | 174.90 | 13.22 | 34.65
+426,119	LV	Mercury | 431.53 | 7.19 | 102.75 | 14.12 | 42.93
+426,119	LV	Jupiter | 339.10 | 5.65 | 86.95 | 30.85 | 23.62
+426,119	LV	Venus | 362.97 | 6.05 | 109.99 | 37.66 | 21.56
+426,119	LV	Saturn | 382.28 | 6.37 | 127.43 | 6.35 | 51.19
+426,302	LV	Vimsopaka | Dasa Varga (10) | Shodasa Varga (16) | Sapta Varga (7) | Shad Varga (6)
+426,302	LV	Sun | 12.13  (60.63%) | 11.75  (58.75%) | 10.00  (50.00%) | 10.00  (50.00%)
+426,302	LV	Moon | 11.20  (56.00%) | 10.75  (53.75%) | 10.70  (53.50%) | 9.05  (45.25%)
+426,302	LV	Mars | 16.15  (80.75%) | 15.65  (78.25%) | 18.88  (94.38%) | 19.50  (97.50%)
+426,302	LV	Mercury | 12.75  (63.75%) | 13.55  (67.75%) | 8.82  (44.13%) | 10.05  (50.25%)
+426,302	LV	Jupiter | 12.17  (60.87%) | 11.93  (59.63%) | 14.05  (70.25%) | 13.80  (69.00%)
+426,302	LV	Venus | 13.65  (68.25%) | 14.05  (70.25%) | 13.60  (68.00%) | 13.30  (66.50%)
+426,302	LV	Saturn | 13.03  (65.13%) | 12.03  (60.13%) | 10.25  (51.25%) | 9.25  (46.25%)
+426,302	LV	Rahu | 13.42  (67.13%) | 12.90  (64.50%) | 11.05  (55.25%) | 11.40  (57.00%)
+426,302	LV	Ketu | 11.38  (56.88%) | 11.10  (55.50%) | 15.43  (77.13%) | 14.45  (72.25%)
+426,509	LV	Index & Type | Yoga | Brief definition of yoga | Results ascribed to yoga
+426,509	LV	1 Other popular | Subha | Benefics in 2nd and 12th houses | Good looks, eloquence and character
+426,509	LV	2 Other popular | Asubha | Malefics in 2nd and 12th houses | Desirous, sinful and enjoying the wealth of others
+426,509	LV	3 Other popular | Guru-Mangala | Jupiter and Mars together or in samasaptaka | Righteous and energetic
+426,509	LV	4 Other popular | Amala | Only benefics in 10th from lagna/Moon | Virtuous and has luxuries
+426,509	LV	5 Other popular | Parvata | kendras have benefics, 7th and 8th have no malefics | Fortunate, charitable, eloquent, easy-going, famous
+426,509	LV	6 Other popular | Kaahala | Jupiter and 4th lord in mutual kendras, strong lagna lord | Strong, bold, cunning, leads a large army
+426,509	LV	7 Other popular | Kaahala | The 4th lord is in own/exaltation sign and the 10th lord joins him | Strong, bold, cunning, leads a large army
+426,509	LV	8 Other popular | Chaamara | Lagna lord exalted in a kendra and aspected by Jupiter | Long-lived, scholarly, eloquent, learned in many arts
+426,509	LV	9 Other popular | Chaamara | Two benefics in 7th, 9th and 10th | Long-lived, scholarly, eloquent, learned in many arts
+426,509	LV	10 Other popular | Sankha | The 5th and 6th lords in mutual kendras, strong lagna lord | Wealth, good spouse and children, kind, pious, intelligent, long-lived
+426,509	LV	11 Other popular | Sankha | Lagna lord and 10th lord together in a movable sign, strong 9th lord | Wealth, good spouse and children, kind, pious, intelligent, long-lived
+426,509	LV	12 Other popular | Bheri | Strong 9th lord and planets in 1st, 2nd, 7th and 12th houses | Wealth, good spouse and children, fame, character, virtuous, religious
+426,509	LV	13 Other popular | Bheri | Jupiter, Venus and lagna lord in mutual kendras, strong 9th lord | Wealth, good spouse and children, fame, character, virtuous, religious
+426,509	LV	14 Other popular | Mridanga | Planets in own/exaltation sign in kendras/konas and strong lagna lord | King or an equal and happy
+426,509	LV	15 Other popular | Sreenatha | The 7th lord exalted in 10th, 10th lord with 9th lord | A great king equal to Indra (king of Gods)
+426,509	LV	16 Other popular | Matsya | Benefics in 1st and 9th, non-empty 5th, malefics in 4th and 8th | Kind, intelligent, seer, astrologer
+426,509	LV	17 Other popular | Koorma | Benefics in 5th/6th/7th in own/exaltation/friendly signs, malefics in 1st/3rd/11th in own/exaltation signs | King, pious, happy, helpful and famous
+426,509	LV	18 Other popular | Khadga | Lagna lord in a kendra/kona, 2nd lord in 9th, 9th lord in 2nd | Skillfull, learned, wealthy, happy, fortunate, intelligent, mighty
+426,509	LV	19 Other popular | Kusuma | Fixed lagna, Venus in a kendra, Moon in a kona with a benefic, Saturn in 10th | King or an equal, charitable, endowed with pleasures and happiness
+426,509	LV	20 Other popular | Kalanidhi | Jupiter in 2nd conjoined or aspected by Mercury and Venus | Character, happiness, health, wealth, learning, respect
+426,509	LV	21 Other popular | Kalpadruma/Parijata | Lagna lord, his disposior, latter's rasi & navamsa dispositors are all in own/exaltation sign or kendra/kona | King, principled, warrior, prosperous, strong, kind
+426,509	LV	22 Other popular | Lagnaadhi | Benefics and no malefics in 7th and 8th | A great person, learned and happy
+426,509	LV	23 Other popular | Kulavardhana | All planets in the 5th house from lagna or Moon or Sun | Happy, wealthy and brings name to lineage and community
+426,509	LV	24 Other popular | Go | Lagna lord exalted, Jupiter in moolatrikona with 2nd lord | Wealthy, respected, from a good family
+426,509	LV	25 Other popular | Vidyut | The 11th lord in exaltation with Venus in a kendra from lagna lord | Wealthy, pleasure-loving, charitable
+426,509	LV	26 Other popular | Chaapa | The 4th lord in 10th, the 10th lord in 4th, exalted lagna lord | Works for a king, commands a lot of wealth
+426,509	LV	27 Other popular | Pushkala | Lagna lord and Moon together, their dispositor in a kendra or own/adhimitra sign, lagna occupied | Eloquent, wealthy, famous, respected by kings
+426,509	LV	28 Other popular | Makuta | Jupiter in 9th from 9th lord, benefic in 9th from Jupiter, Saturn in 10th | Powerful leader of men, manages unruly activities
+426,509	LV	29 Other popular | Jaya | Exalted 10th lord and debilitated 6th lord | Happy, successful, victorious over enemies, long-lived
+426,509	LV	30 Other popular | Harsha | The 6th lord in the 6th house | Happy, strong, good-natured, invincible
+426,509	LV	31 Other popular | Sarala | The 8th lord in the 8th house | Long-lived, fearless, learned, celebrated, prosperous
+426,509	LV	32 Other popular | Vimala | The 12th lord in the 12th house | Noble, frugal, happy and independent
+426,509	LV	33 Other popular | Tapaswi | Venus, Saturn and Ketu together or aspecting each other | Tapas (austere pursuit), a dedicated and selfless pursuit
+426,509	LV	34 Other popular | Tapaswi | Venus, Saturn and Ketu in mutual konas | Tapas (austere pursuit), a dedicated and selfless pursuit
+426,509	LV	35 Other popular | Sadhu | Only benefics in the 3rd and 6th from AL | A saintly person
+426,509	LV	36 Other popular | Hari | Benefics in 2nd, 12th and 8th from the 2nd lord | Happy, learned, blessed with wealth and children
+426,509	LV	37 Other popular | Hara | Benefics in 4th, 9th and 8th from the 7th lord | Happy, learned, blessed with wealth and children
+426,509	LV	38 Other popular | Brahma | Benefics in 4th, 10th and 11th from the 1st lord | Happy, learned, blessed with wealth and children
+426,509	LV	39 Other popular | Brahma (2) | Jupiter, Venus, Mercury in kendras from 9th lord, 11th lord, 1st/10th lord (respectively) | Happy, learned, blessed with wealth and children
+426,509	LV	40 Other popular | Vishnu | The 9th lord, 10th lord and navamsa lord of 9th lord conjoin in 2nd | Fortunate, learned, long-lived, liked by kings, worshipper of Vishnu
+426,509	LV	41 Other popular | Siva | The 5th lord in 9th, 9th lord in 10th, 10th lord in 5th | Wise, virtuous, conqueror, army chief or businessman
+426,509	LV	42 Other popular | Trilochana | Sun, Moon and Mars in mutual konas | Victorious over enemies, wealthy, intelligent, long-lived
+426,509	LV	43 Other popular | Gouri | Navamsa lord of 10th lord is exalted in 10th with lagna lord | Virtuous, religious, happy, from a respectable family
+426,509	LV	44 Other popular | Chandika | Fixed lagna aspected by 6th lord, Sun joining navamsa lords of 6th and 9th lords | Aggressive, charitable, wealthy, famous, long-lived
+426,509	LV	45 Other popular | Lakshmi | The 9th lord in a kendra in own/exaltation sign, strong lagna lord | Wealth, good looks, character, fame, many children
+426,509	LV	46 Other popular | Saarada | Merc/Jup in a kona from Moon, Mars in 11th, Sun in Leo, Merc in a quad, 10th lord in 5th | Happy, learned, principled, wealth, good spouse and children, liked by kings, tapaswi
+426,509	LV	47 Other popular | Bhaarathi | Navamsa dispositor of 2nd lord is exalted and joins 9th lord | Intelligent, religious, good-looking, famous
+426,509	LV	48 Other popular | Bhaarathi | Navamsa dispositor of 5th lord is exalted and joins 9th lord | Intelligent, religious, good-looking, famous
+426,509	LV	49 Other popular | Bhaarathi | Navamsa dispositor of 11th lord is exalted and joins 9th lord | Intelligent, religious, good-looking, famous
+426,509	LV	50 Other popular | Saraswati | Mercury, Jupiter and Venus in kendras/konas/2nd, Jupiter in own/exaltation/friendly sign | Very learned, skillful, intelligent, famous, praised
+426,509	LV	51 Other popular | Amsavatara | Jupiter, Venus and exalted Saturn in kendras | Unsullied reputation, king or an equal, learned, pleasure-loving
+426,509	LV	52 Other popular | Devendra | Fixed lagna, exchange between 2nd, 10th lords and also 1st, 11th lords | Handsome, romantic, famous, leader of men, long-lived
+426,509	LV	53 Other popular | Indra | The 5th lord in 11th, the 11th lord in 5th with Moon | Bold, famous and long-lived
+426,509	LV	54 Other popular | Ravi | Sun in 10th, 10th lord in 3rd with Saturn | Learned, passionate and respected by kings
+426,509	LV	55 Other popular | Bhaaskara | Sun in 2nd, Mercury in 3rd and Jupiter in 5th/9th, all from Moon | Wealthy, valorous, aristocratic, learned in sastras, astrology and music
+426,509	LV	56 Other popular | Vasumati | Many benefics in upachayas | Abundant wealth
+426,509	LV	57 Other popular | Gandharva | Exalted Sun, Moon in 9th, 10th lord in a kona from 7th, lagna lord conjoined/aspected by Jupiter | Skillful and famous in fine arts
+423,117	Static	Other strengths
+423,117	Static	Bar graphs
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

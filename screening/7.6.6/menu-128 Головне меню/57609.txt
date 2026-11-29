@@ -1,0 +1,17 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:f042b	Jagannatha Hora - Untitled
+8,918	msctls_statusbar32#59393	Page 1
+11,34	Button#58116	&Print...
+80,34	Button#58114	&Next Page
+149,34	Button#58115	Pre&v Page
+218,34	Button#58113	&Two Page
+287,34	Button#58117	Zoom &In
+356,34	Button#58118	Zoom &Out
+425,34	Button#58112	&Close
+# DIALOG Enter the chart title
+# DIALOG CONTROLS
+0,0	#32770	Enter the chart title
+3,42	Static	Please enter the chart title. This will be inserted in the middle of the chart.
+138,148	Button#1	OK
+236,148	Button#2	Cancel

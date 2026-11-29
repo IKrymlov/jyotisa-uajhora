@@ -1,0 +1,45 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:9009d	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+424,117	LV	Body/Cusp | Nakshatra lord | Sub lord | Prati-sub | Sookshma-sub | Praana-sub | Deha-sub
+424,117	LV	As | Mo | Ju | Me | Ju | Ve | Ju
+424,117	LV	Su | Me | Ve | Ju | Sa | Ke | Sa
+424,117	LV	Mo | Ke | Ju | Me | Sa | Sa | Me
+424,117	LV	Ma | Ke | Ve | Ke | Sa | Me | Ju
+424,117	LV	Me | Ke | Sa | Sa | Ke | Sa | Ju
+424,117	LV	Ju | Ju | Ra | Ve | Ve | Ve | Me
+424,117	LV	Ve | Ma | Ve | Ke | Mo | Mo | Mo
+424,117	LV	Sa | Su | Ma | Ra | Me | Sa | Ra
+424,117	LV	Ra | Me | Ma | Ve | Sa | Me | Su
+424,117	LV	Ke | Ma | Ma | Ve | Sa | Me | Su
+424,117	LV	Ur | Mo | Ve | Mo | Sa | Ma | Ma
+424,117	LV	Ne | Me | Me | Me | Me | Ju | Ke
+424,117	LV	Pl | Mo | Sa | Ra | Mo | Sa | Sa
+424,117	LV	1st house | Mo | Ju | Me | Ju | Ve | Ju
+424,117	LV	2nd house | Ra | Ke | Ke | Su | Ve | Ve
+424,117	LV	3rd house | Sa | Ra | Ve | Ra | Sa | Me
+424,117	LV	4th house | Ve | Ve | Ra | Ra | Ke | Ve
+424,117	LV	5th house | Mo | Ju | Sa | Mo | Ve | Ra
+424,117	LV	6th house | Ra | Ke | Ke | Su | Ve | Ve
+424,117	LV	7th house | Sa | Ra | Su | Ve | Ke | Ju
+424,117	LV	8th house | Ve | Ve | Ra | Ma | Ke | Ra
+424,117	LV	9th house | Mo | Ju | Sa | Mo | Ve | Ra
+424,117	LV	10th house | Ra | Me | Sa | Sa | Me | Sa
+424,117	LV	11th house | Sa | Ra | Ve | Ra | Sa | Me
+424,117	LV	12th house | Ve | Ve | Ra | Ma | Ke | Ra
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

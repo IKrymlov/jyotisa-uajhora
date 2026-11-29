@@ -1,0 +1,42 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:180036f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+426,119	LV	Body | In Pushkaramsa? | In Pushkara Bhaga? | From Pushkara Bhaga Center
+426,119	LV	Sun | - | - | 12.0185 deg
+426,119	LV	Moon | - | - | 12.2129 deg
+426,119	LV	Mars | - | - | 17.5334 deg
+426,119	LV	Mercury | - | - | 11.0497 deg
+426,119	LV	Jupiter | Yes | - | 7.8754 deg
+426,119	LV	Venus | - | - | 13.7051 deg
+426,119	LV	Saturn | Yes | - | 8.0573 deg
+426,119	LV	Rahu | - | - | 13.4654 deg
+426,119	LV	Ketu | - | - | 10.4654 deg
+426,119	LV	Maandi | - | - | 9.3147 deg
+426,119	LV	Lagna | Yes | - | 6.1052 deg
+426,119	LV	2nd house | - | - | 9.0434 deg
+426,119	LV	3rd house | - | - | 3.8080 deg
+426,119	LV	4th house | - | - | 8.3406 deg
+426,119	LV	5th house | Yes | - | 0.8080 deg
+426,119	LV	6th house | - | - | 4.0434 deg
+426,119	LV	7th house | - | - | 6.1052 deg
+426,119	LV	8th house | - | - | 6.0434 deg
+426,119	LV	9th house | Yes | - | 0.8080 deg
+426,119	LV	10th house | - | - | 3.3406 deg
+426,119	LV	11th house | - | - | 6.8080 deg
+426,119	LV	12th house | - | - | 4.0434 deg
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

@@ -1,0 +1,40 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:5eb068f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+423,117	Static	Angular Return
+423,117	Static	Progressions
+514,239	Button#1001	Prasna-108 Mode
+451,125	Button#1000	Back to Natal Chart
+439,151	Static	Must click this at the end
+432,190	Static	(1) Prasna-108 mode: Enter a number between 1 and 108 (inclusive). This will fix the rasi and navamsa of Prasna Lagna (PLag).
+447,239	Edit#100	1
+514,328	Button#1004	Prasna-249 Mode (KP)
+432,280	Static	(2) Prasna-249 mode (KP): Enter a number between 1 and 249 (inclusive). This will fix the rasi, nakshatra and sub of Prasna Lagna (PLag).
+447,328	Edit#101	1
+696,206	Button#202	[x] Leave lagna as it is and show Prasna Lagna (PLag) as a separate body
+696,167	Button#201	Just replace lagna with Prasna Lagna derived from the number chosen.
+687,150	Button	Which Lagna
+717,335	Static	Years (of 365.24219 days):
+804,332	Edit#102	0
+717,366	Static	Plus days:
+804,358	Edit#103	30
+717,293	Button#1002	Compress dasas of the prasna chart to the following duration
+687,271	Button	Dasa Compression
+514,442	Button#1012	Nadi Prasna Mode
+432,369	Static	(3) Nadi Prasna Mode: Enter a number between 1 and 1800 (inclusive). This will fix the rasi and nadi of Prasna Lagna (PLag). If your nadi calculation option is "Chandra Kala Nadi", this will fix the shodasa vargas of Prasna Lagna.
+447,442	Edit#1006	1
+423,117	Static	Prasna (Horary)
+423,117	Static	Panchanga
+423,117	Static	Laghu Parasari
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

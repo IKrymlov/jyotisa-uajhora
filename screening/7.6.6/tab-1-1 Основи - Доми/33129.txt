@@ -1,0 +1,32 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:19c02e9	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+424,117	LV	House | Start | Cusp | End | Planets in it
+424,117	LV	1st | 0 Vi 00' 00.00" | 15 Vi 00' 00.00" | 0 Li 00' 00.00" | As
+424,117	LV	2nd | 0 Li 00' 00.00" | 15 Li 00' 00.00" | 0 Sc 00' 00.00" | 
+424,117	LV	3rd | 0 Sc 00' 00.00" | 15 Sc 00' 00.00" | 0 Sg 00' 00.00" | Ju, Ra
+424,117	LV	4th | 0 Sg 00' 00.00" | 15 Sg 00' 00.00" | 0 Cp 00' 00.00" | 
+424,117	LV	5th | 0 Cp 00' 00.00" | 15 Cp 00' 00.00" | 0 Aq 00' 00.00" | Pl
+424,117	LV	6th | 0 Aq 00' 00.00" | 15 Aq 00' 00.00" | 0 Pi 00' 00.00" | Ve
+424,117	LV	7th | 0 Pi 00' 00.00" | 15 Pi 00' 00.00" | 0 Ar 00' 00.00" | Su, Ne
+424,117	LV	8th | 0 Ar 00' 00.00" | 15 Ar 00' 00.00" | 0 Ta 00' 00.00" | Mo, Ma, Me, Sa
+424,117	LV	9th | 0 Ta 00' 00.00" | 15 Ta 00' 00.00" | 0 Ge 00' 00.00" | Ke, Ur
+424,117	LV	10th | 0 Ge 00' 00.00" | 15 Ge 00' 00.00" | 0 Cn 00' 00.00" | 
+424,117	LV	11th | 0 Cn 00' 00.00" | 15 Cn 00' 00.00" | 0 Le 00' 00.00" | 
+424,117	LV	12th | 0 Le 00' 00.00" | 15 Le 00' 00.00" | 0 Vi 00' 00.00" | 
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

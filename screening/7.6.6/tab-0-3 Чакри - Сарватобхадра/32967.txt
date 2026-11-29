@@ -1,0 +1,36 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1aa02ef	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
+# DIALOG Select a house
+# DIALOG CONTROLS
+0,0	#32770	Select a house
+18,75	ComboBox#1029	1st
+176,75	ComboBox#1028	Lagna
+161,107	ComboBox#1030	Rasi
+3,42	Static	House to be highlighted as a special point
+86,164	Button#1	OK
+192,164	Button#2	Cancel
+116,75	Static	from
+29,109	Static	in the divisional chart

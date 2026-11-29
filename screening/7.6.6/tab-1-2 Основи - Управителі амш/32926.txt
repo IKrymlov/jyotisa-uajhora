@@ -1,0 +1,79 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:d0034b	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-30
+424,117	LV	Lagna | 15 | 3 | Indra
+424,117	LV	Sun | 21 | 2 | Vaayu
+424,117	LV	Moon | 9 | 2 | Vaayu
+424,117	LV	Mars | 3 | 1 | Agni
+424,117	LV	Mercury | 10 | 2 | Vaayu
+424,117	LV	Jupiter (R) | 3 | 5 | Varuna
+424,117	LV	Venus | 5 | 1 | Agni
+424,117	LV	Saturn | 29 | 5 | Varuna
+424,117	LV	Rahu | 24 | 2 | Vaayu
+424,117	LV	Ketu | 24 | 2 | Vaayu
+424,117	LV	Uranus | 22 | 2 | Vaayu
+424,117	LV	Neptune | 17 | 3 | Indra
+424,117	LV	Pluto | 18 | 3 | Indra
+424,117	LV	Bhava Lagna | 18 | 3 | Indra
+424,117	LV	Hora Lagna | 15 | 3 | Indra
+424,117	LV	Ghati Lagna | 6 | 4 | Kubera
+424,117	LV	Vighati Lagna | 24 | 2 | Vaayu
+424,117	LV	Pranapada Lagna | 24 | 2 | Vaayu
+424,117	LV	Sree Lagna | 29 | 5 | Varuna
+424,117	LV	Indu Lagna | 9 | 4 | Kubera
+424,117	LV	Bhrigu Bindu | 2 | 1 | Agni
+424,117	LV	Kunda | 14 | 3 | Indra
+424,117	LV	Dhooma | 4 | 1 | Agni
+424,117	LV	Vyatipata | 27 | 1 | Agni
+424,117	LV	Parivesha | 27 | 1 | Agni
+424,117	LV	Indra Chapa | 4 | 1 | Agni
+424,117	LV	Upaketu | 21 | 4 | Kubera
+424,117	LV	Kaala | 5 | 5 | Varuna
+424,117	LV	Mrityu | 18 | 3 | Indra
+424,117	LV	Artha Prahara | 10 | 4 | Kubera
+424,117	LV	Yama Ghantaka | 4 | 1 | Agni
+424,117	LV	Maandi | 23 | 2 | Vaayu
+424,117	LV	Gulika | 12 | 4 | Kubera
+424,117	LV	Prana Sphuta | 25 | 4 | Kubera
+424,117	LV	Deha Sphuta | 18 | 3 | Indra
+424,117	LV	Mrityu Sphuta | 12 | 4 | Kubera
+424,117	LV	Sookshma TriSphuta | 25 | 2 | Vaayu
+424,117	LV	Tithi Sphuta | 18 | 3 | Indra
+424,117	LV	Yoga Sphuta (Sun-Moon) | 29 | 1 | Agni
+424,117	LV	Rahu Tithi Sphuta | 4 | 1 | Agni
+424,117	LV	Kshetra Sphuta | 14 | 3 | Indra
+424,117	LV	Beeja Sphuta | 28 | 5 | Varuna
+424,117	LV	TriSphuta | 5 | 5 | Varuna
+424,117	LV	ChatusSphuta | 25 | 4 | Kubera
+424,117	LV	PanchaSphuta | 19 | 4 | Kubera
+424,117	LV	Yoga Sphuta | 3 | 5 | Varuna
+424,117	LV	Avayoga Sphuta | 9 | 4 | Kubera
+424,117	LV	Varnada Lagna | 15 | 3 | Indra
+424,117	LV	V2 | 15 | 3 | Indra
+424,117	LV	V3 | 15 | 3 | Indra
+424,117	LV	V4 | 15 | 3 | Indra
+424,117	LV	V5 | 15 | 3 | Indra
+424,117	LV	V6 | 15 | 3 | Indra
+424,117	LV	V7 | 15 | 3 | Indra
+424,117	LV	V8 | 15 | 3 | Indra
+424,117	LV	V9 | 15 | 3 | Indra
+424,117	LV	V10 | 15 | 3 | Indra
+424,117	LV	V11 | 15 | 3 | Indra
+424,117	LV	V12 | 15 | 3 | Indra
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

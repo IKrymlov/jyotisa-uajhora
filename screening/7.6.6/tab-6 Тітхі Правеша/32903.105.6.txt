@@ -1,0 +1,77 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:23602a7	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+435,125	Button#1001	Back to Natal Chart
+453,172	Button#1000	Find Tithi Pravesha Chart
+488,219	Edit#100	2026
+488,250	ComboBox#1003	None
+509,276	Edit#101	0
+453,328	Button#1004	Find Tithi Pravesha Chart
+446,377	ComboBox#1005	Annual chart
+566,377	ComboBox#1006	before
+476,426	ComboBox#1007	June
+552,424	Edit#102	15
+600,424	Edit#103	2026
+479,466	Edit#1008	12
+539,466	Edit#1009	0
+600,466	Edit#1010	0
+500,509	Edit#1020	5
+554,509	Edit#1021	30
+605,510	ComboBox#1079	East of GMT
+620,254	Button#1018	Tithi Ashtottari dasa
+620,325	Button#1017	Narayana dasa
+620,348	Button#1019	Mixed TP-Natal Chart
+437,223	Static	Year:
+435,254	Static	Month:
+453,195	Static	Use the data below
+423,150	Static	Must click this at the end
+620,197	Static	You can go to other views and see dasas, strengths etc of this TP chart. For convenience, some links are given below.
+431,271	Button#1002	Daily chart: Enter 1-30
+612,176	Button	Links
+498,309	Static	OR
+453,353	Static	Edit data and click
+429,176	Static	(1)
+429,332	Static	(2)
+588,429	Static	,
+483,413	Static	Month
+554,411	Static	Date
+603,410	Static	Year
+431,470	Static	Time:
+527,470	Static	:
+588,470	Static	:
+431,514	Static	Time Zone:
+503,496	Static	Hour
+542,514	Static	:
+560,496	Static	Min
+431,427	Static	Date:
+483,452	Static	Hour
+543,452	Static	Min
+605,452	Static	Sec
+627,151	ComboBox#1011	Tithi Pravesha
+630,120	Static	Select which Pravesha chart you want.
+620,302	Button#1023	Yoga Vimsottari dasa
+620,278	Button#1014	Vimsottari dasa
+1015,548	LV	Special tara (Moon) | Meaning | Nakshatra | Lord
+1015,548	LV	Janma | Existence | Aswi | Ketu
+1015,548	LV	Karma | Work | Magh | Ketu
+1015,548	LV	Samudayika | Collective | Jye | Mercury
+1015,548	LV	Sanghatika | Social | Visa | Jupiter
+1015,548	LV	Jaati | Family | Rohi | Moon
+1015,548	LV	Naidhana | Death | Puna | Jupiter
+1015,548	LV	Desa | Nation | UPha | Sun
+1015,548	LV	Abhisheka | Coronation | Reva | Mercury
+1015,548	LV	Aadhaana | Kindling | Mool | Ketu
+1015,548	LV	Vainasika | Destructive | Abhi | Sun
+1015,548	LV	Maanasa | Mental | Sata | Rahu
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

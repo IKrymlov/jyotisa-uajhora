@@ -1,0 +1,85 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:33e033f	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+423,117	Static	Angular Return
+618,127	Button#1001	Varga Based Progression
+432,127	Button#1000	Back to Natal Chart
+426,150	Static	Must click this at the end
+437,304	Static	Date:
+509,291	Static	Month
+480,304	ComboBox#1003	June
+603,290	Static	Date
+585,303	Edit#100	15
+650,308	Static	,
+680,290	Static	Year
+662,303	Edit#101	2026
+437,351	Static	Time:
+501,335	Static	Hours
+485,348	Edit#1004	12
+557,353	Static	:
+581,335	Static	Minutes
+569,348	Edit#1005	0
+641,353	Static	:
+662,335	Static	Seconds
+653,348	Edit#1006	0
+632,150	Static	Sun's progression per year is one unit in the following varga chart:
+638,197	ComboBox#1007	Rasi
+434,379	Button#1002	Show a BIG Mixed Progressed-Natal Chart!
+434,254	Button#1008	SC Dasa Progression
+432,171	Button#1009	Vimsottari Dasa Progression
+432,199	Button#1011	Yogini Dasa Progression
+432,226	Button#1010	Kalachakra Dasa Progression
+620,228	Button#1012	Bhrigu Pada Progression based on above varga
+953,119	LV	Sahama name | Position | Nakshatra | Meaning of sahama
+953,119	LV	Punya Sahama | 2 Sc 22' 25.72" | Visa | Fortune, good deeds
+953,119	LV	Vidya Sahama | 26 Le 50' 11.78" | UPha | Learning
+953,119	LV	Yasas Sahama | 14 Li 51' 21.42" | Swat | Fame
+953,119	LV	Mitra Sahama | 5 Pi 02' 44.36" | UBha | Friend
+953,119	LV	Mahatmya Sahama | 14 Ar 00' 44.75" | Bhar | Greatness
+953,119	LV	Asha Sahama | 10 Sc 11' 45.16" | Anu | Hopes, desires
+953,119	LV	Samartha Sahama | 8 Vi 07' 17.35" | UPha | Enterprise
+953,119	LV	Bhratru Sahama | 18 Pi 40' 21.00" | Reva | Brother
+953,119	LV	Gaurava Sahama | 14 Li 51' 21.42" | Swat | Respect
+953,119	LV	Pitru Sahama | 22 Sc 38' 38.28" | Jye | Father
+953,119	LV	Rajya Sahama | 22 Sc 38' 38.28" | Jye | Kingdom
+953,119	LV	Matru Sahama | 18 Sg 05' 50.63" | PSha | Mother
+953,119	LV	Putra Sahama | 8 Ar 56' 33.56" | Aswi | Children
+953,119	LV	Jeeva Sahama | 10 Ar 32' 16.50" | Aswi | Life
+953,119	LV	Karma Sahama | 8 Vi 07' 17.35" | UPha | Activities (profession)
+953,119	LV	Roga Sahama | 20 Aq 55' 23.92" | PBha | Diseases
+953,119	LV	Kali Sahama | 14 Ar 15' 47.42" | Bhar | Misfortune
+953,119	LV	Sastra Sahama | 13 Li 31' 03.37" | Swat | Sciences
+953,119	LV	Bandhu Sahama | 15 Li 46' 06.29" | Swat | Relatives
+953,119	LV	Mrityu Sahama | 20 Li 55' 23.92" | Visa | Death
+953,119	LV	Paradesa Sahama | 24 Cp 24' 55.80" | Dhan | Foreign countries
+953,119	LV	Artha Sahama | 24 Ta 24' 55.80" | Mrig | Wealth
+953,119	LV	Paradara Sahama | 28 Cn 52' 53.85" | Asre | Adultery
+953,119	LV	Vanik Sahama | 13 Vi 26' 31.21" | Hast | Trade
+953,119	LV	Karyasiddhi Sahama | 10 Cp 39' 47.92" | Srav | Fructification of projects
+953,119	LV	Vivaha Sahama | 20 Ge 50' 34.31" | Puna | Marriage
+953,119	LV	Santapa Sahama | 4 Ar 52' 31.31" | Aswi | Sadness
+953,119	LV	Sraddha Sahama | 16 Cn 26' 00.73" | Push | Dedication
+953,119	LV	Preeti Sahama | 25 Le 44' 56.40" | PPha | Love, affection
+953,119	LV	Jadya Sahama | 13 Pi 51' 34.71" | UBha | Sluggishness
+953,119	LV	Vyapara Sahama | 19 Le 00' 52.34" | PPha | Business
+953,119	LV	Satru Sahama | 19 Le 00' 52.34" | PPha | Enemies
+953,119	LV	Jalapatana Sahama | 1 Cp 02' 52.61" | USha | Crossing ocean
+953,119	LV	Bandhana Sahama | 18 Pi 25' 18.34" | Reva | Imprisonment
+953,119	LV	Apamrityu Sahama | 26 Li 14' 37.78" | Visa | Untimely death (bad death)
+953,119	LV	Labha Sahama | 20 Cp 55' 23.92" | Srav | Gains
+423,117	Static	Progressions
+423,117	Static	Prasna (Horary)
+423,117	Static	Panchanga
+423,117	Static	Laghu Parasari
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

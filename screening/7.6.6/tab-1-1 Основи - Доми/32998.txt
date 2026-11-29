@@ -1,0 +1,32 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:19c02e9	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+424,117	LV	House | Start | Cusp | End | Planets in it
+424,117	LV	1st | 29 Le 31' 51.25" | 14 Vi 36' 18.75" | 29 Vi 31' 51.25" | As
+424,117	LV	2nd | 29 Vi 31' 51.25" | 14 Li 27' 23.75" | 29 Li 22' 56.26" | 
+424,117	LV	3rd | 29 Li 22' 56.26" | 14 Sc 18' 28.76" | 29 Sc 14' 01.26" | Ju, Ra
+424,117	LV	4th | 29 Sc 14' 01.26" | 14 Sg 09' 33.76" | 29 Sg 14' 01.26" | 
+424,117	LV	5th | 29 Sg 14' 01.26" | 14 Cp 18' 28.76" | 29 Cp 22' 56.26" | Pl
+424,117	LV	6th | 29 Cp 22' 56.26" | 14 Aq 27' 23.75" | 29 Aq 31' 51.25" | Ve
+424,117	LV	7th | 29 Aq 31' 51.25" | 14 Pi 36' 18.75" | 29 Pi 31' 51.25" | Su, Ne
+424,117	LV	8th | 29 Pi 31' 51.25" | 14 Ar 27' 23.75" | 29 Ar 22' 56.26" | Mo, Ma, Me, Sa
+424,117	LV	9th | 29 Ar 22' 56.26" | 14 Ta 18' 28.76" | 29 Ta 14' 01.26" | Ke, Ur
+424,117	LV	10th | 29 Ta 14' 01.26" | 14 Ge 09' 33.76" | 29 Ge 14' 01.26" | 
+424,117	LV	11th | 29 Ge 14' 01.26" | 14 Cn 18' 28.76" | 29 Cn 22' 56.26" | 
+424,117	LV	12th | 29 Cn 22' 56.26" | 14 Le 27' 23.75" | 29 Le 31' 51.25" | 
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min

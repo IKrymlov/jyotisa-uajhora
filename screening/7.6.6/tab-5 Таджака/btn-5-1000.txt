@@ -1,0 +1,102 @@
+# GDI
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1a10189	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+437,275	Static	Year:
+488,271	Edit#100	2026
+437,306	Static	Month:
+488,302	ComboBox#1003	None
+437,335	Static	Sixty-hour Period:
+527,330	ComboBox#1004	None
+437,362	Static	Five-hour Period:
+527,358	ComboBox#1005	None
+437,390	Static	25-min period:
+527,385	ComboBox#1006	None
+437,418	Static	2-min period:
+527,413	ComboBox#1007	None
+435,179	Button#1000	Find Tajaka Chart
+435,202	Static	Use the data below
+435,125	Button#1001	Back to Natal Chart
+423,150	Static	Must click this at the end
+611,314	Button#1002	Patyayini dasa
+603,128	Static	You can go to other views and see dasas, strengths etc of this Tajaka chart. For convenience, some links are given below.
+611,340	Button#1008	Mudda dasa
+611,288	Button#1017	Narayana dasa
+611,198	Button#1010	Pancha-vargeeya Bala
+611,223	Button#1011	Dwadasa-vargeeya Bala (12)
+611,249	Button#1015	Harsha Bala
+611,377	Button#1012	Show Mixed Tajaka-Natal Chart!
+435,221	Button#1014	Find Tajaka Sunrise Chart
+435,244	Static	Use the data below
+1015,548	LV	Body | Longitude | Nakshatra | Pada | Rasi | Navamsa
+1015,548	LV	Lagna | 8 Vi 04' 10.76" | UPha | 4 | Vi | Pi
+1015,548	LV	Sun - BK | 20 Pi 31' 06.60" | Reva | 2 | Pi | Cp
+1015,548	LV	Moon - MK | 17 Li 53' 31.30" | Swat | 4 | Li | Pi
+1015,548	LV	Mars - DK | 1 Pi 39' 03.67" | PBha | 4 | Pi | Cn
+1015,548	LV	Mercury - AK | 22 Aq 45' 32.38" | PBha | 1 | Aq | Ar
+1015,548	LV	Jupiter - AmK | 21 Ge 49' 07.32" | Puna | 1 | Ge | Ar
+1015,548	LV	Venus - GK | 11 Ar 44' 34.93" | Aswi | 4 | Ar | Cn
+1015,548	LV	Saturn - PK | 11 Pi 46' 47.24" | UBha | 3 | Pi | Li
+1015,548	LV	Rahu | 14 Aq 15' 55.13" | Sata | 3 | Aq | Aq
+1015,548	LV	Ketu | 14 Le 15' 55.13" | PPha | 1 | Le | Le
+1015,548	LV	Uranus | 4 Ta 42' 42.74" | Krit | 3 | Ta | Aq
+1015,548	LV	Neptune | 8 Pi 07' 54.71" | UBha | 2 | Pi | Vi
+1015,548	LV	Pluto | 11 Cp 03' 50.29" | Srav | 1 | Cp | Ar
+1015,548	LV	Maandi | 3 Ar 56' 48.65" | Aswi | 2 | Ar | Ta
+1015,548	LV	Gulika | 20 Pi 03' 05.38" | Reva | 2 | Pi | Cp
+1015,548	LV	Bhava Lagna | 10 Vi 26' 53.77" | Hast | 1 | Vi | Ar
+1015,548	LV	Hora Lagna | 0 Pi 50' 39.38" | PBha | 4 | Pi | Cn
+1015,548	LV	Ghati Lagna | 2 Le 01' 56.22" | Magh | 1 | Le | Ar
+1015,548	LV	Vighati Lagna | 7 Vi 58' 20.38" | UPha | 4 | Vi | Pi
+1015,548	LV	Varnada Lagna | 8 Le 04' 10.76" | Magh | 3 | Le | Ge
+1015,548	LV	Sree Lagna | 11 Cn 09' 15.97" | Push | 3 | Cn | Li
+1015,548	LV	Pranapada Lagna | 8 Cp 26' 18.83" | USha | 4 | Cp | Pi
+1015,548	LV	Indu Lagna | 17 Ta 53' 31.30" | Rohi | 3 | Ta | Ge
+1015,548	LV	Bhrigu Bindu | 16 Ge 04' 43.22" | Ardr | 3 | Ge | Aq
+1015,548	LV	Dhooma | 3 Le 51' 06.60" | Magh | 2 | Le | Ta
+1015,548	LV	Vyatipata | 26 Sc 08' 53.40" | Jye | 3 | Sc | Aq
+1015,548	LV	Parivesha | 26 Ta 08' 53.40" | Mrig | 1 | Ta | Le
+1015,548	LV	Indra Chapa | 3 Aq 51' 06.60" | Dhan | 4 | Aq | Sc
+1015,548	LV	Upaketu | 20 Aq 31' 06.60" | PBha | 1 | Aq | Ar
+1015,548	LV	Kaala | 22 Ta 50' 16.44" | Rohi | 4 | Ta | Cn
+1015,548	LV	Mrityu | 4 Cn 42' 28.76" | Push | 1 | Cn | Le
+1015,548	LV	Artha Prahara | 25 Cn 38' 09.90" | Asre | 3 | Cn | Aq
+1015,548	LV	Yama Ghantaka | 17 Le 17' 17.55" | PPha | 2 | Le | Vi
+1015,548	LV	Prana Sphuta | 0 Ge 23' 59.19" | Mrig | 3 | Ge | Li
+1015,548	LV	Deha Sphuta | 13 Le 11' 15.81" | Magh | 4 | Le | Cn
+1015,548	LV	Mrityu Sphuta | 10 Cp 52' 44.26" | Srav | 1 | Cp | Ar
+1015,548	LV	Sookshma TriSphuta | 24 Cn 27' 59.26" | Asre | 3 | Cn | Aq
+1015,548	LV	Tithi Sphuta | 27 Li 22' 24.70" | Visa | 3 | Li | Ge
+1015,548	LV	Yoga Sphuta (Sun-Moon) | 8 Li 24' 37.91" | Swat | 1 | Li | Sg
+1015,548	LV	Rahu Tithi Sphuta | 23 Aq 44' 48.53" | PBha | 2 | Aq | Ta
+1015,548	LV	Kshetra Sphuta | 11 Sg 21' 42.29" | Mool | 4 | Sg | Cn
+1015,548	LV	Beeja Sphuta | 24 Ge 04' 48.84" | Puna | 2 | Ge | Ta
+1015,548	LV	TriSphuta | 16 Pi 00' 47.45" | UBha | 4 | Pi | Sc
+1015,548	LV	ChatusSphuta | 6 Pi 31' 54.05" | UBha | 1 | Pi | Le
+1015,548	LV	PanchaSphuta | 20 Cp 47' 49.18" | Srav | 4 | Cp | Cn
+1015,548	LV	V2 | 8 Sc 04' 10.76" | Anu | 2 | Sc | Vi
+1015,548	LV	V3 | 8 Sg 04' 10.76" | Mool | 3 | Sg | Li
+1015,548	LV	V4 | 8 Pi 04' 10.76" | UBha | 2 | Pi | Cp
+1015,548	LV	V5 | 8 Ar 04' 10.76" | Aswi | 3 | Ar | Aq
+1015,548	LV	V6 | 8 Cn 04' 10.76" | Push | 2 | Cn | Ta
+1015,548	LV	V7 | 8 Le 04' 10.76" | Magh | 3 | Le | Ge
+1015,548	LV	V8 | 8 Sc 04' 10.76" | Anu | 2 | Sc | Vi
+1015,548	LV	V9 | 8 Sg 04' 10.76" | Mool | 3 | Sg | Li
+1015,548	LV	V10 | 8 Pi 04' 10.76" | UBha | 2 | Pi | Cp
+1015,548	LV	V11 | 8 Ar 04' 10.76" | Aswi | 3 | Ar | Aq
+1015,548	LV	V12 | 8 Cn 04' 10.76" | Push | 2 | Cn | Ta
+1015,548	LV	Kunda | 23 Li 38' 31.72" | Visa | 2 | Li | Ta
+1015,548	LV	Yoga Sphuta | 11 Cp 44' 37.91" | Srav | 1 | Cp | Ar
+1015,548	LV	Avayoga Sphuta | 18 Cn 24' 37.91" | Asre | 1 | Cn | Sg
+1015,548	LV	Muntha | 14 Ta 36' 18.75" | Rohi | 2 | Ta | Ta
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1049,55	ComboBox#33373	Day
+916,55	ComboBox#33302	Min
