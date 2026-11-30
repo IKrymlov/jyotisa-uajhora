@@ -1,0 +1,22 @@
+{
+ "etalon": "etalon-8.0",
+ "base": "8.0.0",
+ "alt": "7.6.6",
+ "from_alt": {
+  "tab-4-3": "Кореляція довгот: вада 8.0 (FIXJHORA.md розд. 9), вердикт 7.66",
+  "tab-8-1": "Прогресії: вердикт 7.66 (FIXJHORA.md розд. 10)"
+ },
+ "chart": "ref2030.jhd",
+ "base_exe_sha256": "3ddbe5fb0458ad1f0ad91b002c7efb8bba9f08891d3f46190aba97d570b17908",
+ "alt_exe_sha256": "aae674843ba85226f6acee953f8147cc5364bb9295ddc3ba5e71cd1a8f459ac6",
+ "base_started": "2026-11-28 22:49",
+ "alt_started": "2026-11-29 15:24",
+ "ini_same": false,
+ "screens": 760,
+ "screens_from_alt": 13,
+ "only_alt": 270,
+ "only_base": 5,
+ "png": 1409,
+ "txt": 758,
+ "script": "etc/v8.9/terms/tools/screening_etalon.py (jyotisa-uajhora)"
+}

@@ -1,0 +1,190 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxWnd42s id=13576 9,115 1705x802
+3,10	Many Vargas
+98,10	Mixed 2-Vargas
+209,10	Kalachakra
+291,10	Sarvatobhadra
+396,10	Kota Chakra
+484,10	Surya Kalanala
+593,10	Chandra Kalanala
+718,10	Sudarsana
+798,10	Shoola
+853,10	Tripataki
+## AfxFrameOrView42s id=13579 10,146 1705x770
+500,20	Aswi
+580,20	Bhar
+660,100	Krit
+660,180	Rohi
+660,260	Mrig
+660,340	Ardr
+660,420	Puna
+660,500	Push
+660,580	Asre
+580,660	Magh
+500,660	PPha
+420,660	UPha
+340,660	Hast
+260,660	Chit
+180,660	Swat
+100,660	Visa
+20,580	Anu
+20,500	Jye
+20,420	Mool
+20,340	PSha
+20,260	USha
+20,180	Abhi
+20,100	Srav
+100,20	Dhan
+180,20	Sata
+260,20	PBha
+340,20	UBha
+420,20	Reva
+380,700	As
+460,60	Su
+540,60	Mo
+540,80	Ma
+510,60	Me
+140,700	(Ju)
+140,60	Ve
+700,140	Sa
+60,540	Ra
+700,300	Ke
+420,180	Ar
+500,260	Ta
+500,340	Ge
+500,420	Cn
+420,500	Le
+340,500	Vi
+260,500	Li
+180,420	Sc
+180,340	Sg
+180,260	Cp
+260,180	Aq
+340,180	Pi
+420,360	Sun
+340,440	Mon
+420,390	Tue
+340,470	Wed
+260,360	Thu
+340,280	Fri
+340,360	Sat
+420,340	Nanda
+340,420	Bhadra
+260,340	Jaya
+340,260	Rikta
+340,340	Poorna
+660,20	a
+660,660	aa
+20,660	i
+20,20	ii
+580,100	u
+580,580	uu
+100,580	ri
+100,100	rii
+500,180	lu
+500,500	luu
+180,500	e
+180,180	ai
+420,260	o
+420,420	au
+260,420	am
+260,260	ah
+580,180	a
+580,260	v
+580,340	k
+580,420	h
+580,500	d
+500,580	m
+420,580	t~
+340,580	p
+260,580	r
+180,580	t
+100,500	n
+100,420	y
+100,340	bh
+100,260	j
+100,180	kh
+180,100	g
+260,100	s
+340,100	d
+420,100	ch
+500,100	l
+770,75	Nakshatra
+890,75	From Moon
+980,75	From Lagna
+770,120	Janma
+890,120	Aswi
+980,120	Hast
+770,150	Karma
+890,150	Magh
+980,150	Abhi
+770,180	Samudayika
+890,180	Jye
+980,180	Bhar
+770,210	Sanghatika
+890,210	Visa
+980,210	Reva
+770,240	Jaati
+890,240	Rohi
+980,240	Visa
+770,270	Naidhana
+890,270	Puna
+980,270	Mool
+770,300	Desa
+890,300	UPha
+980,300	Dhan
+770,330	Abhisheka
+890,330	Reva
+980,330	UPha
+770,360	Aadhaana
+890,360	Mool
+980,360	Krit
+770,390	Vainasika
+890,390	Abhi
+980,390	Ardr
+770,420	Maanasa
+890,420	Sata
+980,420	Asre
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1731685	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min
+# DIALOG Select a special tithi
+# DIALOG CONTROLS
+0,0	#32770	Select a special tithi
+81,67	ComboBox#1027	Janma tithi (1st)
+171,98	ComboBox#1030	Rasi
+86,140	Button#1	OK
+192,140	Button#2	Cancel
+3,47	Static	Special tithi to be highlighted as a special point
+39,101	Static	in the divisional chart

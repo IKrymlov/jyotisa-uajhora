@@ -1,0 +1,190 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+96,104	1
+98,62	Mo
+69,40	Ma
+127,40	Me
+98,40	Sa
+113,84	A11
+82,115	2
+26,106	Ke
+26,128	Ur
+26,84	SL
+169,203	3
+113,260	A8
+84,260	UL
+82,291	4
+26,282	AL
+96,307	5
+127,370	A3
+184,219	6
+201,348	A9
+272,307	7
+303,370	A5
+325,370	A6
+347,375	A10
+294,291	8
+347,282	(Ju)
+347,304	Ra
+347,326	A7
+207,203	9
+289,194	PP
+294,115	10
+347,106	Pl
+347,128	GL
+347,84	BB
+347,62	Gk
+347,150	A2
+272,104	11
+274,62	Ve
+245,40	HL
+303,40	Md
+289,84	A4
+184,192	12
+201,106	As
+186,62	Su
+157,84	Ne
+24,10	Lunar Day
+24,10	Rasi
+272,697	1
+245,738	Mo
+303,738	Ma
+294,681	2
+207,593	3
+289,584	Me
+274,540	Pl
+245,562	HL
+289,650	UL
+294,505	4
+347,496	(Ju)
+347,518	Ur
+347,474	PP
+272,494	5
+274,452	Ke
+245,430	GL
+303,430	Gk
+184,582	6
+201,496	As
+186,452	BB
+201,562	A3
+96,494	7
+113,474	A6
+84,474	A11
+82,505	8
+26,496	Ve
+26,540	A5
+26,562	A7
+169,593	9
+113,584	Sa
+98,540	Ne
+69,562	Md
+55,584	AL
+113,650	A2
+82,681	10
+26,672	Su
+26,694	SL
+26,716	A8
+96,697	11
+69,738	Ra
+127,760	A4
+149,760	A9
+184,609	12
+201,738	A10
+24,400	Lunar Day
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Nakshatra dasas
+123,775	Rasi dasas
+207,775	Other dasas
+## AfxFrameOrView42s id=13576 424,117 1289x768
+310,4	Using tithi based dasa compression
+310,22	Started from Moon
+10,45	Vimsottari Dasa:
+30,85	Maha Dasas:
+30,125	Ket:
+90,125	2030-04-04
+190,125	 (5:05:43)
+280,125	-
+290,125	2030-04-04
+390,125	 (6:36:40)
+30,145	Ven:
+90,145	2030-04-04
+190,145	 (6:36:40)
+280,145	-
+290,145	2030-04-04
+390,145	 (10:56:52)
+30,165	Sun:
+90,165	2030-04-04
+190,165	 (10:56:52)
+280,165	-
+290,165	2030-04-04
+390,165	 (12:15:03)
+30,185	Moon:
+90,185	2030-04-04
+190,185	 (12:15:03)
+280,185	-
+290,185	2030-04-04
+390,185	 (14:25:29)
+30,205	Mars:
+90,205	2030-04-04
+190,205	 (14:25:29)
+280,205	-
+290,205	2030-04-04
+390,205	 (15:56:53)
+30,225	Rah:
+90,225	2030-04-04
+190,225	 (15:56:53)
+280,225	-
+290,225	2030-04-04
+390,225	 (19:52:14)
+30,245	Jup:
+90,245	2030-04-04
+190,245	 (19:52:14)
+280,245	-
+290,245	2030-04-04
+390,245	 (23:21:51)
+30,265	Sat:
+90,265	2030-04-04
+190,265	 (23:21:51)
+280,265	-
+290,265	2030-04-05
+390,265	 (3:31:14)
+30,285	Merc:
+90,285	2030-04-05
+190,285	 (3:31:14)
+280,285	-
+290,285	2030-04-05
+390,285	 (7:14:48)
+10,335	Want the entry chart of a period? Click the right mouse button on it. Want to divide a period further? Click the left mouse button on it. Want another dasa? Click the right mouse button in this frame. Want more dasas? Look at the tabs below to change the dasa type.
+# CONTROLS
+0,0	Afx:400000:b:10003:6:75a0315	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+428,127	Button#3	<
+449,127	Button#4	|
+466,127	Button#5	>
+494,127	Button#2	Quick Info
+614,127	Button#1	Options
+423,117	Static	Nakshatra dasas
+423,117	Static	Rasi dasas
+423,117	Static	Other dasas
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min

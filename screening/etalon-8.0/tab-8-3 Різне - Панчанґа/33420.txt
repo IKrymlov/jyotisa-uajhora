@@ -1,0 +1,249 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,307	1
+245,348	Mo
+303,348	Ma
+274,326	Me
+274,348	Sa
+245,370	SL
+303,370	A5
+294,291	2
+347,282	Ke
+347,304	Ur
+347,260	PP
+347,238	Md
+318,282	Gk
+207,203	3
+289,260	A2
+260,260	A6
+294,115	4
+347,150	A7
+272,104	5
+289,84	A9
+184,192	6
+201,106	As
+186,62	GL
+201,172	A3
+96,104	7
+113,84	A4
+84,84	A11
+105,106	UL
+82,115	8
+26,106	(Ju)
+26,128	Ra
+26,84	AL
+169,203	9
+82,291	10
+26,282	Pl
+26,326	A8
+96,307	11
+69,348	Ve
+127,348	BB
+127,370	A10
+184,219	12
+201,282	Su
+186,238	Ne
+157,260	HL
+24,10	Natal Chart
+24,10	Rasi
+272,494	1
+274,452	Ma
+245,430	Gk
+184,582	2
+201,496	As
+201,562	A3
+96,494	3
+98,452	Mo
+69,430	Me
+127,430	Pl
+113,474	A4
+82,505	4
+26,496	(Ju)
+26,518	Ur
+26,474	Md
+169,593	5
+113,584	Ke
+98,540	PP
+82,681	6
+96,697	7
+69,738	BB
+127,760	A10
+184,609	8
+201,672	Ve
+186,628	HL
+201,738	A9
+172,738	A11
+272,697	9
+245,738	Sa
+303,738	Ne
+274,716	SL
+303,760	A5
+325,760	A6
+294,681	10
+347,672	Su
+347,716	UL
+207,593	11
+289,584	Ra
+274,540	GL
+245,562	AL
+289,650	A7
+260,650	A8
+294,505	12
+347,540	A2
+24,400	Natal Chart
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Angular Return
+109,775	Progressions
+206,775	Prasna (Horary)
+318,775	Panchanga
+400,775	Laghu Parasari
+## AfxFrameOrView42s id=13579 424,117 1289x768
+0,10	April 4, 2030:
+160,10	Thursday, Sukla Dwitiya (whole day), Aswini till 3:58*,
+50,34	Vaidhriti yoga till 20:03, Balava karana till 18:21,
+50,58	RahuK: 13:40 - 15:12, GulikaK: 9:05 - 10:37, YamaG: 6:02 - 7:34,
+50,82	Varjya: 23:32 - 1:18*, 5:46* - 7:34*, Durmuhurta: 15:00 - 15:49, 15:49 - 16:37,
+50,106	Sunrise at 6:02, Sunset at 18:15, Moonrise at 6:44, Moonset at 19:33, Moon in Ar (whole day)
+50,136	Horas:
+50,160	(End
+50,184	times)
+120,136	Ju: 7:01
+220,136	Ma: 8:01
+320,136	Su: 9:01
+420,136	Ve: 10:01
+520,136	Me: 11:01
+620,136	Mo: 12:01
+120,160	Sa: 13:01
+220,160	Ju: 14:01
+320,160	Ma: 15:01
+420,160	Su: 16:01
+520,160	Ve: 17:01
+620,160	Me: 18:01
+120,184	Mo: 19:01
+220,184	Sa: 20:01
+320,184	Ju: 21:01
+420,184	Ma: 22:01
+520,184	Su: 23:01
+620,184	Ve: 0:01*
+120,208	Me: 1:01*
+220,208	Mo: 2:01*
+320,208	Sa: 3:01*
+420,208	Ju: 4:01*
+520,208	Ma: 5:01*
+620,208	Su: 6:01*
+50,238	Gouri Panchanga/
+50,262	Choghadiyas:
+50,286	(End times)
+200,238	Shubha: 7:33
+330,238	Roga: 9:05
+460,238	Udyoga: 10:36
+590,238	Chala: 12:08
+200,262	Laabha: 13:40
+330,262	Amrita: 15:11
+460,262	Kaala: 16:43
+590,262	Shubha: 18:15
+200,286	Amrita: 19:43
+330,286	Chala: 21:11
+460,286	Roga: 22:39
+590,286	Kaala: 0:08*
+200,310	Laabha: 1:36*
+330,310	Udyoga: 3:04*
+460,310	Shubha: 4:33*
+590,310	Amrita: 6:01*
+0,346	April 5, 2030:
+160,346	Friday, Sukla Dwitiya till 7:28, Bharani (whole day),
+50,370	Vishkambha yoga till 20:51, Kaulava karana till 7:28, Taitula karana till 20:40,
+50,394	RahuK: 10:37 - 12:08, GulikaK: 7:33 - 9:05, YamaG: 15:12 - 16:44,
+50,418	Varjya: 5:46 - 7:34, Durmuhurta: 8:28 - 9:17, 12:33 - 13:22,
+50,442	Sunrise at 6:01, Sunset at 18:15, Moonrise at 7:22, Moonset at 20:22, Moon in Ar (whole day)
+50,472	Horas:
+50,496	(End
+50,520	times)
+120,472	Ve: 7:01
+220,472	Me: 8:01
+320,472	Mo: 9:01
+420,472	Sa: 10:01
+520,472	Ju: 11:01
+620,472	Ma: 12:01
+120,496	Su: 13:01
+220,496	Ve: 14:01
+320,496	Me: 15:01
+420,496	Mo: 16:00
+520,496	Sa: 17:00
+620,496	Ju: 18:00
+120,520	Ma: 19:00
+220,520	Su: 20:00
+320,520	Ve: 21:00
+420,520	Me: 22:00
+520,520	Mo: 23:00
+620,520	Sa: 0:00*
+120,544	Ju: 1:00*
+220,544	Ma: 2:00*
+320,544	Su: 3:00*
+420,544	Ve: 4:00*
+520,544	Me: 5:00*
+620,544	Mo: 6:00*
+50,574	Gouri Panchanga/
+50,598	Choghadiyas:
+50,622	(End times)
+200,574	Chala: 7:33
+330,574	Laabha: 9:04
+460,574	Amrita: 10:36
+590,574	Kaala: 12:08
+200,598	Shubha: 13:40
+330,598	Roga: 15:11
+460,598	Udyoga: 16:43
+590,598	Chala: 18:15
+200,622	Roga: 19:43
+330,622	Kaala: 21:11
+460,622	Laabha: 22:39
+590,622	Udyoga: 0:07*
+200,646	Shubha: 1:36*
+330,646	Amrita: 3:04*
+460,646	Chala: 4:32*
+590,646	Roga: 6:00*
+# CONTROLS
+0,0	Afx:400000:b:10003:6:18af1487	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+423,117	Static	Angular Return
+423,117	Static	Progressions
+423,117	Static	Prasna (Horary)
+423,117	Static	Panchanga
+423,117	Static	Laghu Parasari
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min
+# DIALOG Panchanga period
+# DIALOG CONTROLS
+0,0	#32770	Panchanga period
+95,54	ComboBox#1003	April
+200,52	Edit#100	4
+276,52	Edit#101	2030
+174,96	Edit#1004	20
+98,150	Button#1	OK
+218,150	Button#2	Cancel
+35,57	Static	Start Date:
+123,37	Static	Month
+218,36	Static	Date
+264,57	Static	,
+294,36	Static	Year
+83,99	Static	Number of days:

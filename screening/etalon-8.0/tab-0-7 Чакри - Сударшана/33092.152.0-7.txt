@@ -1,0 +1,114 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxWnd42s id=13576 9,115 1705x802
+3,10	Many Vargas
+98,10	Mixed 2-Vargas
+209,10	Kalachakra
+291,10	Sarvatobhadra
+396,10	Kota Chakra
+484,10	Surya Kalanala
+593,10	Chandra Kalanala
+718,10	Sudarsana
+798,10	Shoola
+853,10	Tripataki
+## AfxFrameOrView42s id=13583 10,146 1705x770
+408,366	Vi
+396,339	Li
+365,322	Sc
+335,322	Sg
+305,339	Cp
+293,366	Aq
+293,394	Pi
+305,421	Ar
+335,438	Ta
+365,438	Ge
+396,421	Cn
+408,394	Le
+547,333	Ar
+499,251	Ta
+408,196	Ge
+299,196	Cn
+202,251	Le
+147,333	Vi
+147,432	Li
+202,509	Sc
+299,564	Sg
+408,564	Cp
+499,509	Aq
+547,432	Pi
+626,311	Pi
+559,196	Ar
+414,119	Ta
+274,119	Ge
+141,196	Cn
+68,311	Le
+68,454	Vi
+141,564	Li
+274,641	Sc
+414,641	Sg
+559,564	Cp
+626,454	Aq
+20,20	Planets in D-1
+475,363	As
+286,397	Su
+305,431	Mo
+320,451	Ma
+283,445	Me
+413,292	(Ju)
+286,363	Ve
+298,472	Sa
+391,292	Ra
+357,468	Ke
+154,336	As
+599,429	Su
+599,336	Mo
+625,336	Ma
+592,357	Me
+209,533	(Ju)
+544,533	Ve
+592,316	Sa
+235,533	Ra
+544,227	Ke
+75,451	As
+678,314	Su
+604,172	Mo
+630,172	Ma
+619,193	Me
+304,665	(Ju)
+678,451	Ve
+566,152	Sa
+330,665	Ra
+444,95	Ke
+# CONTROLS
+0,0	Afx:400000:b:10003:6:1e82ba5	Jagannatha Hora - ref2030.jhd
+9,115	Static	Many Vargas
+9,115	Static	Mixed 2-Vargas
+9,115	Static	Kalachakra
+9,115	Static	Sarvatobhadra
+9,115	Static	Kota Chakra
+9,115	Static	Surya Kalanala
+9,115	Static	Chandra Kalanala
+9,115	Static	Sudarsana
+9,115	Static	Shoola
+9,115	Static	Tripataki
+8,84	Static	Chakras
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min

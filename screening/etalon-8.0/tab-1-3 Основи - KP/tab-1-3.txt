@@ -1,0 +1,329 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,307	1
+245,348	Mo
+303,348	Ma
+274,326	Me
+274,348	Sa
+245,370	SL
+303,370	A5
+294,291	2
+347,282	Ke
+347,304	Ur
+347,260	PP
+347,238	Md
+318,282	Gk
+207,203	3
+289,260	A2
+260,260	A6
+294,115	4
+347,150	A7
+272,104	5
+289,84	A9
+184,192	6
+201,106	As
+186,62	GL
+201,172	A3
+96,104	7
+113,84	A4
+84,84	A11
+105,106	UL
+82,115	8
+26,106	(Ju)
+26,128	Ra
+26,84	AL
+169,203	9
+82,291	10
+26,282	Pl
+26,326	A8
+96,307	11
+69,348	Ve
+127,348	BB
+127,370	A10
+184,219	12
+201,282	Su
+186,238	Ne
+157,260	HL
+24,10	Natal Chart
+24,10	Rasi
+272,494	1
+274,452	Ma
+245,430	Gk
+184,582	2
+201,496	As
+201,562	A3
+96,494	3
+98,452	Mo
+69,430	Me
+127,430	Pl
+113,474	A4
+82,505	4
+26,496	(Ju)
+26,518	Ur
+26,474	Md
+169,593	5
+113,584	Ke
+98,540	PP
+82,681	6
+96,697	7
+69,738	BB
+127,760	A10
+184,609	8
+201,672	Ve
+186,628	HL
+201,738	A9
+172,738	A11
+272,697	9
+245,738	Sa
+303,738	Ne
+274,716	SL
+303,760	A5
+325,760	A6
+294,681	10
+347,672	Su
+347,716	UL
+207,593	11
+289,584	Ra
+274,540	GL
+245,562	AL
+289,650	A7
+260,650	A8
+294,505	12
+347,540	A2
+24,400	Natal Chart
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Key Info
+66,775	Houses
+126,775	Amsa rulers
+214,775	KP
+## SysListView32 id=13579 424,117 1289x768
+5,19	As
+80,19	Mo
+200,19	Ju
+280,19	Me
+360,19	Ju
+480,19	Ve
+560,19	Ju
+5,37	Su
+80,37	Me
+200,37	Ve
+280,37	Ju
+360,37	Sa
+480,37	Ke
+560,37	Ju
+5,55	Mo
+80,55	Ke
+200,55	Ju
+280,55	Me
+360,55	Ju
+480,55	Ra
+560,55	Me
+5,73	Ma
+80,73	Ke
+200,73	Ve
+280,73	Ke
+360,73	Sa
+480,73	Me
+560,73	Ra
+5,91	Me
+80,91	Ke
+200,91	Sa
+280,91	Sa
+360,91	Ke
+480,91	Sa
+560,91	Ju
+5,109	Ju
+80,109	Ju
+200,109	Ra
+280,109	Ve
+360,109	Ve
+480,109	Ve
+560,109	Me
+5,127	Ve
+80,127	Ma
+200,127	Ve
+280,127	Ke
+360,127	Su
+480,127	Ve
+560,127	Sa
+5,145	Sa
+80,145	Su
+200,145	Ma
+280,145	Ra
+360,145	Me
+480,145	Sa
+560,145	Ra
+5,163	Ra
+80,163	Me
+200,163	Ma
+280,163	Ve
+360,163	Sa
+480,163	Me
+560,163	Mo
+5,181	Ke
+80,181	Ma
+200,181	Ma
+280,181	Ve
+360,181	Sa
+480,181	Me
+560,181	Mo
+5,199	Ur
+80,199	Mo
+200,199	Ve
+280,199	Mo
+360,199	Sa
+480,199	Mo
+560,199	Su
+5,217	Ne
+80,217	Me
+200,217	Me
+280,217	Me
+360,217	Me
+480,217	Ju
+560,217	Ke
+5,235	Pl
+80,235	Mo
+200,235	Sa
+280,235	Ra
+360,235	Mo
+480,235	Sa
+560,235	Sa
+5,253	1st house
+80,253	Mo
+200,253	Ju
+280,253	Me
+360,253	Ju
+480,253	Ve
+560,253	Ju
+5,271	2nd house
+80,271	Ra
+200,271	Ke
+280,271	Ke
+360,271	Su
+480,271	Ve
+560,271	Su
+5,289	3rd house
+80,289	Sa
+200,289	Ra
+280,289	Ve
+360,289	Ra
+480,289	Sa
+560,289	Me
+5,307	4th house
+80,307	Ve
+200,307	Ve
+280,307	Ra
+360,307	Ra
+480,307	Ke
+560,307	Ve
+5,325	5th house
+80,325	Mo
+200,325	Ju
+280,325	Sa
+360,325	Mo
+480,325	Ve
+560,325	Ra
+5,343	6th house
+80,343	Ra
+200,343	Ke
+280,343	Ke
+360,343	Su
+480,343	Ve
+560,343	Su
+5,361	7th house
+80,361	Sa
+200,361	Ra
+280,361	Su
+360,361	Ve
+480,361	Ke
+560,361	Ju
+5,379	8th house
+80,379	Ve
+200,379	Ve
+280,379	Ra
+360,379	Ma
+480,379	Ke
+560,379	Ra
+5,397	9th house
+80,397	Mo
+200,397	Ju
+280,397	Sa
+360,397	Mo
+480,397	Ve
+560,397	Ra
+5,415	10th house
+80,415	Ra
+200,415	Me
+280,415	Sa
+360,415	Sa
+480,415	Me
+560,415	Sa
+5,433	11th house
+80,433	Sa
+200,433	Ra
+280,433	Ve
+360,433	Ra
+480,433	Sa
+560,433	Me
+5,451	12th house
+80,451	Ve
+200,451	Ve
+280,451	Ra
+360,451	Ma
+480,451	Ke
+560,451	Ra
+# CONTROLS
+0,0	Afx:400000:b:10003:6:31b2ab3	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+423,117	Static	Amsa rulers
+424,117	LV	Body/Cusp | Nakshatra lord | Sub lord | Prati-sub | Sookshma-sub | Praana-sub | Deha-sub
+424,117	LV	As | Mo | Ju | Me | Ju | Ve | Ju
+424,117	LV	Su | Me | Ve | Ju | Sa | Ke | Ju
+424,117	LV	Mo | Ke | Ju | Me | Ju | Ra | Me
+424,117	LV	Ma | Ke | Ve | Ke | Sa | Me | Ra
+424,117	LV	Me | Ke | Sa | Sa | Ke | Sa | Ju
+424,117	LV	Ju | Ju | Ra | Ve | Ve | Ve | Me
+424,117	LV	Ve | Ma | Ve | Ke | Su | Ve | Sa
+424,117	LV	Sa | Su | Ma | Ra | Me | Sa | Ra
+424,117	LV	Ra | Me | Ma | Ve | Sa | Me | Mo
+424,117	LV	Ke | Ma | Ma | Ve | Sa | Me | Mo
+424,117	LV	Ur | Mo | Ve | Mo | Sa | Mo | Su
+424,117	LV	Ne | Me | Me | Me | Me | Ju | Ke
+424,117	LV	Pl | Mo | Sa | Ra | Mo | Sa | Sa
+424,117	LV	1st house | Mo | Ju | Me | Ju | Ve | Ju
+424,117	LV	2nd house | Ra | Ke | Ke | Su | Ve | Su
+424,117	LV	3rd house | Sa | Ra | Ve | Ra | Sa | Me
+424,117	LV	4th house | Ve | Ve | Ra | Ra | Ke | Ve
+424,117	LV	5th house | Mo | Ju | Sa | Mo | Ve | Ra
+424,117	LV	6th house | Ra | Ke | Ke | Su | Ve | Su
+424,117	LV	7th house | Sa | Ra | Su | Ve | Ke | Ju
+424,117	LV	8th house | Ve | Ve | Ra | Ma | Ke | Ra
+424,117	LV	9th house | Mo | Ju | Sa | Mo | Ve | Ra
+424,117	LV	10th house | Ra | Me | Sa | Sa | Me | Sa
+424,117	LV	11th house | Sa | Ra | Ve | Ra | Sa | Me
+424,117	LV	12th house | Ve | Ve | Ra | Ma | Ke | Ra
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min
