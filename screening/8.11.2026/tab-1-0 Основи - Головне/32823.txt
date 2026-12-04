@@ -1,0 +1,827 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Чакри
+52,10	Основи
+111,10	Сили
+154,10	Даші
+200,10	Транзити
+272,10	Таджака
+341,10	Тітхі Правеша
+447,10	Мунданна
+527,10	Різне
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,302	1
+274,326	Ma
+245,348	Mo
+274,348	Me
+303,348	Sa
+245,370	SL
+303,370	A5
+287,291	2
+347,282	Ke
+347,304	Ur
+347,260	PP
+347,238	Md
+318,282	Gk
+200,203	3
+289,260	A2
+260,260	A6
+287,115	4
+347,150	A7
+272,104	5
+289,84	A9
+184,192	6
+201,106	As
+186,62	GL
+201,172	A3
+96,104	7
+113,84	A4
+84,84	A11
+105,106	UL
+82,115	8
+26,106	(Ju)
+26,128	Ra
+26,84	AL
+169,203	9
+82,291	10
+26,282	Pl
+26,326	A8
+96,302	11
+69,348	Ve
+127,348	BB
+127,370	A10
+184,214	12
+201,282	Su
+186,238	Ne
+157,260	HL
+24,10	Натальна карта
+24,10	Расі
+272,494	1
+274,452	Ma
+245,430	Gk
+184,582	2
+201,496	As
+201,562	A3
+96,494	3
+98,452	Mo
+69,430	Me
+127,430	Pl
+113,474	A4
+82,505	4
+26,496	(Ju)
+26,518	Ur
+26,474	Md
+169,593	5
+113,584	Ke
+98,540	PP
+82,681	6
+96,692	7
+69,738	BB
+127,760	A10
+184,604	8
+201,672	Ve
+186,628	HL
+201,738	A9
+172,738	A11
+272,692	9
+245,738	Sa
+303,738	Ne
+274,716	SL
+303,760	A5
+325,760	A6
+287,681	10
+347,672	Su
+347,716	UL
+200,593	11
+289,584	Ra
+274,540	GL
+245,562	AL
+289,650	A7
+260,650	A8
+287,505	12
+347,540	A2
+24,400	Натальна карта
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Головне
+69,775	Доми
+116,775	Управителі амш
+234,775	КП
+## AfxFrameOrView42s id=59648 426,478 585x405
+10,10	Натальна карта:
+10,50	Дата:
+10,70	Час:
+10,90	Часовий пояс:
+10,110	Місце:
+10,160	Місячний рік-міс:
+10,180	Тітхі:
+10,240	Ведичний день:
+10,260	Накшатра:
+10,300	Йога:
+10,320	Карана:
+10,340	Господар хори:
+10,360	Махакаала хора:
+10,380	Господар каали:
+10,400	Ґаурі панчанґа:
+10,430	Схід сонця:
+10,450	Захід сонця:
+10,470	Джанма ґхаті:
+10,500	Аянамша:
+10,520	Зоряний час:
+10,540	Карака тітхі:
+10,600	Карака йоги:
+160,50	Квітень 4, 2030
+160,70	17:50:40
+160,90	5:30:00 (Схід від GMT)
+160,110	81 E 08' 00", 16 N 10' 00"
+160,130	Machilipatnam, India
+160,160	Садхарана - Чайтра
+160,180	Шукла Двітія (Mo)
+160,200	  [Бхаґа Мааліні]
+160,220	  (ще 51.95%)
+160,240	Четвер (Ju)
+160,260	Ашвіні (Ke)
+160,280	  (ще 37.87%)
+160,300	Вайдхріті (Ju) (ще 8.98%)
+160,320	Балава (Mo) (ще 3.91%)
+160,340	Меркурій (знак 5 хв: Ge)
+160,360	Меркурій (знак 5 хв: Ge)
+160,380	Марс (Махакаала: Марс)
+160,400	Шубха (Чоґхадія)
+160,430	6:02:01
+160,450	18:15:12
+160,470	29.5268
+160,500	24-15-49.22
+160,520	6:36:40
+160,540	Крішна Двадаші (Me)
+160,560	  [Віджая]
+160,580	  (ще 16.99%)
+160,600	Пріті (Me) (ще 56.93%)
+## AfxFrameOrView42s id=59649 1018,478 693x405
+10,10	D-1 від Натальна карта
+10,44	Бхінна аштакаварґа (БАВ) — відлік від знака Діва. Позиції в D-1 підсвічено.
+170,174	5
+194,151	4
+170,132	6
+194,113	4
+170,113	2
+150,113	6
+131,113	1
+131,113	3
+131,132	2
+131,151	5
+131,174	8
+150,151	3
+120,90	As
+280,174	4
+304,151	2
+280,132	4
+304,113	5
+280,113	3
+260,113	4
+241,113	3
+241,113	4
+241,132	5
+241,151	6
+241,174	5
+260,151	3
+230,90	Su
+60,284	3
+84,261	4
+60,242	7
+84,223	2
+60,223	6
+40,223	5
+21,223	4
+21,223	4
+21,242	4
+21,261	4
+21,284	6
+40,261	0
+10,200	Mo
+170,284	3
+194,261	2
+170,242	3
+194,223	5
+170,223	3
+150,223	5
+131,223	3
+131,223	3
+131,242	3
+131,261	4
+131,284	5
+150,261	0
+120,200	Ma
+280,284	6
+304,261	4
+280,242	4
+304,223	5
+280,223	2
+260,223	5
+241,223	5
+241,223	4
+241,242	5
+241,261	5
+241,284	7
+260,261	2
+230,200	Me
+60,394	3
+84,371	6
+60,352	5
+84,333	4
+60,333	4
+40,333	5
+21,333	5
+21,333	4
+21,352	6
+21,371	5
+21,394	5
+40,371	4
+10,310	Ju
+170,394	3
+194,371	3
+170,352	6
+194,333	5
+170,333	4
+150,333	5
+131,333	3
+131,333	4
+131,352	6
+131,371	3
+131,394	6
+150,371	4
+120,310	Ve
+280,394	2
+304,371	0
+280,352	5
+304,333	2
+280,333	2
+260,333	7
+241,333	2
+241,333	2
+241,352	4
+241,371	4
+241,394	5
+260,371	4
+230,310	Sa
+60,174	24
+84,151	21
+60,132	34
+84,113	28
+60,113	24
+40,113	36
+40,133	6
+21,113	25
+21,113	25
+21,132	33
+21,151	31
+21,174	39
+40,151	17
+10,90	САВ
+## SysListView32 id=59648 426,119 1285x352
+8,24	Лаґна
+94,24	Vi
+141,24	Ta
+188,24	Pi
+235,24	Cp
+282,24	Sg
+329,24	Pi
+376,24	Sg
+423,24	Ge
+470,24	Sc
+517,24	Vi
+564,24	Ar
+611,24	Aq
+658,24	Cn
+705,24	Ta
+752,24	Ge
+799,24	Le
+846,24	Pi
+893,24	Ta
+940,24	Vi
+987,24	Aq
+1034,24	Ar
+1081,24	Vi
+8,42	Сонце
+94,42	Pi
+141,42	Cp
+188,42	Aq
+235,42	Sc
+282,42	Vi
+329,42	Cp
+376,42	Aq
+423,42	Cp
+470,42	Cp
+517,42	Ta
+564,42	Sg
+611,42	Sc
+658,42	Li
+705,42	Vi
+752,42	Sc
+799,42	Cn
+846,42	Cp
+893,42	Cp
+940,42	Ge
+987,42	Le
+1034,42	Aq
+1081,42	Aq
+8,60	Місяць
+94,60	Ar
+141,60	Ge
+188,60	Ar
+235,60	Ar
+282,60	Cn
+329,60	Aq
+376,60	Ta
+423,60	Ta
+470,60	Ge
+517,60	Ge
+564,60	Cn
+611,60	Cn
+658,60	Le
+705,60	Vi
+752,60	Aq
+799,60	Sc
+846,60	Aq
+893,60	Pi
+940,60	Ar
+987,60	Le
+1034,60	Aq
+1081,60	Sc
+8,78	Марс
+94,78	Ar
+141,78	Ar
+188,78	Ar
+235,78	Ar
+282,78	Ar
+329,78	Ar
+376,78	Ar
+423,78	Ar
+470,78	Ar
+517,78	Ar
+564,78	Ta
+611,78	Ta
+658,78	Ta
+705,78	Ta
+752,78	Li
+799,78	Ge
+846,78	Ar
+893,78	Cn
+940,78	Le
+987,78	Vi
+1034,78	Sg
+1081,78	Aq
+8,96	Меркурій
+94,96	Ar
+141,96	Ge
+188,96	Ar
+235,96	Ar
+282,96	Cn
+329,96	Aq
+376,96	Ta
+423,96	Ge
+470,96	Ge
+517,96	Cn
+564,96	Cn
+611,96	Cn
+658,96	Vi
+705,96	Li
+752,96	Pi
+799,96	Sg
+846,96	Aq
+893,96	Ar
+940,96	Ge
+987,96	Li
+1034,96	Ta
+1081,96	Ar
+8,114	Юпітер (R)
+94,114	Sc
+141,114	Cn
+188,114	Cn
+235,114	Sc
+282,114	Sc
+329,114	Ta
+376,114	Li
+423,114	Ta
+470,114	Sg
+517,114	Cn
+564,114	Vi
+611,114	Sg
+658,114	Vi
+705,114	Cp
+752,114	Vi
+799,114	Pi
+846,114	Ta
+893,114	Cp
+940,114	Sc
+987,114	Ar
+1034,114	Aq
+1081,114	Ar
+8,132	Венера
+94,132	Aq
+141,132	Sc
+188,132	Sg
+235,132	Aq
+282,132	Aq
+329,132	Ar
+376,132	Ar
+423,132	Pi
+470,132	Cp
+517,132	Pi
+564,132	Cn
+611,132	Pi
+658,132	Li
+705,132	Pi
+752,132	Sc
+799,132	Aq
+846,132	Ar
+893,132	Li
+940,132	Pi
+987,132	Sc
+1034,132	Li
+1081,132	Ar
+8,150	Сатурн
+94,150	Ar
+141,150	Sg
+188,150	Ta
+235,150	Sg
+282,150	Cp
+329,150	Li
+376,150	Vi
+423,150	Li
+470,150	Sc
+517,150	Cp
+564,150	Aq
+611,150	Pi
+658,150	Cn
+705,150	Sc
+752,150	Ge
+799,150	Ta
+846,150	Li
+893,150	Ge
+940,150	Li
+987,150	Cp
+1034,150	Vi
+1081,150	Ge
+8,168	Раху
+94,168	Sc
+141,168	Aq
+188,168	Ge
+235,168	Cn
+282,168	Le
+329,168	Cp
+376,168	Aq
+423,168	Li
+470,168	Ge
+517,168	Aq
+564,168	Ta
+611,168	Le
+658,168	Le
+705,168	Pi
+752,168	Aq
+799,168	Li
+846,168	Cp
+893,168	Ta
+940,168	Cn
+987,168	Li
+1034,168	Sc
+1081,168	Ar
+8,186	Кету
+94,186	Ta
+141,186	Le
+188,186	Ge
+235,186	Cp
+282,186	Aq
+329,186	Cp
+376,186	Aq
+423,186	Ar
+470,186	Ge
+517,186	Le
+564,186	Sc
+611,186	Aq
+658,186	Le
+705,186	Pi
+752,186	Aq
+799,186	Ar
+846,186	Cp
+893,186	Ta
+940,186	Cn
+987,186	Ar
+1034,186	Ta
+1081,186	Li
+8,204	Уран
+94,204	Ta
+141,204	Cn
+188,204	Ge
+235,204	Cp
+282,204	Sc
+329,204	Cp
+376,204	Aq
+423,204	Pi
+470,204	Ta
+517,204	Le
+564,204	Li
+611,204	Cp
+658,204	Cn
+705,204	Aq
+752,204	Sc
+799,204	Cp
+846,204	Cp
+893,204	Aq
+940,204	Pi
+987,204	Sc
+1034,204	Vi
+1081,204	Li
+8,222	Нептун
+94,222	Pi
+141,222	Sg
+188,222	Aq
+235,222	Cn
+282,222	Vi
+329,222	Pi
+376,222	Cp
+423,222	Sg
+470,222	Sg
+517,222	Ar
+564,222	Sc
+611,222	Vi
+658,222	Le
+705,222	Cn
+752,222	Le
+799,222	Ar
+846,222	Pi
+893,222	Le
+940,222	Cp
+987,222	Sg
+1034,222	Ar
+1081,222	Sg
+8,240	Плутон
+94,240	Cp
+141,240	Ge
+188,240	Li
+235,240	Ta
+282,240	Cn
+329,240	Pi
+376,240	Cp
+423,240	Sc
+470,240	Le
+517,240	Aq
+564,240	Cp
+611,240	Cn
+658,240	Cp
+705,240	Pi
+752,240	Le
+799,240	Li
+846,240	Pi
+893,240	Vi
+940,240	Ge
+987,240	Sc
+1034,240	Sg
+1081,240	Le
+8,258	Манді
+94,258	Ta
+141,258	Cn
+188,258	Ge
+235,258	Cp
+282,258	Aq
+329,258	Cp
+376,258	Aq
+423,258	Ar
+470,258	Ge
+517,258	Le
+564,258	Sc
+611,258	Aq
+658,258	Le
+705,258	Pi
+752,258	Cp
+799,258	Pi
+846,258	Cp
+893,258	Ar
+940,258	Ge
+987,258	Aq
+1034,258	Aq
+1081,258	Ta
+8,276	Ґуліка
+94,276	Ta
+141,276	Ar
+188,276	Cn
+235,276	Vi
+282,276	Le
+329,276	Vi
+376,276	Sg
+423,276	Cp
+470,276	Pi
+517,276	Ar
+564,276	Cn
+611,276	Vi
+658,276	Aq
+705,276	Cn
+752,276	Ar
+799,276	Ta
+846,276	Vi
+893,276	Cp
+940,276	Cp
+987,276	Ar
+1034,276	Le
+1081,276	Vi
+8,294	Бхава лаґна
+94,294	Vi
+141,294	Ge
+188,294	Aq
+235,294	Cp
+282,294	Pi
+329,294	Pi
+376,294	Cp
+423,294	Cn
+470,294	Sg
+517,294	Li
+564,294	Ta
+611,294	Pi
+658,294	Vi
+705,294	Cn
+752,294	Le
+799,294	Li
+846,294	Pi
+893,294	Le
+940,294	Cp
+987,294	Cn
+1034,294	Sc
+1081,294	Cn
+8,312	Хора лаґна
+94,312	Pi
+141,312	Sc
+188,312	Pi
+235,312	Cn
+282,312	Ge
+329,312	Pi
+376,312	Sg
+423,312	Sg
+470,312	Sc
+517,312	Pi
+564,312	Li
+611,312	Le
+658,312	Cn
+705,312	Ta
+752,312	Ge
+799,312	Cp
+846,312	Pi
+893,312	Ta
+940,312	Vi
+987,312	Cn
+1034,312	Vi
+1081,312	Aq
+8,330	Ґхаті лаґна
+94,330	Vi
+141,330	Aq
+188,330	Pi
+235,330	Vi
+282,330	Vi
+329,330	Ta
+376,330	Sc
+423,330	Ar
+470,330	Vi
+517,330	Ge
+564,330	Cp
+611,330	Sc
+658,330	Pi
+705,330	Sc
+752,330	Sc
+799,330	Sg
+846,330	Vi
+893,330	Ta
+940,330	Le
+987,330	Le
+1034,330	Ar
+1081,330	Sc
+8,348	Віґхаті лаґна
+94,348	Cp
+141,348	Cn
+188,348	Li
+235,348	Vi
+282,348	Li
+329,348	Cp
+376,348	Aq
+423,348	Sg
+470,348	Li
+517,348	Ar
+564,348	Pi
+611,348	Li
+658,348	Ar
+705,348	Cn
+752,348	Cp
+799,348	Pi
+846,348	Cp
+893,348	Ar
+940,348	Aq
+987,348	Sc
+1034,348	Pi
+1081,348	Ge
+# CONTROLS
+0,0	Afx:400000:b:10003:6:59a0919	Джаганнатха Хора - ref2030.jhd
+8,84	Static	Чакри
+426,119	LV	Об'єкт | D-1 | D-9 | D-2 (US) | D-3 (трад.) | D-4 | D-5 | D-6 | D-7 (трад.) | D-8 | D-10 (трад.) | D-11 | D-12 (трад.) | D-16 (трад.) | D-20 (трад.) | D-24 (трад.) | D-27 (трад.) | D-30 | D-40 | D-45 | D-60 (трад.) | D-81 | D-108 | D-144
+426,119	LV	Лаґна | Vi | Ta | Pi | Cp | Sg | Pi | Sg | Ge | Sc | Vi | Ar | Aq | Cn | Ta | Ge | Le | Pi | Ta | Vi | Aq | Ar | Vi | 
+426,119	LV	Сонце | Pi | Cp | Aq | Sc | Vi | Cp | Aq | Cp | Cp | Ta | Sg | Sc | Li | Vi | Sc | Cn | Cp | Cp | Ge | Le | Aq | Aq | 
+426,119	LV	Місяць | Ar | Ge | Ar | Ar | Cn | Aq | Ta | Ta | Ge | Ge | Cn | Cn | Le | Vi | Aq | Sc | Aq | Pi | Ar | Le | Aq | Sc | 
+426,119	LV	Марс | Ar | Ar | Ar | Ar | Ar | Ar | Ar | Ar | Ar | Ar | Ta | Ta | Ta | Ta | Li | Ge | Ar | Cn | Le | Vi | Sg | Aq | 
+426,119	LV	Меркурій | Ar | Ge | Ar | Ar | Cn | Aq | Ta | Ge | Ge | Cn | Cn | Cn | Vi | Li | Pi | Sg | Aq | Ar | Ge | Li | Ta | Ar | 
+426,119	LV	Юпітер (R) | Sc | Cn | Cn | Sc | Sc | Ta | Li | Ta | Sg | Cn | Vi | Sg | Vi | Cp | Vi | Pi | Ta | Cp | Sc | Ar | Aq | Ar | 
+426,119	LV	Венера | Aq | Sc | Sg | Aq | Aq | Ar | Ar | Pi | Cp | Pi | Cn | Pi | Li | Pi | Sc | Aq | Ar | Li | Pi | Sc | Li | Ar | 
+426,119	LV	Сатурн | Ar | Sg | Ta | Sg | Cp | Li | Vi | Li | Sc | Cp | Aq | Pi | Cn | Sc | Ge | Ta | Li | Ge | Li | Cp | Vi | Ge | 
+426,119	LV	Раху | Sc | Aq | Ge | Cn | Le | Cp | Aq | Li | Ge | Aq | Ta | Le | Le | Pi | Aq | Li | Cp | Ta | Cn | Li | Sc | Ar | 
+426,119	LV	Кету | Ta | Le | Ge | Cp | Aq | Cp | Aq | Ar | Ge | Le | Sc | Aq | Le | Pi | Aq | Ar | Cp | Ta | Cn | Ar | Ta | Li | 
+426,119	LV	Уран | Ta | Cn | Ge | Cp | Sc | Cp | Aq | Pi | Ta | Le | Li | Cp | Cn | Aq | Sc | Cp | Cp | Aq | Pi | Sc | Vi | Li | 
+426,119	LV	Нептун | Pi | Sg | Aq | Cn | Vi | Pi | Cp | Sg | Sg | Ar | Sc | Vi | Le | Cn | Le | Ar | Pi | Le | Cp | Sg | Ar | Sg | 
+426,119	LV	Плутон | Cp | Ge | Li | Ta | Cn | Pi | Cp | Sc | Le | Aq | Cp | Cn | Cp | Pi | Le | Li | Pi | Vi | Ge | Sc | Sg | Le | 
+426,119	LV	Манді | Ta | Cn | Ge | Cp | Aq | Cp | Aq | Ar | Ge | Le | Sc | Aq | Le | Pi | Cp | Pi | Cp | Ar | Ge | Aq | Aq | Ta | 
+426,119	LV	Ґуліка | Ta | Ar | Cn | Vi | Le | Vi | Sg | Cp | Pi | Ar | Cn | Vi | Aq | Cn | Ar | Ta | Vi | Cp | Cp | Ar | Le | Vi | 
+426,119	LV	Бхава лаґна | Vi | Ge | Aq | Cp | Pi | Pi | Cp | Cn | Sg | Li | Ta | Pi | Vi | Cn | Le | Li | Pi | Le | Cp | Cn | Sc | Cn | 
+426,119	LV	Хора лаґна | Pi | Sc | Pi | Cn | Ge | Pi | Sg | Sg | Sc | Pi | Li | Le | Cn | Ta | Ge | Cp | Pi | Ta | Vi | Cn | Vi | Aq | 
+426,119	LV	Ґхаті лаґна | Vi | Aq | Pi | Vi | Vi | Ta | Sc | Ar | Vi | Ge | Cp | Sc | Pi | Sc | Sc | Sg | Vi | Ta | Le | Le | Ar | Sc | 
+426,119	LV	Віґхаті лаґна | Cp | Cn | Li | Vi | Li | Cp | Aq | Sg | Li | Ar | Pi | Li | Ar | Cn | Cp | Pi | Cp | Ar | Aq | Sc | Pi | Ge | 
+426,119	LV	Варнада лаґна | Le | Sg | Aq | Ar | Pi | Aq | Vi | Pi | Ge | Le | Sc | Cn | Li | Ge | Vi | Ta | Aq | Ge | Aq | Ta | Vi | Sg | 
+426,119	LV	Шрі лаґна | Ar | Sg | Ta | Sg | Cp | Li | Vi | Li | Sc | Cp | Aq | Pi | Cn | Li | Ge | Ta | Li | Ta | Li | Sg | Le | Ta | 
+426,119	LV	Пранапада лаґна | Ta | Le | Ge | Cp | Aq | Cp | Aq | Ar | Ge | Le | Sc | Aq | Le | Pi | Cp | Ar | Cp | Ta | Cn | Ar | Ta | Vi | 
+426,119	LV	Інду лаґна | Cp | Pi | Sc | Cp | Ar | Vi | Sc | Le | Ge | Sc | Li | Ar | Le | Vi | Cp | Aq | Vi | Vi | Ar | Ta | Sc | Le | 
+426,119	LV	Бхріґу Бінду | Aq | Li | Sg | Aq | Aq | Ar | Ar | Aq | Sg | Aq | Ge | Aq | Le | Sg | Le | Sc | Ar | Ta | Vi | Ar | Cp | Aq | 
+426,119	LV	Дхума | Le | Ta | Sg | Le | Le | Ar | Ar | Le | Cp | Vi | Cp | Vi | Li | Aq | Sc | Cn | Ar | Vi | Cp | Pi | Aq | Ge | 
+426,119	LV	В'ятіпата | Sc | Aq | Ge | Cn | Le | Sc | Pi | Sc | Ge | Pi | Ge | Vi | Vi | Ta | Pi | Sg | Sc | Le | Sc | Pi | Ta | Sg | 
+426,119	LV	Парівеша | Ta | Le | Ge | Cp | Aq | Sc | Pi | Ta | Ge | Vi | Sg | Pi | Vi | Ta | Pi | Ge | Sc | Le | Sc | Vi | Sc | Ge | 
+426,119	LV	Індра Чапа | Aq | Sc | Sg | Aq | Aq | Ar | Ar | Aq | Cp | Pi | Cn | Pi | Li | Aq | Sc | Cp | Ar | Vi | Cp | Vi | Le | Sg | 
+426,119	LV	Упакету | Aq | Ar | Cp | Li | Le | Ge | Le | Ge | Ta | Le | Cp | Li | Ge | Cp | Sg | Ar | Ge | Cn | Aq | Cn | Ta | Ta | 
+426,119	LV	Каала | Cn | Le | Sc | Cn | Cn | Ta | Li | Aq | Ta | Ar | Aq | Le | Ge | Cn | Li | Ta | Ta | Ar | Sc | Ar | Cn | Sg | 
+426,119	LV	Мрітью | Le | Vi | Cp | Sg | Aq | Sg | Cn | Sg | Ar | Cp | Ge | Aq | Ta | Sc | Vi | Cn | Sg | Pi | Vi | Ge | Aq | Sc | 
+426,119	LV	Артха Прахара | Vi | Pi | Pi | Vi | Sg | Vi | Sc | Ta | Li | Le | Aq | Sg | Ta | Aq | Aq | Pi | Vi | Li | Aq | Pi | Aq | Cp | 
+426,119	LV	Яма Ґхантака | Ar | Ta | Ar | Ar | Ar | Ar | Ar | Ar | Ta | Ta | Ta | Ta | Ge | Ge | Sc | Cn | Ar | Vi | Vi | Sc | Aq | Cn | 
+426,119	LV	Прана-спхута | Le | Sc | Cp | Ar | Ta | Li | Le | Cp | Ge | Ar | Vi | Ta | Vi | Ar | Pi | Aq | Ge | Sg | Le | Vi | Li | Pi | 
+426,119	LV	Деха-спхута | Cn | Sg | Li | Sc | Cp | Pi | Cp | Ta | Le | Le | Cn | Aq | Cp | Pi | Vi | Ta | Pi | Vi | Ge | Ge | Cn | Ar | 
+426,119	LV	Мрітью-спхута | Cp | Ar | Sc | Ta | Ar | Vi | Sg | Vi | Cn | Sg | Sc | Ta | Li | Sc | Ar | Ta | Vi | Cp | Vi | Sg | Le | Vi | 
+426,119	LV	Сукшма тріспхута | Vi | Le | Aq | Ta | Ge | Sc | Aq | Le | Aq | Cp | Cn | Ge | Sg | Sg | Aq | Ar | Cp | Ge | Sg | Vi | Ta | Li | 
+426,119	LV	Тітхі-спхута | Ar | Vi | Ta | Le | Li | Sg | Cn | Le | Le | Vi | Li | Sc | Cp | Pi | Li | Cn | Sg | Pi | Ge | Pi | Pi | Sg | 
+426,119	LV	Йога-спхута (Сонце-Міс) | Pi | Pi | Aq | Sc | Sg | Sc | Pi | Pi | Pi | Le | Pi | Aq | Pi | Pi | Ge | Aq | Sc | Sg | Cn | Sg | Sg | Li | 
+426,119	LV	Раху-тітхі-спхута | Sg | Ta | Le | Sg | Sg | Ar | Ar | Sg | Le | Cp | Vi | Cp | Cp | Li | Li | Cn | Ar | Le | Ta | Ge | Cp | Ta | 
+426,119	LV	Кшетра-спхута | Sc | Sc | Cn | Pi | Aq | Pi | Sg | Le | Pi | Sc | Aq | Ar | Pi | Vi | Ge | Cp | Pi | Ar | Ar | Aq | Le | Sg | 
+426,119	LV	Біджа-спхута | Le | Sg | Cp | Ar | Ta | Li | Vi | Aq | Cn | Ta | Li | Cn | Li | Ge | Ge | Ta | Li | Ta | Cp | Pi | Cn | Ar | 
+426,119	LV	Тріспхута | Sc | Le | Cn | Sc | Sc | Ta | Li | Ge | Cp | Le | Li | Sg | Li | Aq | Li | Ta | Ta | Pi | Aq | Cn | Cn | Sg | 
+426,119	LV	Чатус-спхута | Li | Ta | Ta | Ge | Cn | Li | Le | Pi | Li | Ge | Cn | Cn | Ta | Le | Pi | Le | Ge | Cp | Ta | Sc | Ta | Li | 
+426,119	LV	Панча-спхута | Ge | Pi | Vi | Li | Sg | Ge | Cn | Li | Cp | Sg | Le | Cp | Li | Le | Sc | Pi | Ge | Ta | Ar | Cn | Cp | Sc | 
+426,119	LV	AL | Sc | Aq | Sc | Sc | Li | Cn | Le | Pi | Cp | Ta | Ge | Ar | Vi | Cp | Vi | Ge | Cn | Pi | Sg | Ge | Le | Sc | 
+426,119	LV	A2 | Ge | Pi | Cp | Sg | Li | Cp | Ta | Pi | Vi | Le | Vi | Ge | Sg | Aq | Vi | Sg | Cp | Aq | Le | Ta | Pi | Cn | 
+426,119	LV	A3 | Vi | Ta | Cn | Cn | Sg | Pi | Ar | Ge | Vi | Vi | Le | Ge | Ge | Sc | Sc | Ge | Pi | Sc | Pi | Aq | Ar | Aq | 
+426,119	LV	A4 | Li | Ge | Aq | Cp | Cn | Li | Ta | Sg | Li | Aq | Ar | Cp | Cn | Li | Ge | Cp | Li | Ge | Li | Aq | Vi | Le | 
+426,119	LV	A5 | Ar | Sg | Li | Le | Cp | Vi | Cp | Le | Ge | Li | Ar | Le | Aq | Sc | Sg | Pi | Vi | Sc | Ar | Aq | Ta | Sc | 
+426,119	LV	A6 | Ge | Sg | Ta | Aq | Le | Ge | Pi | Vi | Cp | Sg | Ta | Ar | Pi | Le | Aq | Vi | Ge | Cn | Sg | Vi | Cp | Ge | 
+426,119	LV	A7 | Cn | Aq | Sc | Li | Le | Cn | Ar | Li | Vi | Sc | Cp | Sc | Li | Cn | Pi | Ge | Cn | Le | Cn | Ta | Cn | Ta | 
+426,119	LV	A8 | Cp | Aq | Aq | Sc | Ar | Cn | Pi | Ar | Pi | Cp | Le | Ta | Sc | Aq | Sc | Sg | Cn | Aq | Sg | Sc | Le | Sg | 
+426,119	LV	A9 | Le | Sc | Vi | Sc | Li | Pi | Ta | Ge | Ta | Cp | Pi | Le | Sg | Vi | Li | Le | Pi | Sc | Cp | Sg | Ar | Pi | 
+426,119	LV	A10 | Aq | Li | Aq | Ge | Ta | Li | Cp | Cn | Ge | Le | Pi | Aq | Ge | Ar | Sg | Le | Li | Ta | Pi | Vi | Ta | Aq | 
+426,119	LV	A11 | Li | Sc | Vi | Vi | Ge | Ar | Cn | Cp | Sg | Ta | Ta | Vi | Pi | Sc | Cp | Pi | Ar | Sc | Li | Le | Ar | Pi | 
+426,119	LV	UL | Li | Cp | Li | Li | Aq | Sg | Aq | Cp | Cp | Sc | Sg | Ta | Vi | Ge | Aq | Pi | Sg | Cn | Ar | Li | Cp | Ta | 
+426,119	LV	Арудха Сонця | Cp | Pi | Sc | Aq | Cn | Pi | Sc | Pi | Pi | Le | Ar | Aq | Ge | Cn | Aq | Vi | Pi | Pi | Li | Ta | Sc | Sc | 
+426,119	LV	Арудха Місяця | Cn | Le | Cn | Cn | Ar | Sg | Vi | Vi | Le | Le | Ar | Ar | Ge | Ta | Sg | Pi | Sg | Sc | Cn | Ge | Sg | Pi | 
+426,119	LV	Арудха Марса | Cp | Ge | Cp | Cp | Ge | Cp | Cp | Cp | Ge | Cp | Aq | Aq | Aq | Aq | Sg | Ar | Cp | Li | Sc | Sc | Li | Ge | 
+426,119	LV	Арудха Меркурія | Aq | Pi | Le | Aq | Sc | Ar | Cp | Pi | Pi | Ta | Sc | Ta | Ge | Le | Ge | Vi | Ar | Le | Pi | Le | Cp | Le | 
+426,119	LV	Арудха Юпітера | Cn | Ta | Ta | Cp | Cp | Cn | Le | Cp | Vi | Sc | Sg | Pi | Sg | Ta | Ge | Ge | Cn | Ta | Cn | Aq | Li | Aq | 
+426,119	LV	Арудха Венери | Ta | Le | Li | Ge | Ta | Cp | Ge | Ta | Vi | Cn | Pi | Cn | Cn | Cn | Vi | Ge | Cp | Sg | Ta | Vi | Sg | Cp | 
+426,119	LV	Арудха Сатурна | Sg | Ar | Le | Ar | Pi | Cp | Cn | Cp | Pi | Pi | Sc | Cp | Vi | Pi | Li | Le | Cp | Le | Ge | Li | Cn | Li | 
+426,119	LV	Арудха Раху | Aq | Sc | Li | Vi | Ta | Pi | Sc | Ge | Li | Sc | Le | Ta | Ta | Cp | Sc | Ge | Pi | Le | Vi | Ge | Aq | Sg | 
+426,119	LV	Арудха Кету | Aq | Sc | Ar | Vi | Ta | Vi | Ta | Ge | Ar | Sc | Le | Ta | Sc | Cn | Ta | Ge | Vi | Aq | Pi | Ge | Aq | Sg | 
+426,119	LV	Арудха Марса (Ов) | Cp | Cp | Cp | Cp | Cp | Cp | Cp | Cp | Cp | Cp | Pi | Pi | Pi | Pi | Cn | Aq | Cp | Li | Sg | Sc | Le | Ge | 
+426,119	LV	Арудха Меркурія (Бл) | Le | Pi | Le | Le | Ta | Li | Cn | Pi | Pi | Ta | Ta | Ta | Sg | Aq | Ge | Vi | Li | Le | Pi | Aq | Cn | Le | 
+426,119	LV	Арудха Юпітера (Ст) | Cp | Ta | Ta | Cp | Cp | Cn | Aq | Cn | Vi | Ta | Sg | Vi | Sg | Sc | Sg | Ge | Cn | Sc | Cp | Le | Li | Le | 
+426,119	LV	Арудха Венери (Тл) | Ta | Le | Li | Ta | Ta | Ge | Ge | Cn | Vi | Cn | Pi | Cn | Sg | Cn | Le | Ta | Ge | Sg | Cn | Le | Sg | Ge | 
+426,119	LV	Арудха Сатурна (Кз) | Cn | Aq | Vi | Aq | Li | Cp | Ta | Cp | Pi | Li | Sg | Sc | Ar | Pi | Le | Vi | Cp | Le | Cp | Li | Ta | Le | 
+426,119	LV	Арудха Марса (Ск) | Ge | Ge | Ge | Ge | Ge | Ge | Ge | Ge | Ge | Ge | Aq | Aq | Aq | Aq | Sg | Ar | Ge | Pi | Sc | Cp | Li | Ta | 
+426,119	LV	Арудха Меркурія (Дв) | Aq | Vi | Aq | Aq | Sc | Ar | Cp | Vi | Vi | Sc | Sc | Sc | Ge | Le | Sg | Pi | Ar | Aq | Vi | Le | Cp | Aq | 
+426,119	LV	Арудха Юпітера (Рб) | Cn | Sc | Sc | Cn | Cn | Cp | Le | Cp | Pi | Sc | Ge | Pi | Ge | Ta | Ge | Sg | Cp | Ta | Cn | Aq | Ar | Aq | 
+426,119	LV	Арудха Венери (Тр) | Ge | Vi | Le | Ge | Ge | Cp | Cp | Ta | Ar | Ta | Li | Ta | Cn | Ta | Vi | Ge | Cp | Cn | Ta | Vi | Cn | Cp | 
+426,119	LV	Арудха Сатурна (Вд) | Sg | Ar | Le | Ar | Pi | Ge | Cn | Ge | Aq | Pi | Sc | Cp | Vi | Aq | Li | Le | Ge | Li | Ge | Pi | Cn | Li | 
+426,119	LV	V2 | Sc | Pi | Ta | Cn | Ar | Ta | Li | Ar | Vi | Sc | Sg | Le | Cp | Vi | Li | Sg | Ta | Vi | Ta | Sg | Sg | Vi | 
+426,119	LV	V3 | Sg | Ar | Ge | Le | Cn | Ge | Cp | Cn | Li | Sg | Pi | Sc | Aq | Li | Cp | Vi | Ge | Li | Ge | Vi | Ta | Sg | 
+426,119	LV	V4 | Pi | Cn | Vi | Sc | Le | Vi | Aq | Le | Cp | Pi | Ar | Sg | Ta | Cp | Aq | Sg | Vi | Cp | Vi | Sg | Ar | Ta | 
+426,119	LV	V5 | Ar | Le | Li | Sg | Sc | Li | Ta | Sc | Aq | Ar | Cn | Pi | Ge | Aq | Ta | Ta | Li | Aq | Li | Ta | Ta | Ar | 
+426,119	LV	V6 | Cn | Sc | Cp | Pi | Sg | Cp | Ge | Sg | Ta | Cn | Le | Ar | Vi | Ta | Ge | Ar | Cp | Ta | Cp | Ar | Sg | Ta | 
+426,119	LV	V7 | Le | Sg | Aq | Ar | Pi | Aq | Vi | Pi | Ge | Le | Sc | Cn | Li | Ge | Vi | Ta | Aq | Ge | Aq | Ta | Vi | Sg | 
+426,119	LV	V8 | Sc | Pi | Ta | Cn | Ar | Ta | Li | Ar | Vi | Sc | Sg | Le | Cp | Vi | Li | Sg | Ta | Vi | Ta | Sg | Sg | Vi | 
+426,119	LV	V9 | Sg | Ar | Ge | Le | Cn | Ge | Cp | Cn | Li | Sg | Pi | Sc | Aq | Li | Cp | Vi | Ge | Li | Ge | Vi | Ta | Sg | 
+426,119	LV	V10 | Pi | Cn | Vi | Sc | Le | Vi | Aq | Le | Cp | Pi | Ar | Sg | Ta | Cp | Aq | Sg | Vi | Cp | Vi | Sg | Ar | Ta | 
+426,119	LV	V11 | Ar | Le | Li | Sg | Sc | Li | Ta | Sc | Aq | Ar | Cn | Pi | Ge | Aq | Ta | Ta | Li | Aq | Li | Ta | Ta | Ar | 
+426,119	LV	V12 | Cn | Sc | Cp | Pi | Sg | Cp | Ge | Sg | Ta | Cn | Le | Ar | Vi | Ta | Ge | Ar | Cp | Ta | Cp | Ar | Sg | Ta | 
+426,119	LV	Кунда | Ar | Cn | Ar | Le | Cn | Sg | Ge | Cn | Cn | Le | Le | Vi | Li | Sg | Ge | Pi | Sg | Vi | Sc | Ge | Pi | Ta | 
+426,119	LV	Йога-спхута | Cn | Cn | Sc | Cn | Cn | Ta | Li | Cp | Ar | Pi | Cp | Cn | Ta | Ta | Le | Aq | Ta | Sg | Cn | Sc | Sg | Aq | 
+426,119	LV	Авайога-спхута | Cp | Pi | Sc | Cp | Ar | Vi | Sc | Vi | Ge | Sc | Li | Ar | Le | Vi | Aq | Aq | Vi | Vi | Ta | Ge | Sg | Li | 
+423,117	Static	Головне
+423,117	Static	Доми
+423,117	Static	Управителі амш
+423,117	Static	КП
+8,84	Static	Основи
+8,84	Static	Сили
+8,84	Static	Даші
+8,84	Static	Транзити
+8,84	Static	Таджака
+8,84	Static	Тітхі Правеша
+8,84	Static	Мунданна
+8,84	Static	Різне
+8,918	msctls_statusbar32#59393	Для довідки натисніть F1
+678,55	ComboBox#33302	Хв
+975,55	ComboBox#33373	День
