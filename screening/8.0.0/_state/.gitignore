@@ -1,0 +1,4 @@
+state.db*
+*.tmp
+__pycache__/
+.pytest_cache/

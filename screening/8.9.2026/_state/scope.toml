@@ -1,0 +1,97 @@
+# Межі знімків 8.9.2026 — декларація. Правити тут, на етапі «Межі»; у базу — `state.py apply`. Шляхи — від 8.9.2026/.
+
+[pin.exe]
+value = "f88a07b634944d9e4dee9caa974280ea4bb2be859bd265d0722e3635760f7948"
+what = "SHA-256 програми, яку знято: Jagannatha Hora 8.9.2026"
+[pin.chart]
+value = "ref2030.jhd"
+what = "карта, на якій знято всі екрани"
+
+[zone.journal]
+title = "Текст бази"
+paths = "_state/state.sql _state/SCOPE.md"
+rule = "free"
+[zone.docs]
+title = "Опис бази"
+paths = "_state/README.md"
+rule = "free"
+[zone.machine]
+title = "Межі, перевірки, ETL цієї бази"
+paths = "_state/scope.toml _state/checks.py _state/shots.py _state/extract.py _state/state.py _state/.gitignore"
+rule = "scope"
+
+[zone.capture]
+title = "Знімки, тексти, перелік команд, налаштування проходу"
+paths = "tab-*/* menu-*/* toolbar*/* start*/* _ini/ index.csv screening.json screens.json capture.log README.md"
+rule = "change"
+
+[zone.explained]
+title = "Пояснення різниць з еталоном"
+paths = "_state/explained.toml"
+rule = "change"
+[zone.etalon]
+title = "Еталон 7.66 + 8.0 (лише читається)"
+paths = "../etalon-8.0/tab-*/* ../etalon-8.0/menu-*/* ../etalon-8.0/toolbar*/* ../etalon-8.0/start*/*"
+rule = "free"
+
+[gate.engine]
+who = "auto"
+title = "рушій машини станів цілий і проходить свої тести"
+minutes = 0.1
+zones = "machine"
+
+[gate.whole]
+who = "auto"
+title = "прохід дійшов кінця; кожна виконана команда має цілий знімок і текст, зайвого немає; налаштування ті, з якими знято"
+minutes = 0.1
+zones = "machine capture"
+
+[gate.compare]
+who = "auto"
+title = "числа кожного екрана — як в еталоні 7.66 + 8.0, або різницю пояснено"
+minutes = 0.1
+zones = "machine capture explained etalon"
+
+[gate.etl]
+who = "auto"
+title = "каталог екранів узято з диска без жодного рядка в карантині"
+minutes = 0.1
+zones = "machine capture explained etalon"
+
+[capability.source]
+title = "Знімки"
+promise = "усі екрани випуску 8.9.2026 на тій самій карті й тих самих налаштуваннях, що й 8.0"
+gates = "whole etl"
+
+[capability.release]
+title = "Випуск проти еталона"
+promise = "розрахунок випуску — як у 7.66 + 8.0; кожну різницю названо"
+gates = "compare"
+
+[capability.method]
+title = "Керованість"
+promise = "чи цілі знімки, каже ця база, а не пам'ять"
+gates = "engine etl"
+
+[boundary.frozen]
+kind = "out"
+what = "знімків не перезнімаємо й не правимо: новий прохід — нова тека поруч"
+source = "пропозиція за зразком теки 8.11.2026"
+
+[boundary.skipped]
+kind = "limit"
+what = "команди, що пишуть файли, йдуть у мережу, відкривають браузер, пошту чи довідку, не виконуються: у index.csv вони skip"
+source = "index.csv"
+
+[boundary.ini]
+kind = "limit"
+what = "у копії _ini/jhora-uk.ini після проходу прибрано особистий ключ Google; решта рядків ті самі"
+source = "_ini/jhora-uk.ini"
+[boundary.words]
+kind = "limit"
+what = "еталон англійський, випуск український: порівнюються числа, а не слова"
+source = "etalon-8.0/README.md"
+
+[catalog.screen]
+target = "compared"
+ladder = [["broken", "у теці бракує файлу або він не цілий", "перелік вад"], ["whole", "усі знімки й тексти на місці", "index.csv, gate whole"], ["compared", "кожну різницю з еталоном пояснено", "explained.toml, gate compare"]]

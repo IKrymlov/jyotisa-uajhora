@@ -1,0 +1,78 @@
+# Межі еталона 7.66 + 8.0 — декларація. Правити тут, на етапі «Межі»; у базу — `state.py apply`. Шляхи — від etalon-8.0/.
+
+[pin.base]
+value = "8.0.0"
+what = "основа еталона"
+[pin.alt]
+value = "7.6.6: tab-4-3, tab-8-1"
+what = "звідки взято екрани, де 8.0 помиляється: Кореляція довгот і Прогресії"
+[pin.chart]
+value = "ref2030.jhd"
+what = "карта, на якій знято всі екрани"
+
+[zone.journal]
+title = "Текст бази"
+paths = "_state/state.sql _state/SCOPE.md"
+rule = "free"
+[zone.docs]
+title = "Опис бази"
+paths = "_state/README.md"
+rule = "free"
+[zone.machine]
+title = "Межі, перевірки, ETL цієї бази"
+paths = "_state/scope.toml _state/checks.py _state/shots.py _state/extract.py _state/state.py _state/.gitignore"
+rule = "scope"
+
+[zone.capture]
+title = "Екрани еталона, звідки кожен, лічильники"
+paths = "tab-*/* menu-*/* toolbar*/* start*/* _ini/ _src/ index.csv sources.csv only-7.6.6.csv only-8.0.0.csv etalon.json screens.json README.md"
+rule = "change"
+[zone.sources]
+title = "Знімки 8.0.0 і 7.6.6, з яких зібрано еталон (лише читаються)"
+paths = "../8.0.0/tab-*/* ../8.0.0/menu-*/* ../8.0.0/toolbar*/* ../8.0.0/start*/* ../8.0.0/_ini/ ../8.0.0/README.md ../8.0.0/capture.log ../8.0.0/screening.json ../7.6.6/tab-*/* ../7.6.6/menu-*/* ../7.6.6/toolbar*/* ../7.6.6/start*/* ../7.6.6/_ini/ ../7.6.6/README.md ../7.6.6/capture.log ../7.6.6/screening.json"
+rule = "free"
+
+[gate.engine]
+who = "auto"
+title = "рушій машини станів цілий і проходить свої тести"
+minutes = 0.1
+zones = "machine"
+
+[gate.whole]
+who = "auto"
+title = "кожна команда має цілий знімок і текст, зайвого немає"
+minutes = 0.1
+zones = "machine capture"
+[gate.traced]
+who = "auto"
+title = "кожен файл еталона — байт у байт той, що в знімках-джерелі, названому в sources.csv; лічильники правдиві"
+minutes = 0.1
+zones = "machine capture sources"
+
+[gate.etl]
+who = "auto"
+title = "каталог екранів узято з диска без жодного рядка в карантині"
+minutes = 0.1
+zones = "machine capture sources"
+
+[capability.reference]
+title = "Еталон"
+promise = "один набір екранів, з яким порівнюється кожен новий випуск; про кожен екран відомо, з якої версії він і чому"
+gates = "whole traced etl"
+[capability.method]
+title = "Керованість"
+promise = "чи цілий еталон, каже ця база, а не пам'ять"
+gates = "engine etl"
+
+[boundary.frozen]
+kind = "out"
+what = "знімків не перезнімаємо й не правимо: інший еталон — нова тека поруч"
+source = "пропозиція за зразком теки 8.11.2026"
+[boundary.ephemeris]
+kind = "limit"
+what = "екрани з 7.66 пораховано її Swiss Ephemeris 1.76: Місяць до 12″, Сонце й планети до 1″ від новіших випусків"
+source = "README.md, «Застереження»"
+
+[catalog.screen]
+target = "traced"
+ladder = [["broken", "бракує файлу або він не той, що в джерелі", "перелік вад"], ["traced", "усі файли — точна копія джерела", "sources.csv, gate traced"]]

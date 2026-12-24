@@ -1,0 +1,108 @@
+# Межі передрелізної регресії 8.12.2026 — декларація. Правити тут, на етапі «Межі»; у базу — `state.py apply`. Шляхи — від 8.12.2026/.
+
+[pin.version]
+value = "8.12.2026"
+what = "випуск, який знімаємо"
+[pin.reference]
+value = "../8.11.2026"
+what = "точка відліку: прохід 04.12.2026 — та сама мова, та сама Swiss Ephemeris 2.10.04, ті самі налаштування; тека незмінна"
+[pin.chart]
+value = "ref2030.jhd"
+what = "карта, на якій знято всі екрани"
+
+[zone.journal]
+title = "Текст бази"
+paths = "_state/state.sql _state/SCOPE.md"
+rule = "free"
+[zone.docs]
+title = "Опис бази"
+paths = "_state/README.md"
+rule = "free"
+[zone.machine]
+title = "Межі, перевірки, ETL цієї бази"
+paths = "_state/scope.toml _state/checks.py _state/shots.py _state/extract.py _state/state.py _state/.gitignore"
+rule = "scope"
+
+[zone.explained]
+title = "Причини різниць із точкою відліку"
+paths = "_state/explained.toml"
+rule = "change"
+[zone.capture]
+title = "Знімки, тексти, перелік команд, налаштування проходу"
+paths = "tab-*/* menu-*/* toolbar*/* start*/* _ini/ index.csv screening.json screens.json capture.log README.md"
+rule = "change"
+[zone.reference]
+title = "Попередні проходи 8.11.2026 і 8.9.2026 (лише читаються)"
+paths = "../8.11.2026/tab-*/* ../8.11.2026/menu-*/* ../8.11.2026/toolbar*/* ../8.11.2026/start*/* ../8.11.2026/_ini/ ../8.11.2026/index.csv ../8.9.2026/tab-*/* ../8.9.2026/menu-*/* ../8.9.2026/toolbar*/* ../8.9.2026/start*/* ../8.9.2026/_ini/ ../8.9.2026/index.csv"
+rule = "free"
+[zone.build]
+title = "Програма, яку знімаємо, і її збірка для знімання"
+paths = "$JHORA8UA2026_HOME/bin/ $JHORA8UA2026_HOME/../../../Screening/JHora_8.12.2026/bin/ $JHORA8UA2026_HOME/../../../Screening/JHora_8.12.2026/jhcore/jhora.ini $JHORA8UA2026_HOME/../../../Screening/JHora_8.12.2026/jhcore/jhora-uk.ini $JHORA8UA2026_HOME/../../../Screening/JHora_8.12.2026/test-data/"
+rule = "free"
+
+[gate.engine]
+who = "auto"
+title = "рушій машини станів цілий і проходить свої тести"
+minutes = 0.1
+zones = "machine"
+
+[gate.drift]
+who = "auto"
+title = "точка відліку годиться: від 8.9.2026 вона відрізняється лише числами Swiss Ephemeris 2.10.04, крім названих екранів"
+minutes = 0.1
+zones = "machine reference"
+[gate.ready]
+who = "auto"
+title = "збірка для знімання — точно ця програма з налаштуваннями попереднього проходу, лише для читання, одна карта"
+minutes = 0.1
+zones = "machine build reference"
+[gate.capture]
+who = "auto"
+title = "прохід дійшов кінця, знімки цілі, знято саме чинну програму, команди ті самі, що в точці відліку"
+minutes = 0.1
+zones = "machine capture build reference"
+[gate.compare]
+who = "auto"
+title = "кожен екран — рядок у рядок і точка в точку як у точці відліку, або різницю пояснено"
+minutes = 0.3
+zones = "machine capture explained reference"
+
+[gate.etl]
+who = "auto"
+title = "каталог екранів узято з диска без жодного рядка в карантині"
+minutes = 0.1
+zones = "machine capture explained reference"
+
+[capability.regression]
+title = "Передрелізна регресія"
+promise = "усі екрани програми знято автоматично; кожну різницю з попереднім проходом названо й пояснено"
+gates = "capture compare etl"
+[capability.trust]
+title = "Чесність порівняння"
+promise = "знято саме ту програму, що випускається, і порівняно з придатною точкою відліку"
+gates = "ready drift capture"
+[capability.method]
+title = "Керованість"
+promise = "що знято, що пояснено й що лишилося, каже ця база, а не пам'ять"
+gates = "engine etl"
+
+[boundary.reference]
+kind = "out"
+what = "теку 8.11.2026 не видаляємо й не міняємо: вона — точка відліку"
+source = "слово автора 25.12.2026"
+[boundary.presets]
+kind = "out"
+what = "прохід іде з налаштуваннями проходу 8.11.2026; пресети й нові режими розрахунку вмикають тести бібліотеки, а не цей прохід"
+source = "пропозиція: інакше різниці програми змішаються з різницями налаштувань"
+[boundary.skipped]
+kind = "limit"
+what = "команди, що пишуть файли, йдуть у мережу, відкривають браузер, пошту чи довідку, не виконуються: у index.csv вони skip"
+source = "index.csv"
+[boundary.onechart]
+kind = "limit"
+what = "одна карта (2030 рік) і одна тема: інші карти тримає регресія текстових звітів"
+source = "8.11.2026/screening.json"
+
+[catalog.screen]
+target = "compared"
+ladder = [["missing", "ще не знято", "точка відліку має таку теку, а прохід — ні"], ["broken", "у теці бракує файлу або він не цілий", "перелік вад"], ["captured", "знято, різниці не пояснено", "gate capture"], ["compared", "кожну різницю з точкою відліку пояснено", "explained.toml, gate compare"]]

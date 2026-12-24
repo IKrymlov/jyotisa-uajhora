@@ -1,0 +1,40 @@
+$ _state/extract.py
+# 2026-12-25 01:27:38
+
+menu-128               screen    traced     Головне меню · файлів 249 · etalon-8.0/menu-128 Головне меню
+start                  screen    traced     Початковий екран · файлів 3 · etalon-8.0/start Початковий екран
+tab-0-0                screen    traced     Чакри - Багато варґ · файлів 333 · etalon-8.0/tab-0-0 Чакри - Багато варґ
+tab-0-1                screen    traced     Чакри - Дві варґи разом · файлів 263 · etalon-8.0/tab-0-1 Чакри - Дві варґи разом
+tab-0-2                screen    traced     Чакри - Каалачакра · файлів 33 · etalon-8.0/tab-0-2 Чакри - Каалачакра
+tab-0-3                screen    traced     Чакри - Сарватобхадра · файлів 61 · etalon-8.0/tab-0-3 Чакри - Сарватобхадра
+tab-0-4                screen    traced     Чакри - Кота Чакра · файлів 11 · etalon-8.0/tab-0-4 Чакри - Кота Чакра
+tab-0-5                screen    traced     Чакри - Сур'я Каланала · файлів 33 · etalon-8.0/tab-0-5 Чакри - Сур'я Каланала
+tab-0-6                screen    traced     Чакри - Чандра Каланала · файлів 33 · etalon-8.0/tab-0-6 Чакри - Чандра Каланала
+tab-0-7                screen    traced     Чакри - Сударшана · файлів 31 · etalon-8.0/tab-0-7 Чакри - Сударшана
+tab-0-8                screen    traced     Чакри - Шула · файлів 33 · etalon-8.0/tab-0-8 Чакри - Шула
+tab-0-9                screen    traced     Чакри - Тріпатакі · файлів 32 · etalon-8.0/tab-0-9 Чакри - Тріпатакі
+tab-1-0                screen    traced     Основи - Головне · файлів 149 · etalon-8.0/tab-1-0 Основи - Головне
+tab-1-1                screen    traced     Основи - Доми · файлів 36 · etalon-8.0/tab-1-1 Основи - Доми
+tab-1-2                screen    traced     Основи - Управителі амш · файлів 58 · etalon-8.0/tab-1-2 Основи - Управителі амш
+tab-1-3                screen    traced     Основи - KP · файлів 18 · etalon-8.0/tab-1-3 Основи - KP
+tab-2-0                screen    traced     Сили - Аштакаварґа · файлів 3 · etalon-8.0/tab-2-0 Сили - Аштакаварґа
+tab-2-1                screen    traced     Сили - Інші сили · файлів 85 · etalon-8.0/tab-2-1 Сили - Інші сили
+tab-2-2                screen    traced     Сили - Діаграми · файлів 25 · etalon-8.0/tab-2-2 Сили - Діаграми
+tab-3-0                screen    traced     Даші - Накшатра даші · файлів 111 · etalon-8.0/tab-3-0 Даші - Накшатра даші
+tab-3-1                screen    traced     Даші - Расі даші · файлів 66 · etalon-8.0/tab-3-1 Даші - Расі даші
+tab-3-2                screen    traced     Даші - Інші даші · файлів 48 · etalon-8.0/tab-3-2 Даші - Інші даші
+tab-4-0                screen    traced     Транзити - Основні транзити · файлів 55 · etalon-8.0/tab-4-0 Транзити - Основні транзити
+tab-4-1                screen    traced     Транзити - Календар транзитів · файлів 5 · etalon-8.0/tab-4-1 Транзити - Календар транзитів
+tab-4-2                screen    traced     Транзити - Спец. пошук · файлів 9 · etalon-8.0/tab-4-2 Транзити - Спец. пошук
+tab-4-3                screen    traced     Транзити - Кореляція довгот · файлів 19 · etalon-8.0/tab-4-3 Транзити - Кореляція довгот
+tab-5                  screen    traced     Таджака · файлів 48 · etalon-8.0/tab-5 Таджака
+tab-6                  screen    traced     Тітхі Правеша · файлів 51 · etalon-8.0/tab-6 Тітхі Правеша
+tab-7                  screen    traced     Мунданна · файлів 90 · etalon-8.0/tab-7 Мунданна
+tab-8-0                screen    traced     Різне - Кут. повернення · файлів 25 · etalon-8.0/tab-8-0 Різне - Кут. повернення
+tab-8-1                screen    traced     Різне - Прогресії · файлів 24 · etalon-8.0/tab-8-1 Різне - Прогресії
+tab-8-2                screen    traced     Різне - Прашна · файлів 10 · etalon-8.0/tab-8-2 Різне - Прашна
+tab-8-3                screen    traced     Різне - Панчанґа · файлів 22 · etalon-8.0/tab-8-3 Різне - Панчанґа
+tab-8-4                screen    traced     Різне - Лаґху Парашарі · файлів 65 · etalon-8.0/tab-8-4 Різне - Лаґху Парашарі
+toolbar                screen    traced     Панель інструментів · файлів 30 · etalon-8.0/toolbar Панель інструментів
+пунктів 35: screen traced 35
+# зелена, 2 с

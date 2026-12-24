@@ -1,0 +1,16 @@
+$ engine.py selfcheck
+# 2026-12-25 01:27:32
+
+.......................................                                  [100%]
+============================== warnings summary ===============================
+D:\Development\soft\Python315\Lib\site-packages\_pytest\pathlib.py:123
+  D:\Development\soft\Python315\Lib\site-packages\_pytest\pathlib.py:123: PytestWarning: (rm_rf) error removing \\?\T:\TEMP\pytest-of-Yurii\garbage-02b1df81-9adf-44d6-a738-fa9cb699ae4a
+  <class 'OSError'>: [WinError 145] Папка не пуста: '\\\\?\\T:\\TEMP\\pytest-of-Yurii\\garbage-02b1df81-9adf-44d6-a738-fa9cb699ae4a'
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+39 passed, 1 warning in 4.42s
+
+рушій 145576e7c03e: 39 passed, 1 warning in 4.42s
+
+# зелена, 5 с

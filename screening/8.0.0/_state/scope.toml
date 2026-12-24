@@ -1,0 +1,68 @@
+# Межі знімків 8.0.0 — декларація. Правити тут, на етапі «Межі»; у базу — `state.py apply`. Шляхи — від 8.0.0/.
+
+[pin.exe]
+value = "3ddbe5fb0458ad1f0ad91b002c7efb8bba9f08891d3f46190aba97d570b17908"
+what = "SHA-256 програми, яку знято: Jagannatha Hora 8.0"
+[pin.chart]
+value = "ref2030.jhd"
+what = "карта, на якій знято всі екрани"
+
+[zone.journal]
+title = "Текст бази"
+paths = "_state/state.sql _state/SCOPE.md"
+rule = "free"
+[zone.docs]
+title = "Опис бази"
+paths = "_state/README.md"
+rule = "free"
+[zone.machine]
+title = "Межі, перевірки, ETL цієї бази"
+paths = "_state/scope.toml _state/checks.py _state/shots.py _state/extract.py _state/state.py _state/.gitignore"
+rule = "scope"
+
+[zone.capture]
+title = "Знімки, тексти, перелік команд, налаштування проходу"
+paths = "tab-*/* menu-*/* toolbar*/* start*/* _ini/ index.csv screening.json screens.json capture.log README.md"
+rule = "change"
+
+[gate.engine]
+who = "auto"
+title = "рушій машини станів цілий і проходить свої тести"
+minutes = 0.1
+zones = "machine"
+
+[gate.whole]
+who = "auto"
+title = "прохід дійшов кінця; кожна виконана команда має цілий знімок і текст, зайвого немає; налаштування ті, з якими знято"
+minutes = 0.1
+zones = "machine capture"
+
+[gate.etl]
+who = "auto"
+title = "каталог екранів узято з диска без жодного рядка в карантині"
+minutes = 0.1
+zones = "machine capture"
+
+[capability.source]
+title = "Знімки"
+promise = "усі екрани Jagannatha Hora 8.0 на одній карті: основа еталона"
+gates = "whole etl"
+
+[capability.method]
+title = "Керованість"
+promise = "чи цілі знімки, каже ця база, а не пам'ять"
+gates = "engine etl"
+
+[boundary.frozen]
+kind = "out"
+what = "знімків не перезнімаємо й не правимо: новий прохід — нова тека поруч"
+source = "пропозиція за зразком теки 8.11.2026"
+
+[boundary.skipped]
+kind = "limit"
+what = "команди, що пишуть файли, йдуть у мережу, відкривають браузер, пошту чи довідку, не виконуються: у index.csv вони skip"
+source = "index.csv"
+
+[catalog.screen]
+target = "whole"
+ladder = [["broken", "у теці бракує файлу або він не цілий", "перелік вад"], ["whole", "усі знімки й тексти на місці", "index.csv, gate whole"]]
