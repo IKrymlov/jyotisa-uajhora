@@ -118,6 +118,7 @@ INSERT INTO journal(id,at,command) VALUES(5, '2026-12-25 01:27', 'apply');
 INSERT INTO journal(id,at,command) VALUES(6, '2026-12-25 01:28', 'decide теку e:\Softworks\IKrymlov\BasicProjects\jyotisa-uajhora\screening\8.11.2026\ - ми не видаляємо і не міняємо... створимо нову --source чат 25.12.2026');
 INSERT INTO journal(id,at,command) VALUES(7, '2026-12-25 01:28', 'decide Нова тека буде screening\8.12.2026\ із базою 8.12. ми не встигли реліз випустити 8.11 тому можна перейменувати нашу версію на 8.12 --source чат 25.12.2026');
 INSERT INTO journal(id,at,command) VALUES(8, '2026-12-25 01:28', 'confirm reference --decision 1');
+INSERT INTO journal(id,at,command) VALUES(9, '2026-12-25 15:49', 'run ready');
 INSERT INTO ladder(kind,level,ord,title,proof) VALUES('screen', 'broken', 2, 'у теці бракує файлу або він не цілий', 'перелік вад');
 INSERT INTO ladder(kind,level,ord,title,proof) VALUES('screen', 'captured', 3, 'знято, різниці не пояснено', 'gate capture');
 INSERT INTO ladder(kind,level,ord,title,proof) VALUES('screen', 'compared', 4, 'кожну різницю з точкою відліку пояснено', 'explained.toml, gate compare');
@@ -130,6 +131,7 @@ INSERT INTO run(id,gate,ok,result,log,note,decision,head,at) VALUES(1, 'engine',
 INSERT INTO run(id,gate,ok,result,log,note,decision,head,at) VALUES(2, 'ready', 1, 'файлів 127, програма 3106e843, бібліотека 841cad17; можна знімати', 'logs/2026/12/25/01-27-32_gate_8.12.2026_ready.log', '', NULL, '8d2faaa5', '2026-12-25 01:27');
 INSERT INTO run(id,gate,ok,result,log,note,decision,head,at) VALUES(3, 'drift', 1, 'екранів 759: тотожні 463, лише інші числа 292, названо 4; ґрахи в D-1 не далі 0.36″', 'logs/2026/12/25/01-27-32_gate_8.12.2026_drift.log', '', NULL, '8d2faaa5', '2026-12-25 01:27');
 INSERT INTO run(id,gate,ok,result,log,note,decision,head,at) VALUES(4, 'etl', 1, 'пунктів 35: screen missing 35', 'logs/2026/12/25/01-27-38_gate_8.12.2026_etl.log', '', NULL, '8d2faaa5', '2026-12-25 01:27');
+INSERT INTO run(id,gate,ok,result,log,note,decision,head,at) VALUES(5, 'ready', 1, 'файлів 127, програма 3106e843, бібліотека 841cad17; можна знімати', 'logs/2026/12/25/15-49-32_gate_8.12.2026_ready.log', '', NULL, '2c6e2eba', '2026-12-25 15:49');
 INSERT INTO run_zone(run,zone,sha) VALUES(1, 'machine', '2d3e5037af64213a');
 INSERT INTO run_zone(run,zone,sha) VALUES(2, 'build', '598aa42df6ab93be');
 INSERT INTO run_zone(run,zone,sha) VALUES(2, 'machine', '2d3e5037af64213a');
@@ -140,6 +142,9 @@ INSERT INTO run_zone(run,zone,sha) VALUES(4, 'capture', '4f53cda18c2baa0c');
 INSERT INTO run_zone(run,zone,sha) VALUES(4, 'explained', '1c81cf4e5204a354');
 INSERT INTO run_zone(run,zone,sha) VALUES(4, 'machine', '2d3e5037af64213a');
 INSERT INTO run_zone(run,zone,sha) VALUES(4, 'reference', 'cd681d0bdde35dcb');
+INSERT INTO run_zone(run,zone,sha) VALUES(5, 'build', 'e8ed4c703bc9058c');
+INSERT INTO run_zone(run,zone,sha) VALUES(5, 'machine', '2d3e5037af64213a');
+INSERT INTO run_zone(run,zone,sha) VALUES(5, 'reference', 'cd681d0bdde35dcb');
 INSERT INTO snapshot(id,zone,sha) VALUES(1, 'journal', '0e01c3b162d71432');
 INSERT INTO snapshot(id,zone,sha) VALUES(2, 'docs', 'ff31f3b906f608aa');
 INSERT INTO snapshot(id,zone,sha) VALUES(3, 'machine', '2d3e5037af64213a');
@@ -154,4 +159,4 @@ INSERT INTO zone(id,ord,title,paths,rule) VALUES('explained', 40, 'Причин�
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('journal', 10, 'Текст бази', '_state/state.sql _state/SCOPE.md', 'free');
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('machine', 30, 'Межі, перевірки, ETL цієї бази', '_state/scope.toml _state/checks.py _state/shots.py _state/extract.py _state/state.py _state/.gitignore', 'scope');
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('reference', 60, 'Попередні проходи 8.11.2026 і 8.9.2026 (лише читаються)', '../8.11.2026/tab-*/* ../8.11.2026/menu-*/* ../8.11.2026/toolbar*/* ../8.11.2026/start*/* ../8.11.2026/_ini/ ../8.11.2026/index.csv ../8.9.2026/tab-*/* ../8.9.2026/menu-*/* ../8.9.2026/toolbar*/* ../8.9.2026/start*/* ../8.9.2026/_ini/ ../8.9.2026/index.csv', 'free');
--- sha256 312714638d9273fa89c0246013740cef81c029213ced0e24afebe889b5064b34
+-- sha256 f5616b00b893306b342358eae37d2cafc9774cb50aebeea1f5921e2d237e08a4
