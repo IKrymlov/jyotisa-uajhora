@@ -11,6 +11,7 @@ LAST = ROOT.parent / '8.11.2026'                                           # п�
 HOW = {}
 PASSES = {ROOT: ('', 'jhora-uk.exe'), PLAIN: ('-nodll', 'jhora-uk.exe'), ORIG: ('-orig', 'jhora.exe')}      # прохід: (суфікс збірки, програма)
 DIST_INI = ROOT.parents[4] / 'Holidates' / 'jyotisa-uajhora' / 'etc' / 'v8.11' / 'uk_exe' / 'jhora8uk' / 'jhcore'      # налаштування поставки
+AS_ORIGINAL = {b'SahamaNilakantha': b'0', b'OriginalJHoraLagna': b'1'}     # слово автора: скринінг іде з лаґною й сахамами оригіналу, інакше зсув лаґни на Δψ дає хибні різниці
 NOT_SHIPPED = ('bin/jhora.exe.orig-backup', '.gitattributes', '.gitignore')
 
 
@@ -42,8 +43,10 @@ def ready(app, build, dist, dll):
     free = [n for n, p in mine.items() if p.stat().st_mode & stat.S_IWRITE]
     shots.need(not free, f'{build.name}: не лише для читання: {shots.short(free)}')
     uk = mine['jhcore/jhora-uk.ini'].read_bytes()
-    drop = (b'ApiKey=', b'[Tips]', b'ShowOnStart=')                         # свідомі відмінності: ключа Google нема, «Порада дня» вимкнена
+    drop = (b'ApiKey=', b'[Tips]', b'ShowOnStart=', *(k + b'=' for k in AS_ORIGINAL))   # свідомі відмінності: ключа Google нема, «Порада дня» вимкнена, лаґна й сахами — як в оригіналі
     shots.need(lines(mine['jhcore/jhora-uk.ini'], drop) == lines(dist / 'jhora-uk.ini', drop), f'{build.name}: jhora-uk.ini не той, що в поставці')
+    if dll:                                                                 # ці два ключі читає лише бібліотека
+        shots.need(all([x for x in uk.splitlines() if x.startswith(k + b'=')] == [k + b'=' + v] for k, v in AS_ORIGINAL.items()), f'{build.name}: лаґна й сахами не як в оригіналі')
     shots.need('Current=Експериментальний'.encode('cp1251') in uk.splitlines(), f'{build.name}: пресет не «Експериментальний»')
     shots.need(b'ShowOnStart=0' in uk.splitlines() and not re.search(rb'(?m)^ApiKey=[^\r\n]', uk), f'{build.name}: «Порада дня» не вимкнена або лишився ключ Google')
     return len(mine), shots.sha(mine['bin/jhora-uk.exe'])[:8]
