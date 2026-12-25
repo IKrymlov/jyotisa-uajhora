@@ -1,10 +1,10 @@
-"""ETL каталогу: пункт — тека екранів із точки відліку або з проходу, щабель — з диска й порівняння. rows() віддає (id, вид, назва, щабель, чим доведено, звідки)."""
+"""ETL каталогу: пункт — тека екранів із проходу 04.12 або з цього, щабель — з диска й порівняння. rows() віддає (id, вид, назва, щабель, чим доведено, звідки)."""
 import checks, shots
 
 
 def rows():
-    want = {r['folder'] for r in shots.table(checks.REF / 'index.csv')} | {'start Початковий екран'}
-    taken = (checks.ROOT / 'index.csv').is_file()
+    want = {r['folder'] for r in shots.table(checks.LAST / 'index.csv')} | {'start Початковий екран'}
+    taken = checks.taken()
     have = {d.name for d in shots.folders(checks.ROOT)} if taken else set()
     bad = shots.whole(checks.ROOT, **checks.HOW) if taken else {}
     if '' in bad:
