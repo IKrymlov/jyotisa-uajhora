@@ -1,0 +1,6 @@
+$ checks.py capture
+# 2026-12-25 22:38:32
+
+8.12.2026: тек 35, знімків 1414, команд 790: absent 3, exit-after-dialog 2, ok 759, skip 26 · 8.12.2026-nodll: тек 35, знімків 1412, команд 790: absent 3, exit-after-dialog 2, ok 759, skip 26 · 8.12.2026-orig: тек 35, знімків 1408, команд 790: absent 3, exit-after-dialog 2, ok 757, skip 28; нових команд проти 8.11.2026: 1
+
+# зелена, 1 с

@@ -151,7 +151,7 @@
 160,430	5:58:43
 160,450	18:18:31
 160,470	29.6646
-160,500	24-16-05.56
+160,500	24-15-49.22
 160,520	6:36:40
 160,540	Крішна Двадаші (Me)
 160,560	  [Віджая]
@@ -736,7 +736,7 @@
 1081,348	Sc
 1128,348	Pi
 # CONTROLS
-0,0	Afx:400000:b:10003:6:84e05fb	Джаганнатха Хора - ref2030.jhd
+0,0	Afx:400000:b:10003:6:3b9e0327	Джаганнатха Хора - ref2030.jhd
 8,84	Static	Чакри
 426,119	LV	Об'єкт | D-1 | D-9 | D-2 (CnL) | D-3 (трад.) | D-4 | D-5 | D-6 | D-7 (трад.) | D-8 | D-10 (трад.) | D-11 | D-12 (трад.) | D-16 (трад.) | D-20 (трад.) | D-24 (трад.) | D-27 (трад.) | D-30 | D-40 | D-45 | D-60 (трад.) | D-81 | D-108 | D-144
 426,119	LV	Лаґна | Vi | Ta | Cn | Cp | Sg | Pi | Sg | Ge | Sc | Vi | Ar | Aq | Cn | Ta | Ge | Le | Pi | Ta | Vi | Aq | Ar | Vi | Sg
@@ -775,7 +775,7 @@
 426,119	LV	Прана-спхута | Vi | Ta | Le | Cp | Pi | Pi | Cp | Ge | Sg | Li | Ta | Pi | Le | Ge | Le | Vi | Pi | Cn | Sg | Ta | Vi | Ar | Vi
 426,119	LV	Деха-спхута | Le | Ge | Le | Le | Sc | Aq | Ta | Li | Aq | Sc | Pi | Sc | Cp | Ge | Pi | Sg | Aq | Ar | Li | Pi | Ge | Ar | Vi
 426,119	LV	Мрітью-спхута | Ge | Aq | Le | Li | Vi | Sg | Ge | Vi | Sc | Li | Cn | Sc | Cn | Ta | Cn | Li | Sg | Sc | Vi | Li | Sg | Ta | Cn
-426,119	LV	Сукшма тріспхута | Ar | Cn | Le | Le | Cn | Aq | Ge | Ge | Ge | Cn | Cn | Le | Vi | Li | Ar | Cp | Sg | Ta | Cn | Sg | Cn | Le | Vi
+426,119	LV	Сукшма тріспхута | Ar | Cn | Le | Le | Cn | Aq | Ge | Ge | Ge | Cn | Cn | Le | Vi | Li | Ar | Cp | Sg | Ta | Cn | Sg | Le | Le | Vi
 426,119	LV	Тітхі-спхута | Ar | Vi | Cn | Le | Li | Sg | Cn | Le | Le | Vi | Li | Sc | Cp | Pi | Li | Cn | Sg | Pi | Ge | Pi | Pi | Sg | Sg
 426,119	LV	Йога-спхута (Сонце-Міс) | Pi | Pi | Le | Sc | Sg | Sc | Pi | Pi | Pi | Le | Pi | Aq | Pi | Pi | Ge | Aq | Sc | Sg | Cn | Sg | Sg | Li | Le
 426,119	LV	Раху-тітхі-спхута | Sg | Ta | Le | Sg | Sg | Ar | Ar | Sg | Le | Cp | Vi | Cp | Cp | Li | Li | Cn | Ar | Le | Ta | Ge | Cp | Ta | Ta
@@ -826,7 +826,7 @@
 426,119	LV	V10 | Pi | Cn | Cp | Sc | Sg | Vi | Ar | Le | Ta | Pi | Ar | Aq | Cp | Cp | Ar | Aq | Vi | Pi | Cn | Ar | Le | Sc | Ar
 426,119	LV	V11 | Ar | Le | Le | Sg | Ta | Li | Ta | Sc | Ar | Aq | Cn | Pi | Le | Ar | Cp | Pi | Li | Ar | Aq | Ta | Sc | Li | Ta
 426,119	LV	V12 | Cn | Sc | Vi | Pi | Ar | Cp | Sg | Sg | Ta | Cn | Le | Aq | Vi | Cp | Le | Aq | Cp | Cn | Pi | Sg | Sg | Cn | Sg
-426,119	LV	Кунда | Ar | Cn | Le | Le | Cn | Sg | Ge | Ge | Cn | Le | Le | Vi | Li | Sg | Ge | Pi | Sg | Le | Li | Ta | Aq | Ar | Vi
+426,119	LV	Кунда | Ar | Cn | Le | Le | Cn | Sg | Ge | Cn | Cn | Le | Le | Vi | Li | Sg | Ge | Pi | Sg | Vi | Sc | Ge | Pi | Ta | Sc
 426,119	LV	Йога-спхута | Cn | Cn | Cn | Cn | Cn | Ta | Li | Cp | Ar | Pi | Cp | Cn | Ta | Ta | Le | Aq | Ta | Sg | Cn | Sc | Sg | Aq | Ta
 426,119	LV	Авайога-спхута | Cp | Pi | Cn | Cp | Ar | Vi | Sc | Vi | Ge | Sc | Li | Ar | Le | Vi | Aq | Aq | Vi | Vi | Ta | Ge | Sg | Li | Li
 423,117	Static	Головне
