@@ -61,14 +61,14 @@
 |  | хто | що бере |
 |---|---|---|
 
-## Каталог: нижче цілі 35
+## Каталог: ціль досягнуто 35
 
 | вид | щабель | що це | чим доведено | пунктів |
 |---|---|---|---|---|
 | screen | missing | ще не знято | прохід 04.12 має таку теку, а цей — ні | 0 |
 | screen | broken | у теці бракує файлу або він не цілий | перелік вад | 0 |
-| screen | captured | знято, різниці не пояснено | gate capture | 35 |
-| screen | compared | кожну різницю з точкою відліку пояснено | explained.toml, gate compare | 0 |
+| screen | captured | знято, різниці не пояснено | gate capture | 0 |
+| screen | compared | кожну різницю з точкою відліку пояснено | explained.toml, gate compare | 35 |
 
 ## Винятки каталогу: інша ціль, ніж в усього виду
 
@@ -79,41 +79,6 @@
 
 |  | що | зараз | ціль | доказ |
 |---|---|---|---|---|
-| `menu-128` | Головне меню | captured | compared | не пояснено: menu-128/orig:32935, menu-128/orig:33078, menu-128/orig:57664, menu-128/dll:32772, menu-128/dll:32774, menu-128/dll:32775 … і ще 67 |
-| `start` | Початковий екран | captured | compared | не пояснено: start/dll:start |
-| `tab-0-0` | Чакри - Багато варґ | captured | compared | не пояснено: tab-0-0/dll:32777, tab-0-0/dll:32778, tab-0-0/dll:32782, tab-0-0/dll:32783, tab-0-0/dll:32784, tab-0-0/dll:32785 … і ще 154 |
-| `tab-0-1` | Чакри - Дві варґи разом | captured | compared | не пояснено: tab-0-1/dll:32777.153, tab-0-1/dll:32778.153, tab-0-1/dll:32782.153, tab-0-1/dll:32783.153, tab-0-1/dll:32784.153, tab-0-1/dll:32785.153 … і ще 79 |
-| `tab-0-2` | Чакри - Каалачакра | captured | compared | не пояснено: tab-0-2/dll:33091, tab-0-2/dll:33092, tab-0-2/dll:33093, tab-0-2/dll:33094, tab-0-2/dll:33095, tab-0-2/dll:33096 … і ще 4 |
-| `tab-0-3` | Чакри - Сарватобхадра | captured | compared | не пояснено: tab-0-3/dll:32959, tab-0-3/dll:32960, tab-0-3/dll:32961, tab-0-3/dll:32962, tab-0-3/dll:32963, tab-0-3/dll:32964 … і ще 12 |
-| `tab-0-4` | Чакри - Кота Чакра | captured | compared | не пояснено: tab-0-4/dll:33020, tab-0-4/dll:33127, tab-0-4/dll:tab-0-4 |
-| `tab-0-5` | Чакри - Сур'я Каланала | captured | compared | не пояснено: tab-0-5/dll:33091.152, tab-0-5/dll:33092.152, tab-0-5/dll:33093.152, tab-0-5/dll:33094.152, tab-0-5/dll:33095.152, tab-0-5/dll:33096.152 … і ще 4 |
-| `tab-0-6` | Чакри - Чандра Каланала | captured | compared | не пояснено: tab-0-6/dll:33091.152.0-6, tab-0-6/dll:33092.152.0-6, tab-0-6/dll:33093.152.0-6, tab-0-6/dll:33094.152.0-6, tab-0-6/dll:33095.152.0-6, tab-0-6/dll:33096.152.0-6 … і ще 4 |
-| `tab-0-7` | Чакри - Сударшана | captured | compared | не пояснено: tab-0-7/dll:33091.152.0-7, tab-0-7/dll:33092.152.0-7, tab-0-7/dll:33093.152.0-7, tab-0-7/dll:33094.152.0-7, tab-0-7/dll:33095.152.0-7, tab-0-7/dll:33096.152.0-7 … і ще 4 |
-| `tab-0-8` | Чакри - Шула | captured | compared | не пояснено: tab-0-8/dll:33091.152.0-8, tab-0-8/dll:33092.152.0-8, tab-0-8/dll:33093.152.0-8, tab-0-8/dll:33094.152.0-8, tab-0-8/dll:33095.152.0-8, tab-0-8/dll:33096.152.0-8 … і ще 4 |
-| `tab-0-9` | Чакри - Тріпатакі | captured | compared | не пояснено: tab-0-9/dll:33091.152.0-9, tab-0-9/dll:33092.152.0-9, tab-0-9/dll:33093.152.0-9, tab-0-9/dll:33094.152.0-9, tab-0-9/dll:33095.152.0-9, tab-0-9/dll:33096.152.0-9 … і ще 4 |
-| `tab-1-0` | Основи - Головне | captured | compared | не пояснено: tab-1-0/orig:32893, tab-1-0/dll:32821, tab-1-0/dll:32822, tab-1-0/dll:32823, tab-1-0/dll:32824, tab-1-0/dll:32825 … і ще 42 |
-| `tab-1-1` | Основи - Доми | captured | compared | не пояснено: tab-1-1/dll:32995, tab-1-1/dll:32996, tab-1-1/dll:32997, tab-1-1/dll:32998, tab-1-1/dll:32999, tab-1-1/dll:33000 … і ще 11 |
-| `tab-1-2` | Основи - Управителі амш | captured | compared | не пояснено: tab-1-2/dll:32915, tab-1-2/dll:32916, tab-1-2/dll:32917, tab-1-2/dll:32918, tab-1-2/dll:32919, tab-1-2/dll:32920 … і ще 13 |
-| `tab-1-3` | Основи - KP | captured | compared | не пояснено: tab-1-3/dll:33011, tab-1-3/dll:33012, tab-1-3/dll:33013, tab-1-3/dll:33014, tab-1-3/dll:33015, tab-1-3/dll:33016 … і ще 3 |
-| `tab-2-0` | Сили - Аштакаварґа | captured | compared | не пояснено: tab-2-0/dll:tab-2-0 |
-| `tab-2-1` | Сили - Інші сили | captured | compared | не пояснено: tab-2-1/dll:32844, tab-2-1/dll:32897, tab-2-1/dll:32898, tab-2-1/dll:32904, tab-2-1/dll:32905, tab-2-1/dll:32906 … і ще 34 |
-| `tab-2-2` | Сили - Діаграми | captured | compared | не пояснено: tab-2-2/dll:33169, tab-2-2/dll:33170, tab-2-2/dll:33171, tab-2-2/dll:33172, tab-2-2/dll:33174, tab-2-2/dll:33175 … і ще 2 |
-| `tab-3-0` | Даші - Накшатра даші | captured | compared | не пояснено: tab-3-0/dll:32846, tab-3-0/dll:32847, tab-3-0/dll:32848, tab-3-0/dll:32854, tab-3-0/dll:32855, tab-3-0/dll:32856 … і ще 27 |
-| `tab-3-1` | Даші - Расі даші | captured | compared | не пояснено: tab-3-1/dll:32849, tab-3-1/dll:32850, tab-3-1/dll:32851, tab-3-1/dll:32867, tab-3-1/dll:32868, tab-3-1/dll:32869 … і ще 16 |
-| `tab-3-2` | Даші - Інші даші | captured | compared | не пояснено: tab-3-2/dll:32852, tab-3-2/dll:32853, tab-3-2/dll:32863, tab-3-2/dll:32864, tab-3-2/dll:32865, tab-3-2/dll:32866 … і ще 10 |
-| `tab-4-0` | Транзити - Основні транзити | captured | compared | не пояснено: tab-4-0/dll:32948, tab-4-0/dll:32949, tab-4-0/dll:32950, tab-4-0/dll:32951, tab-4-0/dll:32952, tab-4-0/dll:32953 … і ще 11 |
-| `tab-4-1` | Транзити - Календар транзитів | captured | compared | не пояснено: tab-4-1/dll:btn-4-1-1000, tab-4-1/dll:tab-4-1 |
-| `tab-4-2` | Транзити - Спец. пошук | captured | compared | не пояснено: tab-4-2/dll:btn-4-2-1000, tab-4-2/dll:btn-4-2-1001, tab-4-2/dll:tab-4-2 |
-| `tab-4-3` | Транзити - Кореляція довгот | captured | compared | не пояснено: tab-4-3/dll:33366, tab-4-3/dll:btn-4-3-1000, tab-4-3/dll:btn-4-3-1001, tab-4-3/dll:btn-4-3-1007, tab-4-3/dll:btn-4-3-1008, tab-4-3/dll:tab-4-3 |
-| `tab-5` | Таджака | captured | compared | не пояснено: tab-5/dll:btn-5-1000, tab-5/dll:btn-5-1000.dasa-1002, tab-5/dll:btn-5-1000.dasa-1008, tab-5/dll:btn-5-1000.dasa-1017, tab-5/dll:btn-5-1001, tab-5/dll:btn-5-1002 … і ще 11 |
-| `tab-6` | Тітхі Правеша | captured | compared | не пояснено: tab-6/dll:btn-6-1000, tab-6/dll:btn-6-1000.dasa-1014, tab-6/dll:btn-6-1000.dasa-1017, tab-6/dll:btn-6-1000.dasa-1018, tab-6/dll:btn-6-1000.dasa-1023, tab-6/dll:btn-6-1001 … і ще 11 |
-| `tab-7` | Мунданна | captured | compared | не пояснено: tab-7/dll:btn-7-1014, tab-7/dll:btn-7-1015, tab-7/dll:btn-7-1015.dasa-1014, tab-7/dll:btn-7-1016, tab-7/dll:btn-7-1018, tab-7/dll:btn-7-1018.dasa-1014 … і ще 23 |
-| `tab-8-0` | Різне - Кут. повернення | captured | compared | не пояснено: tab-8-0/dll:btn-8-0-1001, tab-8-0/dll:btn-8-0-1004, tab-8-0/dll:btn-8-0-1014, tab-8-0/dll:btn-8-0-1017, tab-8-0/dll:btn-8-0-1018, tab-8-0/dll:btn-8-0-1019 … і ще 2 |
-| `tab-8-1` | Різне - Прогресії | captured | compared | не пояснено: tab-8-1/dll:btn-8-1-1000, tab-8-1/dll:btn-8-1-1001, tab-8-1/dll:btn-8-1-1002, tab-8-1/dll:btn-8-1-1008, tab-8-1/dll:btn-8-1-1009, tab-8-1/dll:btn-8-1-1012 … і ще 1 |
-| `tab-8-2` | Різне - Прашна | captured | compared | не пояснено: tab-8-2/dll:btn-8-2-1000, tab-8-2/dll:btn-8-2-1001, tab-8-2/dll:btn-8-2-1004, tab-8-2/dll:btn-8-2-1012, tab-8-2/dll:tab-8-2 |
-| `tab-8-3` | Різне - Панчанґа | captured | compared | не пояснено: tab-8-3/dll:33084, tab-8-3/dll:33085, tab-8-3/dll:33087, tab-8-3/dll:33088, tab-8-3/dll:33420, tab-8-3/dll:tab-8-3 |
-| `tab-8-4` | Різне - Лаґху Парашарі | captured | compared | не пояснено: tab-8-4/dll:33215, tab-8-4/dll:33216, tab-8-4/dll:33217, tab-8-4/dll:33218, tab-8-4/dll:33219, tab-8-4/dll:33220 … і ще 16 |
-| `toolbar` | Панель інструментів | captured | compared | не пояснено: toolbar/orig:tb-33530, toolbar/orig:tb-33550, toolbar/dll:tb-33194, toolbar/dll:tb-33195, toolbar/dll:tb-33298, toolbar/dll:tb-33299 … і ще 8 |
 
 ## Зміни
 
