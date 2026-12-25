@@ -9,7 +9,7 @@ ROOT = HERE.parent
 PLAIN, ORIG = ROOT.parent / f'{ROOT.name}-nodll', ROOT.parent / f'{ROOT.name}-orig'   # без бібліотеки · авторський jhora.exe
 LAST = ROOT.parent / '8.11.2026'                                           # прохід 04.12: інші налаштування, тож лише перелік команд і тек
 HOW = {}
-PASSES = {ROOT: ('', 'jhora-uk.exe'), PLAIN: ('-nodll', 'jhora-uk.exe'), ORIG: ('-nodll', 'jhora.exe')}      # прохід: (суфікс збірки, програма)
+PASSES = {ROOT: ('', 'jhora-uk.exe'), PLAIN: ('-nodll', 'jhora-uk.exe'), ORIG: ('-orig', 'jhora.exe')}      # прохід: (суфікс збірки, програма)
 DIST_INI = ROOT.parents[4] / 'Holidates' / 'jyotisa-uajhora' / 'etc' / 'v8.11' / 'uk_exe' / 'jhora8uk' / 'jhcore'      # налаштування поставки
 NOT_SHIPPED = ('bin/jhora.exe.orig-backup', '.gitattributes', '.gitignore')
 
@@ -53,6 +53,7 @@ def check_ready():
     app, build, dist = homes()
     n, exe = ready(app, build, dist, True)
     m, _ = ready(app, build.with_name(build.name + '-nodll'), dist, False)
+    ready(app, build.with_name(build.name + '-orig'), dist, False)
     return f'з бібліотекою файлів {n}, без неї {m}; програма {exe}, бібліотека {shots.sha(build / "bin" / "jhora-uk-ui.dll")[:8]}; можна знімати'
 
 

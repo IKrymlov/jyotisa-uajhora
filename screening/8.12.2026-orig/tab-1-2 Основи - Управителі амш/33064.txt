@@ -1,0 +1,356 @@
+# GDI
+## AfxWnd42s id=9592 8,84 1707x834
+3,10	Chakras
+66,10	Basics
+121,10	Strengths
+193,10	Dasas
+245,10	Transits
+308,10	Tajaka
+361,10	Tithi Pravesha
+465,10	Mundane
+535,10	Miscellany
+## AfxFrameOrView42s id=59648 11,117 405x798
+272,307	1
+245,348	Mo
+303,348	Ma
+274,326	Me
+274,348	Sa
+245,370	SL
+303,370	A5
+294,291	2
+347,282	Ke
+347,304	Ur
+347,260	Md
+207,203	3
+289,194	PP
+274,150	Gk
+289,260	A2
+260,260	A6
+294,115	4
+347,150	A7
+272,104	5
+289,84	A9
+184,192	6
+201,106	As
+186,62	GL
+201,172	A3
+96,104	7
+113,84	A4
+84,84	A11
+105,106	UL
+82,115	8
+26,106	(Ju)
+26,128	Ra
+26,84	AL
+169,203	9
+82,291	10
+26,282	Pl
+26,326	A8
+96,307	11
+69,348	Ve
+127,348	BB
+127,370	A10
+184,219	12
+201,282	Su
+186,238	Ne
+157,260	HL
+24,10	Natal Chart
+24,10	Rasi
+272,494	1
+274,452	Ma
+184,582	2
+201,496	As
+201,562	A3
+96,494	3
+98,452	Mo
+69,430	Me
+127,430	Pl
+113,474	A4
+82,505	4
+26,496	(Ju)
+26,518	Ur
+26,474	Md
+169,593	5
+113,584	Ke
+82,681	6
+96,697	7
+69,738	BB
+127,760	A10
+184,609	8
+201,672	Ve
+186,628	HL
+157,650	Gk
+201,738	A9
+172,738	A11
+272,697	9
+245,738	Sa
+303,738	Ne
+274,716	SL
+303,760	A5
+325,760	A6
+294,681	10
+347,672	Su
+347,694	PP
+347,716	UL
+207,593	11
+289,584	Ra
+274,540	AL
+289,650	A7
+260,650	A8
+294,505	12
+347,496	GL
+347,540	A2
+24,400	Natal Chart
+24,400	D-9
+## AfxWnd42s id=59649 423,117 1289x798
+3,775	Key Info
+66,775	Houses
+126,775	Amsa rulers
+214,775	KP
+## SysListView32 id=13578 424,117 1289x768
+5,19	Lagna
+120,19	74
+190,19	149
+260,19	Naagapankaja
+5,37	Sun
+120,37	103
+190,37	28
+260,37	Mahi
+5,55	Moon
+120,55	42
+190,55	42
+260,55	Sukhaprada
+5,73	Mars
+120,73	15
+190,73	15
+260,73	Kutila
+5,91	Mercury
+120,91	48
+190,91	48
+260,91	Kaamadrikkara Veerini
+5,109	Jupiter (R)
+120,109	14
+190,109	137
+260,109	Smaraa
+5,127	Venus
+120,127	24
+190,127	127
+260,127	Ambujaa
+5,145	Saturn
+120,145	143
+190,145	143
+260,145	Viraprasoo
+5,163	Rahu
+120,163	120
+190,163	31
+260,163	Kaantaa
+5,181	Ketu
+120,181	120
+190,181	31
+260,181	Kaantaa
+5,199	Uranus
+120,199	106
+190,199	45
+260,199	Surasundari
+5,217	Neptune
+120,217	84
+190,217	9
+260,217	Maayaa
+5,235	Pluto
+120,235	88
+190,235	88
+260,235	Sootana (Nootana)
+5,253	Bhava Lagna
+120,253	91
+190,253	16
+260,253	Prabhaa
+5,271	Hora Lagna
+120,271	81
+190,271	6
+260,271	Sudhakarasama
+5,289	Ghati Lagna
+120,289	50
+190,289	125
+260,289	Dhanadaa
+5,307	Vighati Lagna
+120,307	49
+190,307	102
+260,307	Saaraa
+5,325	Pranapada Lagna
+120,325	52
+190,325	127
+260,325	Ambujaa
+5,343	Sree Lagna
+120,343	142
+190,343	142
+260,343	Kalasodbhava
+5,361	Indu Lagna
+120,361	42
+190,361	42
+260,361	Sukhaprada
+5,379	Bhrigu Bindu
+120,379	6
+190,379	145
+260,379	Satayajnaa
+5,397	Kunda
+120,397	66
+190,397	66
+260,397	Naalaa
+5,415	Dhooma
+120,415	20
+190,415	131
+260,415	Sivaasivakari
+5,433	Vyatipata
+120,433	131
+190,433	20
+260,433	Jagati
+5,451	Parivesha
+120,451	131
+190,451	20
+260,451	Jagati
+5,469	Indra Chapa
+120,469	20
+190,469	131
+260,469	Sivaasivakari
+5,487	Upaketu
+120,487	103
+190,487	48
+260,487	Kaamadrikkara Veerini
+5,505	Kaala
+120,505	24
+190,505	24
+260,505	Mudgala
+5,523	Mrityu
+120,523	89
+190,523	62
+260,523	Vichitra
+5,541	Artha Prahara
+120,541	51
+190,541	126
+260,541	Kachchapaa
+5,559	Yama Ghantaka
+120,559	16
+190,559	16
+260,559	Prabhaa
+5,577	Maandi
+120,577	113
+190,577	38
+260,577	Visirna
+5,595	Gulika
+120,595	17
+190,595	92
+260,595	Mangala
+5,613	Prana Sphuta
+120,613	83
+190,613	8
+260,613	Suraa
+5,631	Deha Sphuta
+120,631	49
+190,631	102
+260,631	Saaraa
+5,649	Mrityu Sphuta
+120,649	72
+190,649	147
+260,649	Sragvi
+5,667	Sookshma TriSphuta
+120,667	52
+190,667	52
+260,667	Vishaakhya (Visha)
+5,685	Tithi Sphuta
+120,685	89
+190,685	89
+260,685	Sumanoharaa
+5,703	Yoga Sphuta (Sun-Moon)
+120,703	145
+190,703	70
+260,703	Sudhaa
+5,721	Rahu Tithi Sphuta
+120,721	18
+190,721	93
+260,721	Mudrikaa
+5,739	Kshetra Sphuta
+120,739	70
+190,739	81
+260,739	Sobhana
+5,757	Beeja Sphuta
+120,757	140
+190,757	11
+260,757	Maadhavi
+# CONTROLS
+0,0	Afx:400000:b:10003:6:c4502f5	Jagannatha Hora - ref2030.jhd
+8,84	Static	Chakras
+423,117	Static	Key Info
+423,117	Static	Houses
+424,117	LV	Body | Division | Index | In whose amsa in D-150
+424,117	LV	Lagna | 74 | 149 | Naagapankaja
+424,117	LV	Sun | 103 | 28 | Mahi
+424,117	LV	Moon | 42 | 42 | Sukhaprada
+424,117	LV	Mars | 15 | 15 | Kutila
+424,117	LV	Mercury | 48 | 48 | Kaamadrikkara Veerini
+424,117	LV	Jupiter (R) | 14 | 137 | Smaraa
+424,117	LV	Venus | 24 | 127 | Ambujaa
+424,117	LV	Saturn | 143 | 143 | Viraprasoo
+424,117	LV	Rahu | 120 | 31 | Kaantaa
+424,117	LV	Ketu | 120 | 31 | Kaantaa
+424,117	LV	Uranus | 106 | 45 | Surasundari
+424,117	LV	Neptune | 84 | 9 | Maayaa
+424,117	LV	Pluto | 88 | 88 | Sootana (Nootana)
+424,117	LV	Bhava Lagna | 91 | 16 | Prabhaa
+424,117	LV	Hora Lagna | 81 | 6 | Sudhakarasama
+424,117	LV	Ghati Lagna | 50 | 125 | Dhanadaa
+424,117	LV	Vighati Lagna | 49 | 102 | Saaraa
+424,117	LV	Pranapada Lagna | 52 | 127 | Ambujaa
+424,117	LV	Sree Lagna | 142 | 142 | Kalasodbhava
+424,117	LV	Indu Lagna | 42 | 42 | Sukhaprada
+424,117	LV	Bhrigu Bindu | 6 | 145 | Satayajnaa
+424,117	LV	Kunda | 66 | 66 | Naalaa
+424,117	LV	Dhooma | 20 | 131 | Sivaasivakari
+424,117	LV	Vyatipata | 131 | 20 | Jagati
+424,117	LV	Parivesha | 131 | 20 | Jagati
+424,117	LV	Indra Chapa | 20 | 131 | Sivaasivakari
+424,117	LV	Upaketu | 103 | 48 | Kaamadrikkara Veerini
+424,117	LV	Kaala | 24 | 24 | Mudgala
+424,117	LV	Mrityu | 89 | 62 | Vichitra
+424,117	LV	Artha Prahara | 51 | 126 | Kachchapaa
+424,117	LV	Yama Ghantaka | 16 | 16 | Prabhaa
+424,117	LV	Maandi | 113 | 38 | Visirna
+424,117	LV	Gulika | 17 | 92 | Mangala
+424,117	LV	Prana Sphuta | 83 | 8 | Suraa
+424,117	LV	Deha Sphuta | 49 | 102 | Saaraa
+424,117	LV	Mrityu Sphuta | 72 | 147 | Sragvi
+424,117	LV	Sookshma TriSphuta | 52 | 52 | Vishaakhya (Visha)
+424,117	LV	Tithi Sphuta | 89 | 89 | Sumanoharaa
+424,117	LV	Yoga Sphuta (Sun-Moon) | 145 | 70 | Sudhaa
+424,117	LV	Rahu Tithi Sphuta | 18 | 93 | Mudrikaa
+424,117	LV	Kshetra Sphuta | 70 | 81 | Sobhana
+424,117	LV	Beeja Sphuta | 140 | 11 | Maadhavi
+424,117	LV	TriSphuta | 132 | 19 | Maalaa
+424,117	LV	ChatusSphuta | 85 | 66 | Naalaa
+424,117	LV	PanchaSphuta | 54 | 54 | Nirmada
+424,117	LV	Yoga Sphuta | 11 | 11 | Maadhavi
+424,117	LV	Avayoga Sphuta | 45 | 45 | Surasundari
+424,117	LV	Varnada Lagna | 11 | 140 | Kokilamsa
+424,117	LV	V2 | 12 | 139 | Kodala
+424,117	LV	V3 | 11 | 86 | Gadaa
+424,117	LV	V4 | 4 | 79 | Suprabhaa
+424,117	LV	V5 | 7 | 7 | Saumya
+424,117	LV	V6 | 4 | 4 | Kaalakoota
+424,117	LV	V7 | 11 | 140 | Kokilamsa
+424,117	LV	V8 | 12 | 139 | Kodala
+424,117	LV	V9 | 11 | 86 | Gadaa
+424,117	LV	V10 | 4 | 79 | Suprabhaa
+424,117	LV	V11 | 7 | 7 | Saumya
+424,117	LV	V12 | 4 | 4 | Kaalakoota
+423,117	Static	Amsa rulers
+423,117	Static	KP
+8,84	Static	Basics
+8,84	Static	Strengths
+8,84	Static	Dasas
+8,84	Static	Transits
+8,84	Static	Tajaka
+8,84	Static	Tithi Pravesha
+8,84	Static	Mundane
+8,84	Static	Miscellany
+8,918	msctls_statusbar32#59393	For Help, press F1
+1111,55	ComboBox#33373	Day
+978,55	ComboBox#33302	Min
