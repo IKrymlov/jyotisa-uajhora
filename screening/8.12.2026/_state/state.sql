@@ -230,6 +230,7 @@ INSERT INTO journal(id,at,command) VALUES(41, '2026-12-26 00:18', 'run compare e
 INSERT INTO journal(id,at,command) VALUES(42, '2026-12-27 19:47', 'run ready capture compare etl');
 INSERT INTO journal(id,at,command) VALUES(43, '2026-12-27 19:47', 'do finish capture-812 ready-as-original --log logs/2026/12/27/19-47-12_gate_8.12.2026_compare.log');
 INSERT INTO journal(id,at,command) VALUES(44, '2026-12-27 19:47', 'do submit');
+INSERT INTO journal(id,at,command) VALUES(45, '2026-12-27 20:19', 'do pass');
 INSERT INTO ladder(kind,level,ord,title,proof) VALUES('screen', 'broken', 2, 'у теці бракує файлу або він не цілий', 'перелік вад');
 INSERT INTO ladder(kind,level,ord,title,proof) VALUES('screen', 'captured', 3, 'знято, різниці не пояснено', 'gate capture');
 INSERT INTO ladder(kind,level,ord,title,proof) VALUES('screen', 'compared', 4, 'кожну різницю з точкою відліку пояснено', 'explained.toml, gate compare');
@@ -401,6 +402,7 @@ INSERT INTO snapshot(id,zone,sha) VALUES(20, 'explained', '6fb7a023c672e3cc');
 INSERT INTO snapshot(id,zone,sha) VALUES(21, 'capture', '62675c9a186ff59b');
 INSERT INTO snapshot(id,zone,sha) VALUES(22, 'reference', '009d986eda7d3263');
 INSERT INTO snapshot(id,zone,sha) VALUES(23, 'build', 'fd8c5cbeef436c6d');
+INSERT INTO snapshot(id,zone,sha) VALUES(24, 'journal', '5e1129ea573c1deb');
 INSERT INTO step(id,release,machine,subject,from_state,event,to_state,decision,log,head,at) VALUES(1, 1, 'change', 'capture-812', 'proposed', 'accept', 'accepted', 4, '', 'aa15fe63', '2026-12-25 19:31');
 INSERT INTO step(id,release,machine,subject,from_state,event,to_state,decision,log,head,at) VALUES(2, 1, 'release', 'Регресія 8.12.2026', 'scope', 'approve', 'build', 4, '', 'aa15fe63', '2026-12-25 19:31');
 INSERT INTO step(id,release,machine,subject,from_state,event,to_state,decision,log,head,at) VALUES(3, 1, 'release', 'Регресія 8.12.2026', 'build', 'rescope', 'scope', 6, '', '67df8837', '2026-12-25 20:26');
@@ -409,6 +411,7 @@ INSERT INTO step(id,release,machine,subject,from_state,event,to_state,decision,l
 INSERT INTO step(id,release,machine,subject,from_state,event,to_state,decision,log,head,at) VALUES(6, 1, 'change', 'capture-812', 'accepted', 'finish', 'done', NULL, 'logs/2026/12/27/19-47-12_gate_8.12.2026_compare.log', '4a3d74dd', '2026-12-27 19:47');
 INSERT INTO step(id,release,machine,subject,from_state,event,to_state,decision,log,head,at) VALUES(7, 1, 'change', 'ready-as-original', 'accepted', 'finish', 'done', NULL, 'logs/2026/12/27/19-47-12_gate_8.12.2026_compare.log', '4a3d74dd', '2026-12-27 19:47');
 INSERT INTO step(id,release,machine,subject,from_state,event,to_state,decision,log,head,at) VALUES(8, 1, 'release', 'Регресія 8.12.2026', 'build', 'submit', 'verify', NULL, '', '4a3d74dd', '2026-12-27 19:47');
+INSERT INTO step(id,release,machine,subject,from_state,event,to_state,decision,log,head,at) VALUES(9, 1, 'release', 'Регресія 8.12.2026', 'verify', 'pass', 'accept', NULL, '', 'c3b55546', '2026-12-27 20:19');
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('build', 70, 'Програма, яку знімаємо, і її збірка для знімання', '$JHORA8UA2026_HOME/bin/ $JHORA8UA2026_HOME/../../../Screening/JHora_8.12.2026/bin/ $JHORA8UA2026_HOME/../../../Screening/JHora_8.12.2026/jhcore/jhora.ini $JHORA8UA2026_HOME/../../../Screening/JHora_8.12.2026/jhcore/jhora-uk.ini $JHORA8UA2026_HOME/../../../Screening/JHora_8.12.2026/test-data/', 'free');
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('capture', 50, 'Знімки, тексти, перелік команд, налаштування проходу', 'tab-*/* menu-*/* toolbar*/* start*/* _ini/ index.csv screening.json screens.json capture.log README.md', 'change');
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('docs', 20, 'Опис бази', '_state/README.md', 'free');
@@ -416,4 +419,4 @@ INSERT INTO zone(id,ord,title,paths,rule) VALUES('explained', 40, 'Причин�
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('journal', 10, 'Текст бази', '_state/state.sql _state/SCOPE.md', 'free');
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('machine', 30, 'Межі, перевірки, ETL цієї бази', '_state/scope.toml _state/checks.py _state/shots.py _state/extract.py _state/state.py _state/.gitignore', 'scope');
 INSERT INTO zone(id,ord,title,paths,rule) VALUES('reference', 60, 'Проходи, з якими порівнюємо: оригінал, без бібліотеки, 8.11.2026 (лише читаються)', '../8.12.2026-orig/tab-*/* ../8.12.2026-orig/menu-*/* ../8.12.2026-orig/toolbar*/* ../8.12.2026-orig/start*/* ../8.12.2026-orig/_ini/ ../8.12.2026-orig/index.csv ../8.12.2026-nodll/tab-*/* ../8.12.2026-nodll/menu-*/* ../8.12.2026-nodll/toolbar*/* ../8.12.2026-nodll/start*/* ../8.12.2026-nodll/_ini/ ../8.12.2026-nodll/index.csv ../8.11.2026/tab-*/* ../8.11.2026/menu-*/* ../8.11.2026/toolbar*/* ../8.11.2026/start*/* ../8.11.2026/_ini/ ../8.11.2026/index.csv ../8.12.2026-orig/screening.json ../8.12.2026-nodll/screening.json', 'free');
--- sha256 016abcb4bd83dcd50086f01e2c100ed2d883554aaf2388c6ef295d318f56e8df
+-- sha256 bb7b25bdcd8a9c73af2f9d450d6fc63cd321e2a863d1a4c4987b1ca24d5daf72
